@@ -1,0 +1,6 @@
+# Tested environment (Python 3.13, Windows 11)
+numpy==2.2.6
+scipy==1.18.1
+openpyxl==3.1.5
+matplotlib==3.11.1
+fonttools==4.65.0

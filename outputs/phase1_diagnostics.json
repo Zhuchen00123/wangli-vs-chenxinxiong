@@ -1,0 +1,4077 @@
+{
+  "extraction": {
+    "unique_headwords": 9401,
+    "xinfu_skipped": 402,
+    "total_edges": 8011,
+    "edge_type_counts": {
+      "direct": 7483,
+      "yisheng": 214,
+      "shengsheng": 305,
+      "text_direct": 7,
+      "text_yisheng": 2
+    },
+    "unparsed_shx_count": 12,
+    "unparsed_shx_samples": [
+      [
+        "蘄",
+        "从艸𣃓L聲‖江夏有蘄春亭"
+      ],
+      [
+        "牟",
+        "从牛象其聲气从口出"
+      ],
+      [
+        "𠱫",
+        "从口歫䇂‖䇂惡聲也"
+      ],
+      [
+        "世",
+        "从𠦃而曳長之亦取其聲也"
+      ],
+      [
+        "者",
+        "从𦣹𠘽L聲‖𠘽L古文旅字"
+      ],
+      [
+        "芈",
+        "从羊象聲气上出‖與牟同意"
+      ],
+      [
+        "靃",
+        "雨而雙飛者其聲靃然"
+      ],
+      [
+        "乎",
+        "从兮象聲上越揚之形也"
+      ],
+      [
+        "秃",
+        "从人上象禾{粟}秀之形取其聲‖！王育說蒼頡出見秃人伏禾中因以制字未知其審"
+      ],
+      [
+        "𥲅",
+        "从心𥫟L聲"
+      ],
+      [
+        "新",
+        "从斤新聲"
+      ],
+      [
+        "醫",
+        "殹惡姿也醫之性然得酒而使从酉王育說‖一曰殹病聲酒所以治病也‖周禮有醫酒‖古者巫彭初作醫"
+      ]
+    ]
+  },
+  "audit1": {
+    "contamination": {
+      "陽部(唐陽)": {
+        "total_sw_mono_chars": 329,
+        "known_wl_chars": 329,
+        "target_wl_share": 0.9848,
+        "consensus_wl_hk_chars": 321,
+        "top_wl_distribution": [
+          [
+            "陽",
+            324
+          ],
+          [
+            "魚",
+            2
+          ],
+          [
+            "文",
+            1
+          ],
+          [
+            "耕",
+            1
+          ],
+          [
+            "職",
+            1
+          ]
+        ],
+        "by_rime_wl_top3": {
+          "唐": [
+            [
+              "陽",
+              127
+            ],
+            [
+              "魚",
+              2
+            ]
+          ],
+          "陽": [
+            [
+              "陽",
+              197
+            ],
+            [
+              "文",
+              1
+            ],
+            [
+              "耕",
+              1
+            ]
+          ]
+        }
+      },
+      "蒸部(登蒸)": {
+        "total_sw_mono_chars": 90,
+        "known_wl_chars": 90,
+        "target_wl_share": 0.9111,
+        "consensus_wl_hk_chars": 78,
+        "top_wl_distribution": [
+          [
+            "蒸",
+            82
+          ],
+          [
+            "元",
+            2
+          ],
+          [
+            "月",
+            2
+          ],
+          [
+            "真",
+            1
+          ],
+          [
+            "談",
+            1
+          ],
+          [
+            "之",
+            1
+          ]
+        ],
+        "by_rime_wl_top3": {
+          "登": [
+            [
+              "蒸",
+              33
+            ],
+            [
+              "元",
+              2
+            ],
+            [
+              "談",
+              1
+            ]
+          ],
+          "蒸": [
+            [
+              "蒸",
+              49
+            ],
+            [
+              "真",
+              1
+            ],
+            [
+              "月",
+              1
+            ]
+          ]
+        }
+      },
+      "職部(德職)": {
+        "total_sw_mono_chars": 138,
+        "known_wl_chars": 137,
+        "target_wl_share": null,
+        "consensus_wl_hk_chars": 0,
+        "top_wl_distribution": [
+          [
+            "職",
+            111
+          ],
+          [
+            "之",
+            9
+          ],
+          [
+            "質",
+            4
+          ],
+          [
+            "錫",
+            2
+          ],
+          [
+            "覺",
+            2
+          ],
+          [
+            "月",
+            1
+          ]
+        ],
+        "by_rime_wl_top3": {
+          "德": [
+            [
+              "職",
+              29
+            ],
+            [
+              "之",
+              4
+            ],
+            [
+              "覺",
+              2
+            ]
+          ],
+          "職": [
+            [
+              "職",
+              82
+            ],
+            [
+              "之",
+              5
+            ],
+            [
+              "質",
+              4
+            ]
+          ]
+        }
+      },
+      "元部(寒桓刪山元仙先)": {
+        "total_sw_mono_chars": 799,
+        "known_wl_chars": 794,
+        "target_wl_share": 0.7884,
+        "consensus_wl_hk_chars": 602,
+        "top_wl_distribution": [
+          [
+            "元",
+            626
+          ],
+          [
+            "真",
+            73
+          ],
+          [
+            "文",
+            56
+          ],
+          [
+            "耕",
+            15
+          ],
+          [
+            "月",
+            7
+          ],
+          [
+            "歌",
+            5
+          ]
+        ],
+        "by_rime_wl_top3": {
+          "仙": [
+            [
+              "元",
+              199
+            ],
+            [
+              "真",
+              15
+            ],
+            [
+              "文",
+              12
+            ]
+          ],
+          "元": [
+            [
+              "元",
+              99
+            ],
+            [
+              "文",
+              3
+            ],
+            [
+              "月",
+              1
+            ]
+          ],
+          "先": [
+            [
+              "元",
+              58
+            ],
+            [
+              "真",
+              55
+            ],
+            [
+              "文",
+              27
+            ]
+          ],
+          "刪": [
+            [
+              "元",
+              36
+            ],
+            [
+              "文",
+              2
+            ],
+            [
+              "魚",
+              1
+            ]
+          ],
+          "寒": [
+            [
+              "元",
+              94
+            ],
+            [
+              "歌",
+              1
+            ],
+            [
+              "月",
+              1
+            ]
+          ],
+          "山": [
+            [
+              "元",
+              20
+            ],
+            [
+              "文",
+              11
+            ],
+            [
+              "真",
+              2
+            ]
+          ],
+          "桓": [
+            [
+              "元",
+              120
+            ],
+            [
+              "之",
+              1
+            ],
+            [
+              "文",
+              1
+            ]
+          ]
+        }
+      },
+      "魚部(模魚麻)": {
+        "total_sw_mono_chars": 526,
+        "known_wl_chars": 524,
+        "target_wl_share": 0.7691,
+        "consensus_wl_hk_chars": 398,
+        "top_wl_distribution": [
+          [
+            "魚",
+            403
+          ],
+          [
+            "鐸",
+            59
+          ],
+          [
+            "歌",
+            40
+          ],
+          [
+            "支",
+            8
+          ],
+          [
+            "侯",
+            4
+          ],
+          [
+            "之",
+            4
+          ]
+        ],
+        "by_rime_wl_top3": {
+          "模": [
+            [
+              "魚",
+              165
+            ],
+            [
+              "鐸",
+              35
+            ],
+            [
+              "之",
+              4
+            ]
+          ],
+          "魚": [
+            [
+              "魚",
+              159
+            ],
+            [
+              "侯",
+              2
+            ],
+            [
+              "鐸",
+              1
+            ]
+          ],
+          "麻": [
+            [
+              "魚",
+              79
+            ],
+            [
+              "歌",
+              39
+            ],
+            [
+              "鐸",
+              23
+            ]
+          ]
+        }
+      },
+      "東部(通攝東冬鍾)": {
+        "total_sw_mono_chars": 255,
+        "known_wl_chars": 253,
+        "target_wl_share": 0.751,
+        "consensus_wl_hk_chars": 187,
+        "top_wl_distribution": [
+          [
+            "東",
+            190
+          ],
+          [
+            "冬",
+            45
+          ],
+          [
+            "蒸",
+            9
+          ],
+          [
+            "幽",
+            3
+          ],
+          [
+            "UNKNOWN",
+            2
+          ],
+          [
+            "侯",
+            2
+          ]
+        ],
+        "by_rime_wl_top3": {
+          "冬": [
+            [
+              "冬",
+              10
+            ],
+            [
+              "UNKNOWN",
+              1
+            ],
+            [
+              "幽",
+              1
+            ]
+          ],
+          "東": [
+            [
+              "東",
+              90
+            ],
+            [
+              "冬",
+              32
+            ],
+            [
+              "蒸",
+              9
+            ]
+          ],
+          "鍾": [
+            [
+              "東",
+              99
+            ],
+            [
+              "冬",
+              3
+            ],
+            [
+              "元",
+              1
+            ]
+          ]
+        }
+      },
+      "耕部(梗攝庚耕清青)": {
+        "total_sw_mono_chars": 349,
+        "known_wl_chars": 346,
+        "target_wl_share": 0.6879,
+        "consensus_wl_hk_chars": 236,
+        "top_wl_distribution": [
+          [
+            "耕",
+            238
+          ],
+          [
+            "陽",
+            83
+          ],
+          [
+            "蒸",
+            11
+          ],
+          [
+            "真",
+            8
+          ],
+          [
+            "UNKNOWN",
+            3
+          ],
+          [
+            "元",
+            3
+          ]
+        ],
+        "by_rime_wl_top3": {
+          "庚": [
+            [
+              "陽",
+              76
+            ],
+            [
+              "耕",
+              19
+            ],
+            [
+              "UNKNOWN",
+              1
+            ]
+          ],
+          "清": [
+            [
+              "耕",
+              80
+            ],
+            [
+              "元",
+              2
+            ],
+            [
+              "真",
+              2
+            ]
+          ],
+          "耕": [
+            [
+              "耕",
+              23
+            ],
+            [
+              "蒸",
+              11
+            ],
+            [
+              "陽",
+              5
+            ]
+          ],
+          "青": [
+            [
+              "耕",
+              116
+            ],
+            [
+              "真",
+              3
+            ],
+            [
+              "UNKNOWN",
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "structural_zeros": {
+      "侵": {
+        "total_gy_rows": 361,
+        "places": {
+          "唇": 2,
+          "舌": 62,
+          "齿": 183,
+          "牙喉": 114
+        },
+        "zero_places": []
+      },
+      "覃": {
+        "total_gy_rows": 300,
+        "places": {
+          "唇": 0,
+          "舌": 114,
+          "齿": 52,
+          "牙喉": 134
+        },
+        "zero_places": [
+          "唇"
+        ]
+      },
+      "談": {
+        "total_gy_rows": 168,
+        "places": {
+          "唇": 3,
+          "舌": 90,
+          "齿": 22,
+          "牙喉": 53
+        },
+        "zero_places": []
+      },
+      "鹽": {
+        "total_gy_rows": 327,
+        "places": {
+          "唇": 6,
+          "舌": 54,
+          "齿": 145,
+          "牙喉": 122
+        },
+        "zero_places": []
+      },
+      "添": {
+        "total_gy_rows": 109,
+        "places": {
+          "唇": 2,
+          "舌": 72,
+          "齿": 5,
+          "牙喉": 30
+        },
+        "zero_places": []
+      },
+      "咸": {
+        "total_gy_rows": 142,
+        "places": {
+          "唇": 0,
+          "舌": 23,
+          "齿": 39,
+          "牙喉": 80
+        },
+        "zero_places": [
+          "唇"
+        ]
+      },
+      "銜": {
+        "total_gy_rows": 80,
+        "places": {
+          "唇": 3,
+          "舌": 0,
+          "齿": 40,
+          "牙喉": 37
+        },
+        "zero_places": [
+          "舌"
+        ]
+      },
+      "嚴": {
+        "total_gy_rows": 30,
+        "places": {
+          "唇": 1,
+          "舌": 0,
+          "齿": 0,
+          "牙喉": 29
+        },
+        "zero_places": [
+          "舌",
+          "齿"
+        ]
+      },
+      "凡": {
+        "total_gy_rows": 46,
+        "places": {
+          "唇": 30,
+          "舌": 2,
+          "齿": 0,
+          "牙喉": 14
+        },
+        "zero_places": [
+          "齿"
+        ]
+      },
+      "緝": {
+        "total_gy_rows": 167,
+        "places": {
+          "唇": 3,
+          "舌": 27,
+          "齿": 86,
+          "牙喉": 51
+        },
+        "zero_places": []
+      },
+      "合": {
+        "total_gy_rows": 168,
+        "places": {
+          "唇": 0,
+          "舌": 72,
+          "齿": 31,
+          "牙喉": 65
+        },
+        "zero_places": [
+          "唇"
+        ]
+      },
+      "盍": {
+        "total_gy_rows": 104,
+        "places": {
+          "唇": 0,
+          "舌": 57,
+          "齿": 13,
+          "牙喉": 34
+        },
+        "zero_places": [
+          "唇"
+        ]
+      },
+      "葉": {
+        "total_gy_rows": 165,
+        "places": {
+          "唇": 0,
+          "舌": 55,
+          "齿": 74,
+          "牙喉": 36
+        },
+        "zero_places": [
+          "唇"
+        ]
+      },
+      "帖": {
+        "total_gy_rows": 126,
+        "places": {
+          "唇": 0,
+          "舌": 73,
+          "齿": 22,
+          "牙喉": 31
+        },
+        "zero_places": [
+          "唇"
+        ]
+      },
+      "洽": {
+        "total_gy_rows": 85,
+        "places": {
+          "唇": 0,
+          "舌": 8,
+          "齿": 29,
+          "牙喉": 48
+        },
+        "zero_places": [
+          "唇"
+        ]
+      },
+      "狎": {
+        "total_gy_rows": 47,
+        "places": {
+          "唇": 0,
+          "舌": 6,
+          "齿": 9,
+          "牙喉": 32
+        },
+        "zero_places": [
+          "唇"
+        ]
+      },
+      "業": {
+        "total_gy_rows": 63,
+        "places": {
+          "唇": 0,
+          "舌": 0,
+          "齿": 0,
+          "牙喉": 63
+        },
+        "zero_places": [
+          "唇",
+          "舌",
+          "齿"
+        ]
+      },
+      "乏": {
+        "total_gy_rows": 12,
+        "places": {
+          "唇": 6,
+          "舌": 4,
+          "齿": 0,
+          "牙喉": 2
+        },
+        "zero_places": [
+          "齿"
+        ]
+      },
+      "寒": {
+        "total_gy_rows": 310,
+        "places": {
+          "唇": 0,
+          "舌": 111,
+          "齿": 58,
+          "牙喉": 141
+        },
+        "zero_places": [
+          "唇"
+        ]
+      },
+      "桓": {
+        "total_gy_rows": 401,
+        "places": {
+          "唇": 101,
+          "舌": 86,
+          "齿": 45,
+          "牙喉": 169
+        },
+        "zero_places": []
+      },
+      "刪": {
+        "total_gy_rows": 176,
+        "places": {
+          "唇": 41,
+          "舌": 8,
+          "齿": 35,
+          "牙喉": 92
+        },
+        "zero_places": []
+      },
+      "山": {
+        "total_gy_rows": 133,
+        "places": {
+          "唇": 12,
+          "舌": 14,
+          "齿": 43,
+          "牙喉": 64
+        },
+        "zero_places": []
+      },
+      "元": {
+        "total_gy_rows": 329,
+        "places": {
+          "唇": 109,
+          "舌": 0,
+          "齿": 1,
+          "牙喉": 219
+        },
+        "zero_places": [
+          "舌"
+        ]
+      },
+      "仙": {
+        "total_gy_rows": 815,
+        "places": {
+          "唇": 96,
+          "舌": 104,
+          "齿": 380,
+          "牙喉": 235
+        },
+        "zero_places": []
+      },
+      "先": {
+        "total_gy_rows": 508,
+        "places": {
+          "唇": 66,
+          "舌": 123,
+          "齿": 78,
+          "牙喉": 241
+        },
+        "zero_places": []
+      },
+      "唐": {
+        "total_gy_rows": 481,
+        "places": {
+          "唇": 66,
+          "舌": 159,
+          "齿": 35,
+          "牙喉": 221
+        },
+        "zero_places": []
+      },
+      "陽": {
+        "total_gy_rows": 597,
+        "places": {
+          "唇": 72,
+          "舌": 89,
+          "齿": 245,
+          "牙喉": 191
+        },
+        "zero_places": []
+      },
+      "登": {
+        "total_gy_rows": 123,
+        "places": {
+          "唇": 24,
+          "舌": 50,
+          "齿": 24,
+          "牙喉": 25
+        },
+        "zero_places": []
+      },
+      "蒸": {
+        "total_gy_rows": 154,
+        "places": {
+          "唇": 11,
+          "舌": 37,
+          "齿": 76,
+          "牙喉": 30
+        },
+        "zero_places": []
+      },
+      "模": {
+        "total_gy_rows": 581,
+        "places": {
+          "唇": 93,
+          "舌": 173,
+          "齿": 59,
+          "牙喉": 256
+        },
+        "zero_places": []
+      },
+      "魚": {
+        "total_gy_rows": 517,
+        "places": {
+          "唇": 0,
+          "舌": 102,
+          "齿": 198,
+          "牙喉": 217
+        },
+        "zero_places": [
+          "唇"
+        ]
+      },
+      "麻": {
+        "total_gy_rows": 541,
+        "places": {
+          "唇": 62,
+          "舌": 67,
+          "齿": 170,
+          "牙喉": 242
+        },
+        "zero_places": []
+      }
+    }
+  },
+  "audit2": {
+    "direct_only": {
+      "total_edges": 7490,
+      "num_components": 1025,
+      "top10_component_sizes": [
+        68,
+        49,
+        48,
+        47,
+        42,
+        41,
+        39,
+        38,
+        37,
+        37
+      ],
+      "heavy_bridges_min_side_ge_4": 136,
+      "cross_wl_heavy_bridges_count": 38,
+      "cross_wl_heavy_bridges_top15": [
+        {
+          "u": "㠯",
+          "v": "允",
+          "min_side": 24,
+          "max_side": 44,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "之",
+          "v_wl": "文"
+        },
+        {
+          "u": "員",
+          "v": "囗",
+          "min_side": 15,
+          "max_side": 22,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "文",
+          "v_wl": "微"
+        },
+        {
+          "u": "耎",
+          "v": "而",
+          "min_side": 14,
+          "max_side": 22,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "元",
+          "v_wl": "之"
+        },
+        {
+          "u": "而",
+          "v": "需",
+          "min_side": 13,
+          "max_side": 23,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "之",
+          "v_wl": "侯"
+        },
+        {
+          "u": "丩",
+          "v": "句",
+          "min_side": 11,
+          "max_side": 30,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "幽",
+          "v_wl": "侯"
+        },
+        {
+          "u": "枼",
+          "v": "世",
+          "min_side": 11,
+          "max_side": 15,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "葉",
+          "v_wl": "月"
+        },
+        {
+          "u": "屮",
+          "v": "疌",
+          "min_side": 11,
+          "max_side": 12,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "月",
+          "v_wl": "葉"
+        },
+        {
+          "u": "延",
+          "v": "丿",
+          "min_side": 10,
+          "max_side": 15,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "元",
+          "v_wl": "月"
+        },
+        {
+          "u": "寽",
+          "v": "一",
+          "min_side": 9,
+          "max_side": 11,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "月",
+          "v_wl": "質"
+        },
+        {
+          "u": "丿",
+          "v": "少",
+          "min_side": 8,
+          "max_side": 17,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "月",
+          "v_wl": "宵"
+        },
+        {
+          "u": "厂",
+          "v": "辰",
+          "min_side": 8,
+          "max_side": 17,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "元",
+          "v_wl": "文"
+        },
+        {
+          "u": "一",
+          "v": "聿",
+          "min_side": 8,
+          "max_side": 12,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "質",
+          "v_wl": "物"
+        },
+        {
+          "u": "畢",
+          "v": "甶",
+          "min_side": 8,
+          "max_side": 12,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "質",
+          "v_wl": "物"
+        },
+        {
+          "u": "𠩺",
+          "v": "未",
+          "min_side": 8,
+          "max_side": 8,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "之",
+          "v_wl": "物"
+        },
+        {
+          "u": "奥",
+          "v": "𢍏",
+          "min_side": 7,
+          "max_side": 20,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "覺",
+          "v_wl": "元"
+        }
+      ],
+      "tian_vs_tan_xian": {
+        "edges_involving_div4": 30,
+        "independent_families_with_div4": 4,
+        "cross_a_edge_count": 4,
+        "cross_a_edges": [
+          "簟(添)<-覃(覃)[direct]",
+          "槏(咸)<-兼(添)[direct]",
+          "驔(添)<-覃(覃)[direct]",
+          "尲(咸)<-兼(添)[direct]"
+        ],
+        "cross_b_edge_count": 0,
+        "cross_b_edges": [],
+        "cooccur_a_families": [
+          [
+            "㓠",
+            {
+              "添": 8,
+              "鹽": 11,
+              "咸": 1
+            }
+          ],
+          [
+            "㕋",
+            {
+              "侵": 27,
+              "覃": 7,
+              "添": 2,
+              "咸": 1,
+              "鹽": 1,
+              "嚴": 1
+            }
+          ],
+          [
+            "㜤",
+            {
+              "覃": 6,
+              "添": 2,
+              "侵": 2
+            }
+          ],
+          [
+            "㡘",
+            {
+              "鹽": 7,
+              "添": 9,
+              "咸": 2
+            }
+          ]
+        ],
+        "cooccur_b_families": []
+      },
+      "tie_vs_he_xia": {
+        "edges_involving_div4": 26,
+        "independent_families_with_div4": 6,
+        "cross_a_edge_count": 12,
+        "cross_a_edges": [
+          "莢(帖)<-夾(洽)[direct]",
+          "唊(帖)<-夾(洽)[direct]",
+          "㾜(帖)<-夾(洽)[direct]",
+          "俠(帖)<-夾(洽)[direct]",
+          "頰(帖)<-夾(洽)[direct]",
+          "㤲(帖)<-夾(洽)[direct]",
+          "挾(帖)<-夾(洽)[direct]",
+          "㛍(帖)<-夾(洽)[direct]",
+          "匧(帖)<-夾(洽)[direct]",
+          "綊(帖)<-夾(洽)[direct]",
+          "蛺(帖)<-夾(洽)[direct]",
+          "鋏(帖)<-夾(洽)[direct]"
+        ],
+        "cross_b_edge_count": 0,
+        "cross_b_edges": [],
+        "cooccur_a_families": [
+          [
+            "㛍",
+            {
+              "帖": 13,
+              "葉": 1,
+              "洽": 3,
+              "狎": 1
+            }
+          ],
+          [
+            "䈎",
+            {
+              "葉": 5,
+              "帖": 4,
+              "洽": 1
+            }
+          ],
+          [
+            "倢",
+            {
+              "葉": 6,
+              "洽": 1,
+              "帖": 1,
+              "緝": 1
+            }
+          ]
+        ],
+        "cooccur_b_families": [
+          [
+            "㛍",
+            {
+              "帖": 13,
+              "葉": 1,
+              "洽": 3,
+              "狎": 1
+            }
+          ]
+        ]
+      },
+      "fam_count_m_ge2": null,
+      "fam_count_p_ge2": null,
+      "families_m": null,
+      "families_p": null
+    },
+    "direct_plus_yisheng": {
+      "total_edges": 7706,
+      "num_components": 1014,
+      "top10_component_sizes": [
+        68,
+        50,
+        50,
+        49,
+        48,
+        46,
+        46,
+        44,
+        41,
+        40
+      ],
+      "heavy_bridges_min_side_ge_4": 154,
+      "cross_wl_heavy_bridges_count": 46,
+      "cross_wl_heavy_bridges_top15": [
+        {
+          "u": "㠯",
+          "v": "允",
+          "min_side": 24,
+          "max_side": 44,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "之",
+          "v_wl": "文"
+        },
+        {
+          "u": "咅",
+          "v": "否",
+          "min_side": 20,
+          "max_side": 20,
+          "edge_types": [
+            "yisheng"
+          ],
+          "u_wl": "侯",
+          "v_wl": "之"
+        },
+        {
+          "u": "弋",
+          "v": "必",
+          "min_side": 17,
+          "max_side": 27,
+          "edge_types": [
+            "yisheng"
+          ],
+          "u_wl": "職",
+          "v_wl": "質"
+        },
+        {
+          "u": "員",
+          "v": "囗",
+          "min_side": 15,
+          "max_side": 22,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "文",
+          "v_wl": "微"
+        },
+        {
+          "u": "屮",
+          "v": "叀",
+          "min_side": 14,
+          "max_side": 23,
+          "edge_types": [
+            "yisheng"
+          ],
+          "u_wl": "月",
+          "v_wl": "元"
+        },
+        {
+          "u": "耎",
+          "v": "而",
+          "min_side": 14,
+          "max_side": 22,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "元",
+          "v_wl": "之"
+        },
+        {
+          "u": "而",
+          "v": "需",
+          "min_side": 13,
+          "max_side": 23,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "之",
+          "v_wl": "侯"
+        },
+        {
+          "u": "丩",
+          "v": "句",
+          "min_side": 12,
+          "max_side": 34,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "幽",
+          "v_wl": "侯"
+        },
+        {
+          "u": "屮",
+          "v": "疌",
+          "min_side": 11,
+          "max_side": 26,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "月",
+          "v_wl": "葉"
+        },
+        {
+          "u": "丿",
+          "v": "少",
+          "min_side": 11,
+          "max_side": 19,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "月",
+          "v_wl": "宵"
+        },
+        {
+          "u": "延",
+          "v": "丿",
+          "min_side": 11,
+          "max_side": 19,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "元",
+          "v_wl": "月"
+        },
+        {
+          "u": "枼",
+          "v": "世",
+          "min_side": 11,
+          "max_side": 15,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "葉",
+          "v_wl": "月"
+        },
+        {
+          "u": "厂",
+          "v": "辰",
+          "min_side": 9,
+          "max_side": 20,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "元",
+          "v_wl": "文"
+        },
+        {
+          "u": "寽",
+          "v": "一",
+          "min_side": 9,
+          "max_side": 11,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "月",
+          "v_wl": "質"
+        },
+        {
+          "u": "一",
+          "v": "聿",
+          "min_side": 8,
+          "max_side": 12,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "質",
+          "v_wl": "物"
+        }
+      ],
+      "tian_vs_tan_xian": {
+        "edges_involving_div4": 30,
+        "independent_families_with_div4": 4,
+        "cross_a_edge_count": 4,
+        "cross_a_edges": [
+          "簟(添)<-覃(覃)[direct]",
+          "槏(咸)<-兼(添)[direct]",
+          "驔(添)<-覃(覃)[direct]",
+          "尲(咸)<-兼(添)[direct]"
+        ],
+        "cross_b_edge_count": 0,
+        "cross_b_edges": [],
+        "cooccur_a_families": [
+          [
+            "㓠",
+            {
+              "添": 8,
+              "鹽": 11,
+              "咸": 1
+            }
+          ],
+          [
+            "㕋",
+            {
+              "侵": 27,
+              "覃": 8,
+              "添": 2,
+              "咸": 1,
+              "鹽": 1,
+              "嚴": 1
+            }
+          ],
+          [
+            "㜤",
+            {
+              "覃": 6,
+              "添": 2,
+              "侵": 2
+            }
+          ],
+          [
+            "㡘",
+            {
+              "鹽": 7,
+              "添": 9,
+              "咸": 2
+            }
+          ]
+        ],
+        "cooccur_b_families": []
+      },
+      "tie_vs_he_xia": {
+        "edges_involving_div4": 26,
+        "independent_families_with_div4": 6,
+        "cross_a_edge_count": 12,
+        "cross_a_edges": [
+          "莢(帖)<-夾(洽)[direct]",
+          "唊(帖)<-夾(洽)[direct]",
+          "㾜(帖)<-夾(洽)[direct]",
+          "俠(帖)<-夾(洽)[direct]",
+          "頰(帖)<-夾(洽)[direct]",
+          "㤲(帖)<-夾(洽)[direct]",
+          "挾(帖)<-夾(洽)[direct]",
+          "㛍(帖)<-夾(洽)[direct]",
+          "匧(帖)<-夾(洽)[direct]",
+          "綊(帖)<-夾(洽)[direct]",
+          "蛺(帖)<-夾(洽)[direct]",
+          "鋏(帖)<-夾(洽)[direct]"
+        ],
+        "cross_b_edge_count": 0,
+        "cross_b_edges": [],
+        "cooccur_a_families": [
+          [
+            "㛍",
+            {
+              "帖": 13,
+              "葉": 1,
+              "洽": 4,
+              "狎": 1
+            }
+          ],
+          [
+            "䈎",
+            {
+              "葉": 5,
+              "帖": 4,
+              "洽": 1
+            }
+          ],
+          [
+            "倢",
+            {
+              "葉": 6,
+              "洽": 1,
+              "帖": 1,
+              "緝": 1
+            }
+          ]
+        ],
+        "cooccur_b_families": [
+          [
+            "㛍",
+            {
+              "帖": 13,
+              "葉": 1,
+              "洽": 4,
+              "狎": 1
+            }
+          ]
+        ]
+      },
+      "fam_count_m_ge2": 47,
+      "fam_count_p_ge2": 31,
+      "families_m": [
+        {
+          "rep": "今",
+          "total_comp_size": 49,
+          "mono_m_count": 40,
+          "rimes": {
+            "侵": 27,
+            "覃": 8,
+            "添": 2,
+            "咸": 1,
+            "鹽": 1,
+            "嚴": 1
+          },
+          "places": {
+            "牙喉": 30,
+            "舌": 5,
+            "齿": 5
+          },
+          "has_tian": true,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "㕋",
+            "䘳",
+            "䶃",
+            "今",
+            "吟",
+            "含",
+            "唫",
+            "唸",
+            "嗿",
+            "岑"
+          ]
+        },
+        {
+          "rep": "占",
+          "total_comp_size": 29,
+          "mono_m_count": 20,
+          "rimes": {
+            "鹽": 11,
+            "添": 8,
+            "咸": 1
+          },
+          "places": {
+            "舌": 11,
+            "齿": 7,
+            "牙喉": 2
+          },
+          "has_tian": true,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "㓠",
+            "㚲",
+            "䍄",
+            "占",
+            "拈",
+            "檆",
+            "苫",
+            "蛅",
+            "覘",
+            "鉆"
+          ]
+        },
+        {
+          "rep": "兼",
+          "total_comp_size": 27,
+          "mono_m_count": 18,
+          "rimes": {
+            "添": 9,
+            "鹽": 7,
+            "咸": 2
+          },
+          "places": {
+            "舌": 7,
+            "牙喉": 11
+          },
+          "has_tian": true,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "㡘",
+            "䭑",
+            "兼",
+            "嗛",
+            "嫌",
+            "尲",
+            "廉",
+            "慊",
+            "槏",
+            "熑"
+          ]
+        },
+        {
+          "rep": "冘",
+          "total_comp_size": 19,
+          "mono_m_count": 17,
+          "rimes": {
+            "侵": 9,
+            "覃": 7,
+            "談": 1
+          },
+          "places": {
+            "牙喉": 2,
+            "舌": 13,
+            "齿": 2
+          },
+          "has_tian": false,
+          "has_tan_xian": true,
+          "sample_chars": [
+            "㱽",
+            "䏙",
+            "冘",
+            "忱",
+            "抌",
+            "枕",
+            "沈",
+            "眈",
+            "紞",
+            "耽"
+          ]
+        },
+        {
+          "rep": "僉",
+          "total_comp_size": 18,
+          "mono_m_count": 13,
+          "rimes": {
+            "鹽": 13
+          },
+          "places": {
+            "齿": 3,
+            "牙喉": 5,
+            "舌": 5
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "僉",
+            "儉",
+            "嬐",
+            "憸",
+            "撿",
+            "斂",
+            "檢",
+            "獫",
+            "籢",
+            "薟"
+          ]
+        },
+        {
+          "rep": "炎",
+          "total_comp_size": 17,
+          "mono_m_count": 13,
+          "rimes": {
+            "談": 8,
+            "鹽": 5
+          },
+          "places": {
+            "牙喉": 4,
+            "舌": 8,
+            "齿": 1
+          },
+          "has_tian": false,
+          "has_tan_xian": true,
+          "sample_chars": [
+            "剡",
+            "啖",
+            "惔",
+            "棪",
+            "炎",
+            "琰",
+            "覢",
+            "談",
+            "郯",
+            "錟"
+          ]
+        },
+        {
+          "rep": "監",
+          "total_comp_size": 14,
+          "mono_m_count": 13,
+          "rimes": {
+            "談": 8,
+            "銜": 4,
+            "鹽": 1
+          },
+          "places": {
+            "舌": 8,
+            "牙喉": 5
+          },
+          "has_tian": false,
+          "has_tan_xian": true,
+          "sample_chars": [
+            "㜮",
+            "㩜",
+            "䰐",
+            "檻",
+            "監",
+            "籃",
+            "藍",
+            "襤",
+            "覽",
+            "鑑"
+          ]
+        },
+        {
+          "rep": "臽",
+          "total_comp_size": 17,
+          "mono_m_count": 13,
+          "rimes": {
+            "覃": 6,
+            "鹽": 5,
+            "談": 1,
+            "咸": 1
+          },
+          "places": {
+            "牙喉": 8,
+            "舌": 4,
+            "齿": 1
+          },
+          "has_tian": false,
+          "has_tan_xian": true,
+          "sample_chars": [
+            "㶄",
+            "䘓",
+            "啗",
+            "惂",
+            "欿",
+            "燄",
+            "爓",
+            "窞",
+            "蜭",
+            "讇"
+          ]
+        },
+        {
+          "rep": "林",
+          "total_comp_size": 12,
+          "mono_m_count": 12,
+          "rimes": {
+            "侵": 10,
+            "覃": 2
+          },
+          "places": {
+            "牙喉": 2,
+            "舌": 9,
+            "齿": 1
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "噤",
+            "婪",
+            "惏",
+            "林",
+            "淋",
+            "琳",
+            "禁",
+            "綝",
+            "罧",
+            "菻"
+          ]
+        },
+        {
+          "rep": "韱",
+          "total_comp_size": 14,
+          "mono_m_count": 12,
+          "rimes": {
+            "鹽": 9,
+            "咸": 2,
+            "侵": 1
+          },
+          "places": {
+            "齿": 12
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "㡨",
+            "㦰",
+            "孅",
+            "攕",
+            "櫼",
+            "殲",
+            "瀸",
+            "籤",
+            "纖",
+            "讖"
+          ]
+        },
+        {
+          "rep": "咸",
+          "total_comp_size": 15,
+          "mono_m_count": 11,
+          "rimes": {
+            "咸": 8,
+            "侵": 2,
+            "覃": 1
+          },
+          "places": {
+            "牙喉": 9,
+            "齿": 2
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "咸",
+            "感",
+            "椷",
+            "減",
+            "箴",
+            "緘",
+            "葴",
+            "諴",
+            "鹹",
+            "麙"
+          ]
+        },
+        {
+          "rep": "甚",
+          "total_comp_size": 14,
+          "mono_m_count": 11,
+          "rimes": {
+            "侵": 6,
+            "覃": 5
+          },
+          "places": {
+            "牙喉": 3,
+            "舌": 2,
+            "齿": 6
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "䤁",
+            "堪",
+            "媅",
+            "斟",
+            "歁",
+            "煁",
+            "甚",
+            "糂",
+            "葚",
+            "諶"
+          ]
+        },
+        {
+          "rep": "詹",
+          "total_comp_size": 11,
+          "mono_m_count": 11,
+          "rimes": {
+            "談": 6,
+            "鹽": 5
+          },
+          "places": {
+            "牙喉": 2,
+            "舌": 6,
+            "齿": 3
+          },
+          "has_tian": false,
+          "has_tan_xian": true,
+          "sample_chars": [
+            "䦲",
+            "儋",
+            "憺",
+            "檐",
+            "澹",
+            "瞻",
+            "聸",
+            "膽",
+            "襜",
+            "詹"
+          ]
+        },
+        {
+          "rep": "朁",
+          "total_comp_size": 14,
+          "mono_m_count": 10,
+          "rimes": {
+            "侵": 5,
+            "覃": 3,
+            "添": 1,
+            "鹽": 1
+          },
+          "places": {
+            "齿": 10
+          },
+          "has_tian": true,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "㻸",
+            "䤐",
+            "僭",
+            "兓",
+            "噆",
+            "潛",
+            "蠶",
+            "譖",
+            "鐕",
+            "𩻛"
+          ]
+        },
+        {
+          "rep": "覃",
+          "total_comp_size": 18,
+          "mono_m_count": 10,
+          "rimes": {
+            "覃": 6,
+            "添": 2,
+            "侵": 2
+          },
+          "places": {
+            "舌": 8,
+            "齿": 2
+          },
+          "has_tian": true,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "䊤",
+            "嘾",
+            "禫",
+            "簟",
+            "蕈",
+            "覃",
+            "醰",
+            "驔",
+            "鱏",
+            "𨝸"
+          ]
+        },
+        {
+          "rep": "音",
+          "total_comp_size": 13,
+          "mono_m_count": 10,
+          "rimes": {
+            "覃": 4,
+            "侵": 4,
+            "咸": 2
+          },
+          "places": {
+            "牙喉": 10
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "暗",
+            "歆",
+            "瘖",
+            "窨",
+            "罯",
+            "諳",
+            "闇",
+            "音",
+            "黯",
+            "𤟟"
+          ]
+        },
+        {
+          "rep": "任",
+          "total_comp_size": 9,
+          "mono_m_count": 9,
+          "rimes": {
+            "侵": 9
+          },
+          "places": {
+            "齿": 8,
+            "舌": 1
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "任",
+            "壬",
+            "妊",
+            "恁",
+            "栠",
+            "紝",
+            "荏",
+            "衽",
+            "賃"
+          ]
+        },
+        {
+          "rep": "參",
+          "total_comp_size": 13,
+          "mono_m_count": 9,
+          "rimes": {
+            "覃": 7,
+            "侵": 1,
+            "銜": 1
+          },
+          "places": {
+            "齿": 9
+          },
+          "has_tian": false,
+          "has_tan_xian": true,
+          "sample_chars": [
+            "㜗",
+            "傪",
+            "慘",
+            "滲",
+            "犙",
+            "篸",
+            "縿",
+            "謲",
+            "驂"
+          ]
+        },
+        {
+          "rep": "厭",
+          "total_comp_size": 8,
+          "mono_m_count": 7,
+          "rimes": {
+            "鹽": 7
+          },
+          "places": {
+            "牙喉": 7
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "厭",
+            "嬮",
+            "懕",
+            "擪",
+            "檿",
+            "猒",
+            "黶"
+          ]
+        },
+        {
+          "rep": "奄",
+          "total_comp_size": 13,
+          "mono_m_count": 7,
+          "rimes": {
+            "鹽": 5,
+            "凡": 1,
+            "嚴": 1
+          },
+          "places": {
+            "牙喉": 7
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "㛪",
+            "䣍",
+            "奄",
+            "掩",
+            "罨",
+            "腌",
+            "閹"
+          ]
+        },
+        {
+          "rep": "甘",
+          "total_comp_size": 8,
+          "mono_m_count": 7,
+          "rimes": {
+            "鹽": 3,
+            "談": 3,
+            "覃": 1
+          },
+          "places": {
+            "牙喉": 7
+          },
+          "has_tian": false,
+          "has_tan_xian": true,
+          "sample_chars": [
+            "拑",
+            "泔",
+            "甘",
+            "箝",
+            "紺",
+            "酣",
+            "鉗"
+          ]
+        },
+        {
+          "rep": "圅",
+          "total_comp_size": 6,
+          "mono_m_count": 6,
+          "rimes": {
+            "覃": 6
+          },
+          "places": {
+            "牙喉": 6
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "圅",
+            "顄",
+            "𠗴",
+            "𢎘",
+            "𣹢",
+            "𩄙"
+          ]
+        },
+        {
+          "rep": "斬",
+          "total_comp_size": 9,
+          "mono_m_count": 6,
+          "rimes": {
+            "鹽": 3,
+            "談": 2,
+            "咸": 1
+          },
+          "places": {
+            "齿": 6
+          },
+          "has_tian": false,
+          "has_tan_xian": true,
+          "sample_chars": [
+            "塹",
+            "慙",
+            "斬",
+            "暫",
+            "漸",
+            "蔪"
+          ]
+        },
+        {
+          "rep": "𣪏",
+          "total_comp_size": 11,
+          "mono_m_count": 6,
+          "rimes": {
+            "嚴": 3,
+            "銜": 2,
+            "談": 1
+          },
+          "places": {
+            "牙喉": 6
+          },
+          "has_tian": false,
+          "has_tan_xian": true,
+          "sample_chars": [
+            "䉷",
+            "儼",
+            "嚴",
+            "巖",
+            "𣪏",
+            "𪒠"
+          ]
+        },
+        {
+          "rep": "乏",
+          "total_comp_size": 9,
+          "mono_m_count": 5,
+          "rimes": {
+            "凡": 3,
+            "鹽": 2
+          },
+          "places": {
+            "唇": 5
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "䒦",
+            "姂",
+            "泛",
+            "砭",
+            "窆"
+          ]
+        },
+        {
+          "rep": "尋",
+          "total_comp_size": 5,
+          "mono_m_count": 4,
+          "rimes": {
+            "侵": 3,
+            "覃": 1
+          },
+          "places": {
+            "齿": 3,
+            "舌": 1
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "尋",
+            "潯",
+            "蕁",
+            "鄩"
+          ]
+        },
+        {
+          "rep": "毚",
+          "total_comp_size": 8,
+          "mono_m_count": 4,
+          "rimes": {
+            "銜": 3,
+            "咸": 1
+          },
+          "places": {
+            "齿": 4
+          },
+          "has_tian": false,
+          "has_tan_xian": true,
+          "sample_chars": [
+            "劖",
+            "纔",
+            "酁",
+            "鑱"
+          ]
+        },
+        {
+          "rep": "𥥍",
+          "total_comp_size": 4,
+          "mono_m_count": 4,
+          "rimes": {
+            "侵": 3,
+            "覃": 1
+          },
+          "places": {
+            "舌": 1,
+            "齿": 3
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "探",
+            "深",
+            "𥥍",
+            "𦸂"
+          ]
+        },
+        {
+          "rep": "㸒",
+          "total_comp_size": 3,
+          "mono_m_count": 3,
+          "rimes": {
+            "侵": 3
+          },
+          "places": {
+            "牙喉": 3
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "㸒",
+            "婬",
+            "淫"
+          ]
+        },
+        {
+          "rep": "凡",
+          "total_comp_size": 3,
+          "mono_m_count": 3,
+          "rimes": {
+            "凡": 3
+          },
+          "places": {
+            "唇": 3
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "凡",
+            "汎",
+            "軓"
+          ]
+        },
+        {
+          "rep": "品",
+          "total_comp_size": 3,
+          "mono_m_count": 3,
+          "rimes": {
+            "侵": 3
+          },
+          "places": {
+            "唇": 1,
+            "舌": 2
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "品",
+            "瀶",
+            "臨"
+          ]
+        },
+        {
+          "rep": "執",
+          "total_comp_size": 12,
+          "mono_m_count": 3,
+          "rimes": {
+            "添": 3
+          },
+          "places": {
+            "舌": 3
+          },
+          "has_tian": true,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "㝪",
+            "墊",
+            "𩅀"
+          ]
+        },
+        {
+          "rep": "彡",
+          "total_comp_size": 4,
+          "mono_m_count": 3,
+          "rimes": {
+            "侵": 3
+          },
+          "places": {
+            "舌": 2,
+            "齿": 1
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "䑣",
+            "𢒫",
+            "𧡬"
+          ]
+        },
+        {
+          "rep": "欠",
+          "total_comp_size": 3,
+          "mono_m_count": 3,
+          "rimes": {
+            "覃": 1,
+            "凡": 1,
+            "鹽": 1
+          },
+          "places": {
+            "牙喉": 3
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "坎",
+            "欠",
+            "芡"
+          ]
+        },
+        {
+          "rep": "氾",
+          "total_comp_size": 3,
+          "mono_m_count": 3,
+          "rimes": {
+            "凡": 3
+          },
+          "places": {
+            "唇": 3
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "氾",
+            "笵",
+            "范"
+          ]
+        },
+        {
+          "rep": "陝",
+          "total_comp_size": 3,
+          "mono_m_count": 3,
+          "rimes": {
+            "鹽": 3
+          },
+          "places": {
+            "齿": 3
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "㚒",
+            "陝",
+            "𡟨"
+          ]
+        },
+        {
+          "rep": "𢆉",
+          "total_comp_size": 3,
+          "mono_m_count": 3,
+          "rimes": {
+            "覃": 2,
+            "侵": 1
+          },
+          "places": {
+            "舌": 2,
+            "齿": 1
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "南",
+            "湳",
+            "𢆉"
+          ]
+        },
+        {
+          "rep": "𤎭",
+          "total_comp_size": 4,
+          "mono_m_count": 3,
+          "rimes": {
+            "侵": 3
+          },
+          "places": {
+            "舌": 2,
+            "牙喉": 1
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "㐭",
+            "𤎭",
+            "𨟏"
+          ]
+        },
+        {
+          "rep": "合",
+          "total_comp_size": 30,
+          "mono_m_count": 2,
+          "rimes": {
+            "覃": 2
+          },
+          "places": {
+            "牙喉": 2
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "頜",
+            "龕"
+          ]
+        },
+        {
+          "rep": "夾",
+          "total_comp_size": 22,
+          "mono_m_count": 2,
+          "rimes": {
+            "鹽": 1,
+            "添": 1
+          },
+          "places": {
+            "牙喉": 2
+          },
+          "has_tian": true,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "㛍",
+            "䵌"
+          ]
+        },
+        {
+          "rep": "審",
+          "total_comp_size": 2,
+          "mono_m_count": 2,
+          "rimes": {
+            "侵": 2
+          },
+          "places": {
+            "齿": 2
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "審",
+            "瀋"
+          ]
+        },
+        {
+          "rep": "弇",
+          "total_comp_size": 6,
+          "mono_m_count": 2,
+          "rimes": {
+            "鹽": 1,
+            "覃": 1
+          },
+          "places": {
+            "牙喉": 2
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "渰",
+            "黭"
+          ]
+        },
+        {
+          "rep": "心",
+          "total_comp_size": 2,
+          "mono_m_count": 2,
+          "rimes": {
+            "侵": 2
+          },
+          "places": {
+            "齿": 2
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "心",
+            "沁"
+          ]
+        },
+        {
+          "rep": "朕",
+          "total_comp_size": 2,
+          "mono_m_count": 2,
+          "rimes": {
+            "侵": 2
+          },
+          "places": {
+            "舌": 2
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "朕",
+            "螣"
+          ]
+        },
+        {
+          "rep": "染",
+          "total_comp_size": 3,
+          "mono_m_count": 2,
+          "rimes": {
+            "鹽": 2
+          },
+          "places": {
+            "齿": 2
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "染",
+            "𩃵"
+          ]
+        },
+        {
+          "rep": "酓",
+          "total_comp_size": 5,
+          "mono_m_count": 2,
+          "rimes": {
+            "侵": 1,
+            "覃": 1
+          },
+          "places": {
+            "牙喉": 2
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "㱃",
+            "盦"
+          ]
+        },
+        {
+          "rep": "陰",
+          "total_comp_size": 2,
+          "mono_m_count": 2,
+          "rimes": {
+            "侵": 2
+          },
+          "places": {
+            "牙喉": 2
+          },
+          "has_tian": false,
+          "has_tan_xian": false,
+          "sample_chars": [
+            "蔭",
+            "陰"
+          ]
+        }
+      ],
+      "families_p": [
+        {
+          "rep": "合",
+          "total_comp_size": 30,
+          "mono_p_count": 21,
+          "rimes": {
+            "合": 14,
+            "緝": 6,
+            "洽": 1
+          },
+          "has_tie": false,
+          "has_he_xia": false,
+          "sample_chars": [
+            "㪉",
+            "䢔",
+            "佮",
+            "匌",
+            "合",
+            "姶",
+            "拾",
+            "榙",
+            "洽",
+            "湁"
+          ]
+        },
+        {
+          "rep": "夾",
+          "total_comp_size": 22,
+          "mono_p_count": 19,
+          "rimes": {
+            "帖": 13,
+            "洽": 4,
+            "葉": 1,
+            "狎": 1
+          },
+          "has_tie": true,
+          "has_he_xia": true,
+          "sample_chars": [
+            "㛍",
+            "㤲",
+            "㥦",
+            "㾜",
+            "䀹",
+            "䩡",
+            "俠",
+            "匧",
+            "唊",
+            "夾"
+          ]
+        },
+        {
+          "rep": "及",
+          "total_comp_size": 15,
+          "mono_p_count": 11,
+          "rimes": {
+            "緝": 8,
+            "合": 2,
+            "洽": 1
+          },
+          "has_tie": false,
+          "has_he_xia": false,
+          "sample_chars": [
+            "㠷",
+            "伋",
+            "及",
+            "吸",
+            "彶",
+            "急",
+            "扱",
+            "汲",
+            "級",
+            "芨"
+          ]
+        },
+        {
+          "rep": "咠",
+          "total_comp_size": 11,
+          "mono_p_count": 11,
+          "rimes": {
+            "緝": 10,
+            "葉": 1
+          },
+          "has_tie": false,
+          "has_he_xia": false,
+          "sample_chars": [
+            "咠",
+            "戢",
+            "揖",
+            "楫",
+            "湒",
+            "濈",
+            "緝",
+            "葺",
+            "輯",
+            "𠦫"
+          ]
+        },
+        {
+          "rep": "執",
+          "total_comp_size": 12,
+          "mono_p_count": 11,
+          "rimes": {
+            "帖": 5,
+            "緝": 5,
+            "葉": 1
+          },
+          "has_tie": true,
+          "has_he_xia": false,
+          "sample_chars": [
+            "㝪",
+            "䠟",
+            "執",
+            "墊",
+            "蓻",
+            "蟄",
+            "褺",
+            "謺",
+            "𡠗",
+            "𣊓"
+          ]
+        },
+        {
+          "rep": "枼",
+          "total_comp_size": 12,
+          "mono_p_count": 10,
+          "rimes": {
+            "葉": 5,
+            "帖": 4,
+            "洽": 1
+          },
+          "has_tie": true,
+          "has_he_xia": false,
+          "sample_chars": [
+            "䈎",
+            "䐑",
+            "屟",
+            "枼",
+            "渫",
+            "牒",
+            "葉",
+            "褋",
+            "諜",
+            "鍱"
+          ]
+        },
+        {
+          "rep": "疌",
+          "total_comp_size": 11,
+          "mono_p_count": 9,
+          "rimes": {
+            "葉": 6,
+            "洽": 1,
+            "帖": 1,
+            "緝": 1
+          },
+          "has_tie": true,
+          "has_he_xia": false,
+          "sample_chars": [
+            "倢",
+            "婕",
+            "寁",
+            "捷",
+            "疀",
+            "疌",
+            "緁",
+            "蜨",
+            "𧚨"
+          ]
+        },
+        {
+          "rep": "立",
+          "total_comp_size": 8,
+          "mono_p_count": 8,
+          "rimes": {
+            "緝": 5,
+            "合": 3
+          },
+          "has_tie": false,
+          "has_he_xia": false,
+          "sample_chars": [
+            "㕇",
+            "拉",
+            "泣",
+            "立",
+            "笠",
+            "粒",
+            "颯",
+            "鴗"
+          ]
+        },
+        {
+          "rep": "妾",
+          "total_comp_size": 7,
+          "mono_p_count": 7,
+          "rimes": {
+            "葉": 6,
+            "狎": 1
+          },
+          "has_tie": false,
+          "has_he_xia": true,
+          "sample_chars": [
+            "妾",
+            "接",
+            "椄",
+            "淁",
+            "翣",
+            "菨",
+            "鯜"
+          ]
+        },
+        {
+          "rep": "沓",
+          "total_comp_size": 7,
+          "mono_p_count": 7,
+          "rimes": {
+            "合": 7
+          },
+          "has_tie": false,
+          "has_he_xia": false,
+          "sample_chars": [
+            "㛥",
+            "㧺",
+            "䂿",
+            "沓",
+            "涾",
+            "誻",
+            "錔"
+          ]
+        },
+        {
+          "rep": "甲",
+          "total_comp_size": 7,
+          "mono_p_count": 6,
+          "rimes": {
+            "狎": 6
+          },
+          "has_tie": false,
+          "has_he_xia": true,
+          "sample_chars": [
+            "䆘",
+            "匣",
+            "呷",
+            "柙",
+            "狎",
+            "甲"
+          ]
+        },
+        {
+          "rep": "習",
+          "total_comp_size": 8,
+          "mono_p_count": 6,
+          "rimes": {
+            "緝": 5,
+            "葉": 1
+          },
+          "has_tie": false,
+          "has_he_xia": false,
+          "sample_chars": [
+            "槢",
+            "熠",
+            "習",
+            "謵",
+            "騽",
+            "鰼"
+          ]
+        },
+        {
+          "rep": "乏",
+          "total_comp_size": 9,
+          "mono_p_count": 5,
+          "rimes": {
+            "乏": 3,
+            "緝": 1,
+            "盍": 1
+          },
+          "has_tie": false,
+          "has_he_xia": true,
+          "sample_chars": [
+            "㞏",
+            "䍇",
+            "乏",
+            "姂",
+            "泛"
+          ]
+        },
+        {
+          "rep": "占",
+          "total_comp_size": 29,
+          "mono_p_count": 5,
+          "rimes": {
+            "帖": 4,
+            "葉": 1
+          },
+          "has_tie": true,
+          "has_he_xia": false,
+          "sample_chars": [
+            "㚲",
+            "䩞",
+            "帖",
+            "笘",
+            "鉆"
+          ]
+        },
+        {
+          "rep": "巤",
+          "total_comp_size": 7,
+          "mono_p_count": 5,
+          "rimes": {
+            "葉": 4,
+            "盍": 1
+          },
+          "has_tie": false,
+          "has_he_xia": true,
+          "sample_chars": [
+            "儠",
+            "巤",
+            "獵",
+            "臘",
+            "鬣"
+          ]
+        },
+        {
+          "rep": "聶",
+          "total_comp_size": 6,
+          "mono_p_count": 5,
+          "rimes": {
+            "葉": 5
+          },
+          "has_tie": false,
+          "has_he_xia": false,
+          "sample_chars": [
+            "懾",
+            "聶",
+            "讘",
+            "躡",
+            "𣠞"
+          ]
+        },
+        {
+          "rep": "𦐇",
+          "total_comp_size": 5,
+          "mono_p_count": 5,
+          "rimes": {
+            "盍": 5
+          },
+          "has_tie": false,
+          "has_he_xia": true,
+          "sample_chars": [
+            "蹋",
+            "闒",
+            "鰨",
+            "𦐇",
+            "𧮑"
+          ]
+        },
+        {
+          "rep": "劦",
+          "total_comp_size": 4,
+          "mono_p_count": 4,
+          "rimes": {
+            "業": 3,
+            "帖": 1
+          },
+          "has_tie": true,
+          "has_he_xia": false,
+          "sample_chars": [
+            "劦",
+            "拹",
+            "脅",
+            "𣣲"
+          ]
+        },
+        {
+          "rep": "厭",
+          "total_comp_size": 8,
+          "mono_p_count": 4,
+          "rimes": {
+            "葉": 3,
+            "狎": 1
+          },
+          "has_tie": false,
+          "has_he_xia": true,
+          "sample_chars": [
+            "厭",
+            "壓",
+            "嬮",
+            "擪"
+          ]
+        },
+        {
+          "rep": "遝",
+          "total_comp_size": 4,
+          "mono_p_count": 4,
+          "rimes": {
+            "合": 4
+          },
+          "has_tie": false,
+          "has_he_xia": false,
+          "sample_chars": [
+            "䜚",
+            "眔",
+            "遝",
+            "𣝋"
+          ]
+        },
+        {
+          "rep": "邑",
+          "total_comp_size": 5,
+          "mono_p_count": 3,
+          "rimes": {
+            "緝": 3
+          },
+          "has_tie": false,
+          "has_he_xia": false,
+          "sample_chars": [
+            "悒",
+            "挹",
+            "邑"
+          ]
+        },
+        {
+          "rep": "集",
+          "total_comp_size": 5,
+          "mono_p_count": 3,
+          "rimes": {
+            "緝": 2,
+            "合": 1
+          },
+          "has_tie": false,
+          "has_he_xia": false,
+          "sample_chars": [
+            "㗱",
+            "集",
+            "雜"
+          ]
+        },
+        {
+          "rep": "𦔮",
+          "total_comp_size": 5,
+          "mono_p_count": 3,
+          "rimes": {
+            "葉": 3
+          },
+          "has_tie": false,
+          "has_he_xia": false,
+          "sample_chars": [
+            "輒",
+            "𦔮",
+            "𩣘"
+          ]
+        },
+        {
+          "rep": "入",
+          "total_comp_size": 2,
+          "mono_p_count": 2,
+          "rimes": {
+            "緝": 1,
+            "葉": 1
+          },
+          "has_tie": false,
+          "has_he_xia": false,
+          "sample_chars": [
+            "入",
+            "𤴘"
+          ]
+        },
+        {
+          "rep": "十",
+          "total_comp_size": 2,
+          "mono_p_count": 2,
+          "rimes": {
+            "緝": 2
+          },
+          "has_tie": false,
+          "has_he_xia": false,
+          "sample_chars": [
+            "十",
+            "汁"
+          ]
+        },
+        {
+          "rep": "咸",
+          "total_comp_size": 15,
+          "mono_p_count": 2,
+          "rimes": {
+            "洽": 2
+          },
+          "has_tie": false,
+          "has_he_xia": false,
+          "sample_chars": [
+            "䁍",
+            "䶢"
+          ]
+        },
+        {
+          "rep": "弇",
+          "total_comp_size": 6,
+          "mono_p_count": 2,
+          "rimes": {
+            "合": 2
+          },
+          "has_tie": false,
+          "has_he_xia": false,
+          "sample_chars": [
+            "媕",
+            "鞥"
+          ]
+        },
+        {
+          "rep": "業",
+          "total_comp_size": 2,
+          "mono_p_count": 2,
+          "rimes": {
+            "業": 2
+          },
+          "has_tie": false,
+          "has_he_xia": false,
+          "sample_chars": [
+            "業",
+            "鄴"
+          ]
+        },
+        {
+          "rep": "燮",
+          "total_comp_size": 2,
+          "mono_p_count": 2,
+          "rimes": {
+            "帖": 2
+          },
+          "has_tie": true,
+          "has_he_xia": false,
+          "sample_chars": [
+            "燮",
+            "𤫉"
+          ]
+        },
+        {
+          "rep": "臿",
+          "total_comp_size": 4,
+          "mono_p_count": 2,
+          "rimes": {
+            "洽": 2
+          },
+          "has_tie": false,
+          "has_he_xia": false,
+          "sample_chars": [
+            "㛼",
+            "臿"
+          ]
+        },
+        {
+          "rep": "音",
+          "total_comp_size": 13,
+          "mono_p_count": 2,
+          "rimes": {
+            "緝": 1,
+            "合": 1
+          },
+          "has_tie": false,
+          "has_he_xia": false,
+          "sample_chars": [
+            "湆",
+            "罯"
+          ]
+        }
+      ]
+    },
+    "all_plus_shengsheng": {
+      "total_edges": 8011,
+      "num_components": 1013,
+      "top10_component_sizes": [
+        68,
+        60,
+        56,
+        50,
+        50,
+        50,
+        49,
+        48,
+        47,
+        46
+      ],
+      "heavy_bridges_min_side_ge_4": 191,
+      "cross_wl_heavy_bridges_count": 50,
+      "cross_wl_heavy_bridges_top15": [
+        {
+          "u": "㠯",
+          "v": "允",
+          "min_side": 24,
+          "max_side": 44,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "之",
+          "v_wl": "文"
+        },
+        {
+          "u": "屮",
+          "v": "叀",
+          "min_side": 23,
+          "max_side": 37,
+          "edge_types": [
+            "yisheng"
+          ],
+          "u_wl": "月",
+          "v_wl": "元"
+        },
+        {
+          "u": "否",
+          "v": "咅",
+          "min_side": 20,
+          "max_side": 21,
+          "edge_types": [
+            "yisheng"
+          ],
+          "u_wl": "之",
+          "v_wl": "侯"
+        },
+        {
+          "u": "弋",
+          "v": "必",
+          "min_side": 17,
+          "max_side": 27,
+          "edge_types": [
+            "yisheng"
+          ],
+          "u_wl": "職",
+          "v_wl": "質"
+        },
+        {
+          "u": "員",
+          "v": "囗",
+          "min_side": 15,
+          "max_side": 22,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "文",
+          "v_wl": "微"
+        },
+        {
+          "u": "耎",
+          "v": "而",
+          "min_side": 14,
+          "max_side": 22,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "元",
+          "v_wl": "之"
+        },
+        {
+          "u": "而",
+          "v": "需",
+          "min_side": 13,
+          "max_side": 23,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "之",
+          "v_wl": "侯"
+        },
+        {
+          "u": "丩",
+          "v": "句",
+          "min_side": 12,
+          "max_side": 34,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "幽",
+          "v_wl": "侯"
+        },
+        {
+          "u": "屮",
+          "v": "疌",
+          "min_side": 11,
+          "max_side": 49,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "月",
+          "v_wl": "葉"
+        },
+        {
+          "u": "丿",
+          "v": "少",
+          "min_side": 11,
+          "max_side": 19,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "月",
+          "v_wl": "宵"
+        },
+        {
+          "u": "延",
+          "v": "丿",
+          "min_side": 11,
+          "max_side": 19,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "元",
+          "v_wl": "月"
+        },
+        {
+          "u": "枼",
+          "v": "世",
+          "min_side": 11,
+          "max_side": 15,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "葉",
+          "v_wl": "月"
+        },
+        {
+          "u": "厂",
+          "v": "辰",
+          "min_side": 9,
+          "max_side": 20,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "元",
+          "v_wl": "文"
+        },
+        {
+          "u": "寽",
+          "v": "一",
+          "min_side": 9,
+          "max_side": 11,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "月",
+          "v_wl": "質"
+        },
+        {
+          "u": "一",
+          "v": "聿",
+          "min_side": 8,
+          "max_side": 12,
+          "edge_types": [
+            "direct"
+          ],
+          "u_wl": "質",
+          "v_wl": "物"
+        }
+      ],
+      "tian_vs_tan_xian": {
+        "edges_involving_div4": 31,
+        "independent_families_with_div4": 5,
+        "cross_a_edge_count": 4,
+        "cross_a_edges": [
+          "簟(添)<-覃(覃)[direct]",
+          "槏(咸)<-兼(添)[direct]",
+          "驔(添)<-覃(覃)[direct]",
+          "尲(咸)<-兼(添)[direct]"
+        ],
+        "cross_b_edge_count": 0,
+        "cross_b_edges": [],
+        "cooccur_a_families": [
+          [
+            "㓠",
+            {
+              "添": 8,
+              "鹽": 11,
+              "咸": 1
+            }
+          ],
+          [
+            "㕋",
+            {
+              "侵": 27,
+              "覃": 8,
+              "添": 2,
+              "咸": 1,
+              "鹽": 1,
+              "嚴": 1
+            }
+          ],
+          [
+            "㜤",
+            {
+              "覃": 7,
+              "咸": 8,
+              "侵": 4,
+              "添": 2
+            }
+          ],
+          [
+            "㡘",
+            {
+              "鹽": 7,
+              "添": 9,
+              "咸": 2
+            }
+          ]
+        ],
+        "cooccur_b_families": []
+      },
+      "tie_vs_he_xia": {
+        "edges_involving_div4": 26,
+        "independent_families_with_div4": 6,
+        "cross_a_edge_count": 12,
+        "cross_a_edges": [
+          "莢(帖)<-夾(洽)[direct]",
+          "唊(帖)<-夾(洽)[direct]",
+          "㾜(帖)<-夾(洽)[direct]",
+          "俠(帖)<-夾(洽)[direct]",
+          "頰(帖)<-夾(洽)[direct]",
+          "㤲(帖)<-夾(洽)[direct]",
+          "挾(帖)<-夾(洽)[direct]",
+          "㛍(帖)<-夾(洽)[direct]",
+          "匧(帖)<-夾(洽)[direct]",
+          "綊(帖)<-夾(洽)[direct]",
+          "蛺(帖)<-夾(洽)[direct]",
+          "鋏(帖)<-夾(洽)[direct]"
+        ],
+        "cross_b_edge_count": 0,
+        "cross_b_edges": [],
+        "cooccur_a_families": [
+          [
+            "㛍",
+            {
+              "帖": 13,
+              "葉": 1,
+              "洽": 4,
+              "狎": 1
+            }
+          ],
+          [
+            "䈎",
+            {
+              "葉": 5,
+              "帖": 4,
+              "洽": 1
+            }
+          ],
+          [
+            "倢",
+            {
+              "葉": 6,
+              "洽": 1,
+              "帖": 1,
+              "緝": 1
+            }
+          ]
+        ],
+        "cooccur_b_families": [
+          [
+            "㛍",
+            {
+              "帖": 13,
+              "葉": 1,
+              "洽": 4,
+              "狎": 1
+            }
+          ]
+        ]
+      },
+      "fam_count_m_ge2": null,
+      "fam_count_p_ge2": null,
+      "families_m": null,
+      "families_p": null
+    }
+  },
+  "audit3": {
+    "guangyun_seat_distribution": {
+      "並": {
+        "1": 271,
+        "2": 159,
+        "3": 258,
+        "4": 77
+      },
+      "云": {
+        "3": 331
+      },
+      "匣": {
+        "1": 667,
+        "2": 415,
+        "3": 3,
+        "4": 242
+      },
+      "定": {
+        "1": 706,
+        "3": 2,
+        "4": 318
+      },
+      "幫": {
+        "1": 185,
+        "2": 123,
+        "3": 275,
+        "4": 65
+      },
+      "影": {
+        "1": 375,
+        "2": 209,
+        "3": 668,
+        "4": 123
+      },
+      "曉": {
+        "1": 311,
+        "2": 178,
+        "3": 528,
+        "4": 97
+      },
+      "溪": {
+        "1": 371,
+        "2": 207,
+        "3": 373,
+        "4": 132
+      },
+      "滂": {
+        "1": 150,
+        "2": 96,
+        "3": 160,
+        "4": 44
+      },
+      "澄": {
+        "2": 111,
+        "3": 379
+      },
+      "疑": {
+        "1": 270,
+        "2": 121,
+        "3": 365,
+        "4": 80
+      },
+      "端": {
+        "1": 394,
+        "2": 1,
+        "4": 223
+      },
+      "羣": {
+        "2": 3,
+        "3": 720
+      },
+      "見": {
+        "1": 653,
+        "2": 451,
+        "3": 695,
+        "4": 244
+      },
+      "透": {
+        "1": 375,
+        "4": 174
+      }
+    },
+    "qun_to_gutturals": {
+      "total_all_edges": 96,
+      "total_same_div3_edges": 76,
+      "total_cross_div3_edges": 20,
+      "by_target": {
+        "匣": {
+          "all_edges": 6,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 6,
+          "cross_div3_families": 3,
+          "obs_cross_share": 0.3,
+          "bg_non_d3_share": 0.2647,
+          "obs_over_exp_lift": 1.13,
+          "examples": [
+            "環(匣)<-瞏(羣)",
+            "斆(匣)<-臼(羣)",
+            "碣(羣)<-曷(匣)",
+            "竭(羣)<-曷(匣)",
+            "繯(匣)<-瞏(羣)"
+          ]
+        },
+        "見": {
+          "all_edges": 81,
+          "same_div3_edges": 68,
+          "cross_div3_edges": 13,
+          "cross_div3_families": 7,
+          "obs_cross_share": 0.65,
+          "bg_non_d3_share": 0.2705,
+          "obs_over_exp_lift": 2.4,
+          "examples": [
+            "䟒(羣)<-雚(見)",
+            "赶(羣)<-干(見)",
+            "權(羣)<-雚(見)",
+            "邛(羣)<-工(見)",
+            "痙(羣)<-巠(見)"
+          ]
+        },
+        "溪": {
+          "all_edges": 3,
+          "same_div3_edges": 3,
+          "cross_div3_edges": 0,
+          "cross_div3_families": 0,
+          "obs_cross_share": 0.0,
+          "bg_non_d3_share": 0.1304,
+          "obs_over_exp_lift": 0.0,
+          "examples": []
+        },
+        "疑": {
+          "all_edges": 1,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 1,
+          "cross_div3_families": 1,
+          "obs_cross_share": 0.05,
+          "bg_non_d3_share": 0.0942,
+          "obs_over_exp_lift": 0.53,
+          "examples": [
+            "翹(羣)<-堯(疑)"
+          ]
+        },
+        "曉": {
+          "all_edges": 5,
+          "same_div3_edges": 5,
+          "cross_div3_edges": 0,
+          "cross_div3_families": 0,
+          "obs_cross_share": 0.0,
+          "bg_non_d3_share": 0.1088,
+          "obs_over_exp_lift": 0.0,
+          "examples": []
+        },
+        "影": {
+          "all_edges": 0,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 0,
+          "cross_div3_families": 0,
+          "obs_cross_share": 0.0,
+          "bg_non_d3_share": 0.1313,
+          "obs_over_exp_lift": 0.0,
+          "examples": []
+        }
+      }
+    },
+    "qun_to_gutturals_primary_all": {
+      "total_all_edges": 208,
+      "total_same_div3_edges": 162,
+      "total_cross_div3_edges": 46,
+      "by_target": {
+        "匣": {
+          "all_edges": 9,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 9,
+          "cross_div3_families": 3,
+          "obs_cross_share": 0.1957,
+          "bg_non_d3_share": 0.2627,
+          "obs_over_exp_lift": 0.74,
+          "examples": [
+            "環(匣)<-瞏(羣)",
+            "還(匣)<-瞏(羣)",
+            "斆(匣)<-臼(羣)",
+            "楬(羣)<-曷(匣)",
+            "圜(匣)<-瞏(羣)"
+          ]
+        },
+        "見": {
+          "all_edges": 156,
+          "same_div3_edges": 125,
+          "cross_div3_edges": 31,
+          "cross_div3_families": 10,
+          "obs_cross_share": 0.6739,
+          "bg_non_d3_share": 0.274,
+          "obs_over_exp_lift": 2.46,
+          "examples": [
+            "玽(見)<-句(羣)",
+            "茄(羣)<-加(見)",
+            "苟(見)<-句(羣)",
+            "䟒(羣)<-雚(見)",
+            "赶(羣)<-干(見)"
+          ]
+        },
+        "溪": {
+          "all_edges": 19,
+          "same_div3_edges": 18,
+          "cross_div3_edges": 1,
+          "cross_div3_families": 1,
+          "obs_cross_share": 0.0217,
+          "bg_non_d3_share": 0.1301,
+          "obs_over_exp_lift": 0.17,
+          "examples": [
+            "𧼒(羣)<-臤(溪)"
+          ]
+        },
+        "疑": {
+          "all_edges": 4,
+          "same_div3_edges": 3,
+          "cross_div3_edges": 1,
+          "cross_div3_families": 1,
+          "obs_cross_share": 0.0217,
+          "bg_non_d3_share": 0.0917,
+          "obs_over_exp_lift": 0.24,
+          "examples": [
+            "翹(羣)<-堯(疑)"
+          ]
+        },
+        "曉": {
+          "all_edges": 14,
+          "same_div3_edges": 10,
+          "cross_div3_edges": 4,
+          "cross_div3_families": 3,
+          "obs_cross_share": 0.087,
+          "bg_non_d3_share": 0.1101,
+          "obs_over_exp_lift": 0.79,
+          "examples": [
+            "瓊(羣)<-敻(曉)",
+            "藑(羣)<-敻(曉)",
+            "暵(曉)<-堇(羣)",
+            "佝(曉)<-句(羣)"
+          ]
+        },
+        "影": {
+          "all_edges": 6,
+          "same_div3_edges": 6,
+          "cross_div3_edges": 0,
+          "cross_div3_families": 0,
+          "obs_cross_share": 0.0,
+          "bg_non_d3_share": 0.1314,
+          "obs_over_exp_lift": 0.0,
+          "examples": []
+        }
+      }
+    },
+    "yun_wei_to_gutturals": {
+      "total_all_edges": 43,
+      "total_same_div3_edges": 26,
+      "total_cross_div3_edges": 17,
+      "by_target": {
+        "匣": {
+          "all_edges": 5,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 5,
+          "cross_div3_families": 4,
+          "obs_cross_share": 0.2941,
+          "bg_non_d3_share": 0.2647,
+          "obs_over_exp_lift": 1.11,
+          "examples": [
+            "䍿(匣)<-王(云)",
+            "鴞(云)<-号(匣)",
+            "𦈸(云)<-或(匣)",
+            "棫(云)<-或(匣)",
+            "鍰(匣)<-爰(云)"
+          ]
+        },
+        "見": {
+          "all_edges": 10,
+          "same_div3_edges": 6,
+          "cross_div3_edges": 4,
+          "cross_div3_families": 3,
+          "obs_cross_share": 0.2353,
+          "bg_non_d3_share": 0.2705,
+          "obs_over_exp_lift": 0.87,
+          "examples": [
+            "𧻚(云)<-亘(見)",
+            "帷(云)<-佳(見)",
+            "絠(見)<-有(云)",
+            "垣(云)<-亘(見)"
+          ]
+        },
+        "溪": {
+          "all_edges": 1,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 1,
+          "cross_div3_families": 1,
+          "obs_cross_share": 0.0588,
+          "bg_non_d3_share": 0.1304,
+          "obs_over_exp_lift": 0.45,
+          "examples": [
+            "夸(溪)<-于(云)"
+          ]
+        },
+        "疑": {
+          "all_edges": 3,
+          "same_div3_edges": 2,
+          "cross_div3_edges": 1,
+          "cross_div3_families": 1,
+          "obs_cross_share": 0.0588,
+          "bg_non_d3_share": 0.0942,
+          "obs_over_exp_lift": 0.62,
+          "examples": [
+            "譌(疑)<-爲(云)"
+          ]
+        },
+        "曉": {
+          "all_edges": 16,
+          "same_div3_edges": 14,
+          "cross_div3_edges": 2,
+          "cross_div3_families": 2,
+          "obs_cross_share": 0.1176,
+          "bg_non_d3_share": 0.1088,
+          "obs_over_exp_lift": 1.08,
+          "examples": [
+            "眓(曉)<-戉(云)",
+            "賄(曉)<-有(云)"
+          ]
+        },
+        "影": {
+          "all_edges": 8,
+          "same_div3_edges": 4,
+          "cross_div3_edges": 4,
+          "cross_div3_families": 2,
+          "obs_cross_share": 0.2353,
+          "bg_non_d3_share": 0.1313,
+          "obs_over_exp_lift": 1.79,
+          "examples": [
+            "杇(影)<-于(云)",
+            "污(影)<-于(云)",
+            "挨(影)<-矣(云)",
+            "埃(影)<-矣(云)"
+          ]
+        }
+      }
+    },
+    "yun_wei_to_gutturals_primary_all": {
+      "total_all_edges": 66,
+      "total_same_div3_edges": 39,
+      "total_cross_div3_edges": 27,
+      "by_target": {
+        "匣": {
+          "all_edges": 11,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 11,
+          "cross_div3_families": 7,
+          "obs_cross_share": 0.4074,
+          "bg_non_d3_share": 0.2627,
+          "obs_over_exp_lift": 1.55,
+          "examples": [
+            "䍿(匣)<-王(云)",
+            "鴞(云)<-号(匣)",
+            "𦈸(云)<-或(匣)",
+            "棫(云)<-或(匣)",
+            "鄠(匣)<-雩(云)"
+          ]
+        },
+        "見": {
+          "all_edges": 13,
+          "same_div3_edges": 7,
+          "cross_div3_edges": 6,
+          "cross_div3_families": 4,
+          "obs_cross_share": 0.2222,
+          "bg_non_d3_share": 0.274,
+          "obs_over_exp_lift": 0.81,
+          "examples": [
+            "𧻚(云)<-亘(見)",
+            "帷(云)<-佳(見)",
+            "忓(見)<-于(云)",
+            "洹(云)<-亘(見)",
+            "絠(見)<-有(云)"
+          ]
+        },
+        "溪": {
+          "all_edges": 4,
+          "same_div3_edges": 2,
+          "cross_div3_edges": 2,
+          "cross_div3_families": 2,
+          "obs_cross_share": 0.0741,
+          "bg_non_d3_share": 0.1301,
+          "obs_over_exp_lift": 0.57,
+          "examples": [
+            "夸(溪)<-于(云)",
+            "䦱(溪)<-爲(云)"
+          ]
+        },
+        "疑": {
+          "all_edges": 3,
+          "same_div3_edges": 2,
+          "cross_div3_edges": 1,
+          "cross_div3_families": 1,
+          "obs_cross_share": 0.037,
+          "bg_non_d3_share": 0.0917,
+          "obs_over_exp_lift": 0.4,
+          "examples": [
+            "譌(疑)<-爲(云)"
+          ]
+        },
+        "曉": {
+          "all_edges": 23,
+          "same_div3_edges": 21,
+          "cross_div3_edges": 2,
+          "cross_div3_families": 2,
+          "obs_cross_share": 0.0741,
+          "bg_non_d3_share": 0.1101,
+          "obs_over_exp_lift": 0.67,
+          "examples": [
+            "眓(曉)<-戉(云)",
+            "賄(曉)<-有(云)"
+          ]
+        },
+        "影": {
+          "all_edges": 12,
+          "same_div3_edges": 7,
+          "cross_div3_edges": 5,
+          "cross_div3_families": 2,
+          "obs_cross_share": 0.1852,
+          "bg_non_d3_share": 0.1314,
+          "obs_over_exp_lift": 1.41,
+          "examples": [
+            "杇(影)<-于(云)",
+            "欸(影)<-矣(云)",
+            "污(影)<-于(云)",
+            "挨(影)<-矣(云)",
+            "埃(影)<-矣(云)"
+          ]
+        }
+      }
+    },
+    "baseline_bing_div3_to_labials": {
+      "total_all_edges": 69,
+      "total_same_div3_edges": 49,
+      "total_cross_div3_edges": 20,
+      "by_target": {
+        "並": {
+          "all_edges": 22,
+          "same_div3_edges": 15,
+          "cross_div3_edges": 7,
+          "cross_div3_families": 5,
+          "obs_cross_share": 0.35,
+          "bg_non_d3_share": 0.2555,
+          "obs_over_exp_lift": 1.37,
+          "examples": [
+            "蹩(並)<-敝(並)",
+            "䶄(並)<-平(並)",
+            "𢞎(並)<-𤰈(並)",
+            "淜(並)<-朋(並)",
+            "萍(並)<-苹(並)"
+          ]
+        },
+        "幫": {
+          "all_edges": 32,
+          "same_div3_edges": 27,
+          "cross_div3_edges": 5,
+          "cross_div3_families": 3,
+          "obs_cross_share": 0.25,
+          "bg_non_d3_share": 0.2071,
+          "obs_over_exp_lift": 1.21,
+          "examples": [
+            "簸(幫)<-皮(並)",
+            "㝿(幫)<-皮(並)",
+            "波(幫)<-皮(並)",
+            "𤲙(幫)<-弁(並)",
+            "螕(幫)<-𣬈(並)"
+          ]
+        },
+        "滂": {
+          "all_edges": 15,
+          "same_div3_edges": 7,
+          "cross_div3_edges": 8,
+          "cross_div3_families": 4,
+          "obs_cross_share": 0.4,
+          "bg_non_d3_share": 0.1469,
+          "obs_over_exp_lift": 2.72,
+          "examples": [
+            "𤘾(滂)<-平(並)",
+            "頗(滂)<-皮(並)",
+            "破(滂)<-皮(並)",
+            "抨(滂)<-平(並)",
+            "媲(滂)<-𣬈(並)"
+          ]
+        },
+        "明": {
+          "all_edges": 0,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 0,
+          "cross_div3_families": 0,
+          "obs_cross_share": 0.0,
+          "bg_non_d3_share": 0.3905,
+          "obs_over_exp_lift": 0.0,
+          "examples": []
+        }
+      }
+    },
+    "baseline_cheng_div3_to_alveolars": {
+      "total_all_edges": 23,
+      "total_same_div3_edges": 0,
+      "total_cross_div3_edges": 23,
+      "by_target": {
+        "定": {
+          "all_edges": 12,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 12,
+          "cross_div3_families": 3,
+          "obs_cross_share": 0.5217,
+          "bg_non_d3_share": 0.4135,
+          "obs_over_exp_lift": 1.26,
+          "examples": [
+            "逃(定)<-兆(澄)",
+            "跳(定)<-兆(澄)",
+            "謄(定)<-朕(澄)",
+            "誂(定)<-兆(澄)",
+            "桃(定)<-兆(澄)"
+          ]
+        },
+        "端": {
+          "all_edges": 3,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 3,
+          "cross_div3_families": 3,
+          "obs_cross_share": 0.1304,
+          "bg_non_d3_share": 0.2523,
+          "obs_over_exp_lift": 0.52,
+          "examples": [
+            "重(澄)<-東(端)",
+            "懟(澄)<-對(端)",
+            "滯(澄)<-帶(端)"
+          ]
+        },
+        "透": {
+          "all_edges": 8,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 8,
+          "cross_div3_families": 4,
+          "obs_cross_share": 0.3478,
+          "bg_non_d3_share": 0.2148,
+          "obs_over_exp_lift": 1.62,
+          "examples": [
+            "𦭮(澄)<-㐁(透)",
+            "呈(澄)<-𡈼(透)",
+            "眺(透)<-兆(澄)",
+            "篆(澄)<-彖(透)",
+            "椽(澄)<-彖(透)"
+          ]
+        },
+        "泥": {
+          "all_edges": 0,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 0,
+          "cross_div3_families": 0,
+          "obs_cross_share": 0.0,
+          "bg_non_d3_share": 0.1194,
+          "obs_over_exp_lift": 0.0,
+          "examples": []
+        }
+      }
+    }
+  }
+}

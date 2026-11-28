@@ -1,0 +1,5 @@
+**`ACCEPT_FOR_ARXIV`**。前序两项阻断均已解决，回归复核通过。
+
+1. **README 第 39 行与六轨账本一致。** 《澤陂》第三章在 `strict_primary`、`strict_primary_dedup_types`、`inclusive_alt` 三轨计入 `菡萏儼枕`，在 `baxter1992_raw`、`wangli1980_yundu`、`wangli1980_yundu_dedup` 三轨计入 `萏儼枕`。 [README.md:39](F:/codexprojects/wangliandchenxinxiong/README.md:39)
+2. **Model B 两份存档完整复现。** 使用 Python 3.13.12、NumPy 2.2.6、SciPy 1.18.1 全量复跑，JSON 逐字段、Markdown 逐行均完全一致，两份文件的字节也完全一致。Markdown 第 10、19、24 行分别为 `-3.63`、`-0.06`、`0.9616`。固定 Python 和 SciPy 后替换 NumPy 构建，复现了 `L-BFGS-B` 拟合微差。两套环境的交点约为 `0.96153828` 和 `0.96155029`，跨过四位小数舍入边界。该交点仅见于模型存档。 [JSON 交点](F:/codexprojects/wangliandchenxinxiong/outputs/model_b_shijing_phase.json:22479) · [Markdown 结果](F:/codexprojects/wangliandchenxinxiong/outputs/model_b_shijing_phase.md:10)
+3. **回归核验全部通过。** 13 文件投稿包独立重建成功，20 页提取文本与逐页渲染均和发布 PDF 一致。单元测试 **7/7**，输入 SHA-256 校验 **7/7**。 :codex-file-citation{path="F:/codexprojects/wangliandchenxinxiong/paper/main.pdf" purpose="source"}

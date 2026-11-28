@@ -1,0 +1,473 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=0.88in]{geometry}
+\usepackage{fontspec}
+\usepackage{xeCJK}
+% Self-contained SIL OFL 1.1 / TeX Live 2025 filename-loaded fonts (zero Windows system fonts):
+%   NotoSerif-*.ttf (native in arXiv TeX Live 2025, full Latin + IPA ə, ɐ, ɣ support)
+%   PaperCJK-Regular.otf / PaperCJK-Bold.otf (subset from Noto Serif CJK TC, SIL OFL 1.1)
+%   PaperCJK-ExtB.otf (subset from Plangothic P1, SIL OFL 1.1, covering CJK Extension B glyphs)
+\setmainfont{NotoSerif-Regular.ttf}[
+  BoldFont=NotoSerif-Bold.ttf,
+  ItalicFont=NotoSerif-Italic.ttf,
+  BoldItalicFont=NotoSerif-BoldItalic.ttf
+]
+\setCJKmainfont{PaperCJK-Regular.otf}[BoldFont=PaperCJK-Bold.otf, AutoFakeSlant=0.18]
+\setCJKsansfont{PaperCJK-Regular.otf}[BoldFont=PaperCJK-Bold.otf]
+\setCJKmonofont{PaperCJK-Regular.otf}
+\xeCJKsetup{AutoFallBack=true}
+\setCJKfallbackfamilyfont{\CJKrmdefault}{PaperCJK-ExtB.otf}
+
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage[round,authoryear]{natbib}
+\usepackage{microtype}
+\usepackage{caption}
+\usepackage{subcaption}
+\setlength{\emergencystretch}{2.5em}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black,
+  pdftitle={Probabilistic Testing of Old Chinese Phonological Hypotheses: Wang Li vs. Chen Xinxiong Under Negative-Control Calibration},
+  pdfauthor={Independent Computational Historical Phonology Study}
+}
+
+\newfontfamily\extbfont{PaperCJK-ExtB.otf}
+\newcommand{\han}[1]{#1}
+\newcommand{\extb}[1]{{\extbfont #1}}
+\newcommand{\bicS}{\mathrm{BIC}_{\mathrm{series}}}
+\newcommand{\bicN}{\mathrm{BIC}_{\mathrm{tokens}}}
+
+\title{\textbf{Probabilistic Testing of Old Chinese Phonological Hypotheses:\\
+Wang Li vs.\ Chen Xinxiong Under Negative-Control Calibration}}
+
+\author{
+  Independent Computational Historical Phonology Study\\
+  \small Reproducible code, input checksums, and machine-readable ledgers archived in repository
+}
+
+\date{November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Two flagship debates separate Wang Li's pre-Qin 30-rhyme-group (29 in the \emph{Sh\={\i}j\={\i}ng}, merging \han{冬} into \han{侵}) / 32-initial reconstruction of Old Chinese from Chen Xinxiong's 32-rhyme-group system descending from the Zhang--Huang school: (i) whether labially closed syllables (\han{深}/\han{咸攝}, codas $-m$ and $-p$) warrant two groups per coda (\han{侵}/\han{談}, \han{緝}/\han{葉} or \han{盍}) or three (adding \han{添}/\han{帖}), and (ii) how the Middle Chinese voiced velar stop \han{羣} (\emph{Q\'un}) relates to \han{匣} (\emph{Xi\'a}, Chen), \han{溪} (\emph{X\={\i}}, Huang Kan), or an independent $*g$- (Wang Li). Qualitative debates persist because graphic-phonetic exceptions carry no formal statistical penalty, whereas na\"ive unsupervised clustering or edge-level significance tests on \emph{Shu\=ow\'en Ji\v{e}z\`i} (\han{說文解字}) phonetic series suffer from severe false positives caused by series-level overdispersion, Middle Chinese selection contamination, and hub-radical pseudoreplication.
+
+We present a transparent, white-box probabilistic evaluation grounded in Han-dynasty \emph{Shu\=ow\'en} phonetic series (excluding 402 Song-dynasty \emph{X\={\i}nf\`u} \han{新附字} entries and fixing 15 prose/quotation false-positive parses), pure Middle Chinese \emph{Gu\v{a}ngy\`un} (\han{廣韻}) reflexes, and \emph{Sh\={\i}j\={\i}ng} (\han{詩經}) stanza rhymes drawn from \emph{two separately annotated philological sources}---open-source Baxter--List (\texttt{digling/shijing}) annotations and a zero-OC-label rhyme-grouping extraction of all 305 odes from Wang Li's 1980 \emph{Sh\={\i}j\={\i}ng Y\`und\`u} (\han{詩經韻讀}, treated explicitly as a cross-corpus consistency check rather than an out-of-sample test when scoring Wang Li's own partition)---calibrated on six traditional consensus single rhyme groups and paired with direct confirmatory tests of each scholar's published phonetic-series assignments. Our findings narrow and sharpen the empirical verdict:
+(1) Vanilla multinomial clustering fails all six negative controls ($K^*\ge 2$), and a low-rank medial random-effects model (\texttt{Model A}, scored with verified Adaptive Gauss--Hermite Quadrature) still splits three of six controls on $\bicS$ and collapses on $-p$ once Division-4 inertia is modeled. By contrast, a shared-concentration Dirichlet--Multinomial mixture (\texttt{SDM}) retains $K^*=1$ on 6/6 controls under $\bicS$ and does not reject $K=1$ on 5/6 controls under plug-in parametric bootstrap LRT ($B=200$, $p\in[0.070, 0.980]$), flagging only seven-rime \han{純元部} ($p=0.010$, echoing rounding/six-vowel substructure).
+(2) On \han{深}/\han{咸攝}, blind \texttt{SDM} bootstrap LRT does not detect a significant third mixture component ($p=0.194$ for $-m$, where finite-sample power is $42\%$--$78\%$; $p=0.617$ for $-p$, where small-$S$ power is only $13\%$--$20\%$), and $12/12$ ($100\%$) of direct \han{帖}$\leftrightarrow$\han{洽} edges come from the single hub radical \han{夾}. Yet a direct confirmatory test of \citet{chenxinxiong1999guyinyanjiu}'s published 1999 phonetic-head tables shows that Chen's \han{添}/\han{談} and \han{帖}/\han{盍} splits align non-randomly with \emph{Gu\v{a}ngy\`un} reflex distributions inside \han{咸攝} (Monte Carlo whole-family permutation LRT $p=0.0020$ for $-m$, $p=0.0230$ for $-p$), while Wang Li's parsimonious $K=2$ tables still achieve lower supervised \texttt{SDM} $\bicS$ and higher 5-fold cross-validation likelihood. On \emph{Sh\={\i}j\={\i}ng} cross-corpus scoring using Chen 1999's scanned-page primary assignments (\han{萏}=\han{添}, \han{儼}=\han{談} on printed p.\ 473 / PDF p.\ 488), Wang Li $K=2$ achieves lower BIC across all six $-m$ tracks while matching Chen 1999's exact purity on every track ($97.6\%$ on all four all-token tracks, $97.4\%$ BL dedup, $97.5\%$ WL80 dedup: BL \texttt{strict\_primary} $648.9$ vs.\ $652.5$, dedup $594.2$ vs.\ $597.3$; BL \texttt{raw} $635.4$ vs.\ $636.9$; WL80 $630.3$ vs.\ $631.8$, dedup $606.3$ vs.\ $607.8$), with all fixed-fit poem-cluster bootstrap 95\% CIs spanning zero ($[-6.55, +7.21]$ BL \texttt{strict}, $[-6.27, +4.51]$ WL80); moving Appendix cross-listed \han{兼}/\han{臽}(\han{萏})/\han{僉}$\to$\han{談} flips all three evaluation tracks under the two \han{菡}-omitting editions to Chen (BL \texttt{raw} $631.8$ vs.\ $635.4$; WL80 $626.69$ vs.\ $630.29$, $[-9.34, -0.32]$; WL80 dedup $602.71$ vs.\ $606.34$). On $-p$, Wang Li $K=2$ achieves lower BIC and higher purity across all six tracks (BL \texttt{strict\_primary}: $146.4$ vs.\ $165.1$, $91.7\%$ vs.\ $66.7\%$, poem-bootstrap $+8.11$ $[+5.13, +11.80]$, dedup $+4.01$ $[-0.79, +8.17]$; WL80: $149.4$ vs.\ $161.6$, $92.3\%$ vs.\ $69.2\%$, $+4.80$ $[-0.37, +9.55]$, closely matching deduplicated Baxter--List because Wang Li marks reduplicative rhymes once).
+(3) On Old Chinese initials, restricting to strictly directional cross-Division-3 contacts ($\text{Div-3}\to\text{non-Div-3}$) and evaluating each phonetic family once ($\Delta_f = w_f(\text{\han{見}}) - w_f(\text{\han{匣}})$) shows that cross-Div-3 \han{羣}$\to$\han{溪} contacts are rare in \emph{Shu\=ow\'en} ($0/10$ monophonic families, exact 95\% upper bound $30.8\%$; $0/20$ cross-Div-3 edges vs.\ $3$ same-Div-3 edges), shows \han{云}(\han{為}) leaning toward \han{匣} ($36.4\%$ monophonic / $46.1\%$ first-reading family share), and reveals a directional divergence where \han{羣} favors \han{見} over \han{匣} more strongly than \han{云} does ($\overline{\Delta}(\text{\han{羣}})-\overline{\Delta}(\text{\han{云}})=+0.516$, 95\% CI $[-0.149,+1.153]$, Monte Carlo permutation $p=0.162$ on strict monophonic initials; $+0.666$, $[+0.119,+1.182]$, $p=0.0295$ on first readings). We delimit precisely what these graphic-phonetic asymmetries establish relative to Wang Li's, Huang Kan's, and Chen Xinxiong's historical mechanisms.
+\end{abstract}
+
+\section{Introduction}
+
+Reconstructing Old Chinese (OC) phonology relies on indirect witnesses written in a logographic script: rhyming stanzas of the \emph{Sh\={\i}j\={\i}ng} (\han{詩經}, ca.\ 1050--600 BCE), graphic-phonetic series (\emph{xi\'esh\=eng} \han{諧聲}) recorded in the Han-dynasty lexicon \emph{Shu\=ow\'en Ji\v{e}z\`i} (\han{說文解字}, 100 CE), and the Middle Chinese (MC) phonological snapshot preserved in the \emph{Qi\`ey\`un}/\emph{Gu\v{a}ngy\`un} (\han{廣韻}, 1008 CE) \citep{karlgren1957grammata,baxter1992handbook,baxter2014old}. Within modern Chinese philology, two widely taught frameworks---Wang Li's 29/30-rhyme-group and 32-initial framework \citep{wangli1963hanyuyinyun,wangli1980shijingyundu} (where \emph{H\`any\v{u} Y\={\i}ny\`un}, printed pp.\ 158--160 / PDF pp.\ 168--170, presents 29 \emph{Sh\={\i}j\={\i}ng} groups merging \han{冬} into \han{侵} while conditionally noting 30 groups if splitting \han{冬} from \han{侵}, p.\ 159 / PDF p.\ 169, and \emph{Sh\={\i}j\={\i}ng Y\`und\`u}, printed pp.\ 15--18 / PDF pp.\ 23--26, explicitly distinguishes 29 \emph{Sh\={\i}j\={\i}ng} groups from 30 Warring States / pre-Qin groups; see also his 1985 \emph{D\'ay\={\i}} appendix, p.\ 392 / PDF p.\ 400, revising \citealt{wangli1957hanyushigao}) and Chen Xinxiong's 32-rhyme-group system descending from the Zhang--Huang tradition \citep{huangkan1964tantiantiehe,chenxinxiong1999guyinyanjiu,chenxinxiong2005shengyunxue}---diverge on two flagship structural questions that define our intentionally restrained scope:
+\begin{enumerate}
+  \item \textbf{Rhyme-group battle (\han{深}/\han{咸攝}, $-m$ and $-p$):} Across all editions, Wang Li posits strictly two rhyme groups per labial coda (\han{侵}/\han{談} for $-m$, \han{緝}/\han{葉} in \citealt{wangli1963hanyuyinyun}, printed p.\ 159 / PDF p.\ 169, renamed \han{緝}/\han{盍} in \citealt{wangli1980shijingyundu}, printed p.\ 17 / PDF p.\ 25, while explicitly prioritizing \emph{Sh\={\i}j\={\i}ng} rhyming whenever \emph{Sh\={\i}j\={\i}ng} and \emph{xiesheng} conflict, \citealt{wangli1963hanyuyinyun}, p.\ 172 / PDF p.\ 182), whereas Chen Xinxiong posits three (\han{侵}/\han{添}/\han{談} and \han{緝}/\han{帖}/\han{盍}). Philologically, this debate spans four distinct evidentiary layers:
+  (a) \emph{Huang Kan's late 30-group revision} (\han{談添盍怗分四部說}, \citealt{huangkan1964tantiantiehe}, pp.\ 290--298; see \citealt{linyin1978tonglun} on the 19 archaic \emph{b\v{e}nni\v{u}} \han{本紐} and \citealt{chenxinxiong1999guyinyanjiu}, PDF pp.\ 248--250), separating \han{談}/\han{盍} because \han{談}/\han{敢}/\han{闞}/\han{盍} contain only the 19 \emph{b\v{e}nni\v{u}} (treating \han{敢}-rime \han{淰} and \han{盍}-rime \han{讝} as secondary added entries);
+  (b) \emph{Dong Tonghe's xiesheng distribution} (\citealt{dongtonghe1948shanggu}; \citealt{dongtonghe1954zhongguoyuyinshi}, p.\ 135), noting that \han{談}/\han{銜} plus half of \han{鹽} rarely contact \han{覃}/\han{咸}/\han{添} plus the other half of \han{鹽} (with \han{嚴}/\han{凡} and \han{業}/\han{乏} transitional), leading him to distinguish open $*a$ vs.\ central/raised $*e$/$*$\text{ɐ};
+  (c) \emph{Wang Li's internal-subtype caveat} (from \emph{H\`any\v{u} Sh\v{i}g\v{a}o}, quoted in \citealt{chenxinxiong1999guyinyanjiu}, PDF pp.\ 448--449), explicitly acknowledging that \han{葉部} and \han{談部} might each contain two phonetic subclasses ($ap$ vs.\ ɐ$p$, $am$ vs.\ ɐ$m$), albeit with a different MC rime assignment (\han{談銜鹽添} vs.\ \han{咸嚴凡}) than Dong and Chen, while holding in both \citet{wangli1963hanyuyinyun} (pp.\ 162, 165--166 / PDF pp.\ 172, 175--176) and \citet{wangli1980shijingyundu} (pp.\ 31, 36--40 / PDF pp.\ 39, 44--48) that \emph{Sh\={\i}j\={\i}ng} rhyming warrants only two labial groups per coda (explicitly marking \emph{Ode 145.3} \han{澤陂} \han{萏儼枕} as \han{談侵合韻} on printed p.\ 222 / PDF p.\ 230 and criticizing Jiang Yougao's \han{叶音} on p.\ 40 / PDF p.\ 48, revising his earlier remark in 1963, p.\ 162 / PDF p.\ 172); and
+  (d) \emph{Chen Xinxiong's systematic synthesis} (\citealt{chenxinxiong1999guyinyanjiu}, Appendix PDF pp.\ 258--275 and Section 3.3 PDF pp.\ 381--384; \citealt{chenxinxiong2005shengyunxue}, PDF pp.\ 919--920), resolving the 15 disputed phonetic heads cataloged by \citet{hejiuying1984guyun} into a three-vowel array (ə, ɐ, $a$) while specifying explicit phonetic conditions for \emph{du\`izhu\v{a}n}/\emph{p\'angzhu\v{a}n} (\han{對轉}/\han{旁轉}, PDF pp.\ 450--451) and candidly noting that \emph{Sh\={\i}j\={\i}ng} rhyme words alone do not sharply separate \han{談}/\han{添} and \han{盍}/\han{帖} because few such rhyme tokens occur (printed p.\ 343 fn.\ 1 / PDF p.\ 358 fn.\ 1).
+  \item \textbf{Initial-system battle (\han{羣}/\han{云} vs.\ \han{匣}/\han{見}/\han{溪}):} Huang Kan derived \han{羣} from \han{溪} (\han{音略}, \citealt{huangkan1964yinlue}, pp.\ 62--92) and both \han{為}(\han{云}) and \han{喻}(\han{以}) from \han{影}; \citet{zengyunqian1927yumu} separated Division-3 \han{云}(\han{為}) into \han{匣} and Division-4 \han{以} into \han{定}. Wang Li explicitly rejects Huang Kan's \han{並為于影、並羣于溪} as ``unreasonable'' (\citealt{wangli1963hanyuyinyun}, printed p.\ 188 fn.\ 3 / PDF p.\ 198 fn.\ 3), retaining \han{羣} as an independent OC voiced velar stop (32 initials with \han{羣} $g'$ in \citealt{wangli1963hanyuyinyun}, printed pp.\ 189--190 / PDF pp.\ 199--200; 40 initial classes---some sharing reconstructed values---with \han{羣} $[g]$ in \citealt{wangli1980shijingyundu}, printed pp.\ 43--44 / PDF pp.\ 51--52) while stressing that \han{匣} (Divisions 1/2/4) and \han{于}/\han{喻三} (Division 3) stand in complementary distribution (\citealt{wangli1963hanyuyinyun}, p.\ 189 / PDF p.\ 199; \citealt{wangli1980shijingyundu}, p.\ 44 fn.\ 2 / PDF p.\ 52 fn.\ 2; a position on $*g$- shared in essentials by Ding Bangxin, see \citealt{chenxinxiong1999guyinyanjiu}, PDF p.\ 645). Chen Xinxiong argues instead for a shared voiced fricative origin $*{\gamma}$ covering \han{匣}, \han{為}(\han{云}), and \han{羣}, while explicitly noting (i) that same-place \emph{xiesheng} contacts like \han{甘}--\han{鉗} (\han{見}--\han{羣}) cannot by themselves equate \han{羣} with \han{見} (\citealt{karlgren1923analytic}; \citealt{chenxinxiong1999guyinyanjiu}, PDF pp.\ 628--629), (ii) that multi-reading voicing alternations (\han{以聲別義}, e.g., \han{奇}/\han{其}/\han{幾} and \han{蹻}/\han{跪}/\han{櫃}, PDF p.\ 634) separate \han{羣} from \han{見}/\han{溪}, and (iii) that an early conditioned $*{\gamma}j$- stage for \han{為}(\han{云}) allows \han{云} and \han{羣} to diverge historically (PDF pp.\ 645--646).
+\end{enumerate}
+
+\paragraph{Why a Calibrated Probabilistic Framework Is Needed.}
+Traditional philologists did not invoke \han{合韻} or \han{旁轉} arbitrarily---Chen Xinxiong explicitly constrains contact by phonetic proximity and textual philology (\citealt{chenxinxiong1999guyinyanjiu}, PDF pp.\ 450--451; \citealt{chenxinxiong1994xunguxue})---yet qualitative weighting of \emph{Shu\=ow\'en} vs.\ \emph{Sh\={\i}j\={\i}ng} exceptions lacks an explicit likelihood cost. Conversely, na\"ive computational approaches fail in the opposite direction: standard multinomial mixtures or edge-level contingency tests on \emph{Shu\=ow\'en} treat correlated characters inside the same phonetic series as independent draws, producing dramatic false splits even on universally agreed single OC rhyme groups.
+
+Translating Wang Li's metaphor of ``clan migration'' (\han{整族遷徙，到了乙韻裡，仍舊聚族而居}, quoted in \citealt{chenxinxiong1999guyinyanjiu}, PDF p.\ 169 for \han{脂}/\han{微}) into transparent statistical modeling, we place all latent variables on \emph{Shu\=ow\'en} phonetic families rather than MC rimes and enforce three strict safeguards:
+\begin{enumerate}
+  \item \textbf{Audited corpus hygiene and strict Track B isolation:} We remove 402 Song-dynasty \emph{X\={\i}nf\`u} (\han{新附字}) entries, eliminate 15 prose/pronoun/quotation false-positive parses (such as \han{世}$\leftarrow$\han{其} from \han{亦取其聲也}), normalize all 206 \emph{Gu\v{a}ngy\`un} rimes without fallthroughs, and physically isolate Track B blind dataset construction from all OC label tables.
+  \item \textbf{Mandatory negative-control calibration and finite-sample power auditing:} Before interpreting any blind mixture count $K$, we evaluate all models uniformly on six traditional consensus single rhyme groups (\han{陽}, \han{蒸}, \han{純魚}, \han{純東}, \han{純耕}, \han{純元}) and simulate finite-sample detection power on the exact observed family sizes of \han{深}/\han{咸攝}.
+  \item \textbf{Separating blind distributional heterogeneity from confirmatory scholar adjudication:} Because an unconstrained cluster count $K$ does not identify any specific scholar's character table---and even Wang Li noted possible two-subtype structure inside \han{談}/\han{葉}---we pair our blind models with a \emph{direct confirmatory test} of Wang Li's published $K=2$ tables against Chen Xinxiong's published 1999 $K=3$ tables on both \emph{Shu\=ow\'en} (via whole-family permutation within \han{咸攝}) and \emph{Sh\={\i}j\={\i}ng} (via degree-corrected stanza scoring and poem-level cluster bootstrap), alongside blind-vs.-scholar Adjusted Rand Index audits.
+\end{enumerate}
+
+\section{Related Work}
+
+Statistical testing of Old Chinese rhyme co-occurrences was pioneered by \citet{baxter1992handbook} in support of the six-vowel reconstruction ($*i, *e, *a, *u, *o, *\partial$; see also \citealt{zhengzhang2003shanggu,baxter2014old}). \citet{list2017vowel} extended this approach by modeling \emph{Sh\={\i}j\={\i}ng} rhymes as weighted networks to evaluate competing reconstructions via vowel purity, releasing the open-source \texttt{digling/shijing} annotations \citep{digling2017shijing}.
+
+Our work complements this line in three restrained ways: (i) we test both unsupervised MC-reflex distributional heterogeneity (without OC label inputs) and explicit published Wang Li vs.\ Chen Xinxiong tables on identical ordered-sequence and stanza likelihood scales; (ii) we demonstrate empirically why negative-control calibration, Adaptive Gauss--Hermite integration accuracy, and family-level independence are indispensable on \emph{Shu\=ow\'en} data; and (iii) we extend quantitative hypothesis testing to the classical \han{羣}/\han{云} initial debate using strictly directional cross-Division-3 family-level contrasts.
+
+\section{Corpus Construction, Parser Hygiene, and Diagnostic Audits}
+
+\subsection{Primary Sources and Tiered \emph{Shu\=ow\'en} Graph Cleaning}
+All blind Track B models consume exclusively OC-label-free primary tables:
+\begin{itemize}
+  \item \textbf{Middle Chinese reflexes:} The Academia Sinica \emph{Gu\v{a}ngy\`un} table \citep{sinica_ccr_phonology} (\texttt{020 \han{韻書\_廣韻}.xlsx}, 25,528 rows covering all 206 MC rimes and 42 initials). Variant rime labels are normalized (\han{寑}$\to$\han{寢}, \han{㮇}$\to$\han{掭}, \han{晧}$\to$\han{皓}, \han{號}$\to$\han{号}) so zero rimes fall through unmapped; level, rising, and departing rimes (\han{平上去}) are merged into canonical base rimes (mapping \han{腫} to \han{鍾} by default), while entering-tone (\han{入聲}) rimes remain distinct. Each initial maps to one of four coarse OC-conserved places of articulation: labial (\han{唇}), alveolar/coronal (\han{舌}), sibilant/dental (\han{齒}), and velar/laryngeal (\han{牙喉}).
+  \item \textbf{Han-dynasty \emph{Shu\=ow\'en} phonetic edges:} Parsed from the structured \emph{D\`ax\'u}/\emph{Du\`an} \emph{Shu\=ow\'en} corpus \citep{shuowen_corpus_v02} (9,803 unique headwords). We exclude all \textbf{402 Song-dynasty \emph{X\={\i}nf\`u} (\han{新附字}) entries} (Xu Xuan, ca.\ 986 CE), preventing post-Han derivations such as \han{鰈}[\han{盍}]$\leftarrow$\han{枼}[\han{葉}] from contaminating OC graphs. The remaining 9,401 deduplicated headwords represent this digital recension's main-entry count (distinct from the traditional 9,353 \emph{w\'en} count excluding variants; cf.\ \citealt{linyin1971wenzixue,chenxinxiong1994xunguxue}). Guided by \citet{wangning2015hanzi}'s structural tiers, we extract 8,011 explicit phonetic edges: 7,483 direct (\han{X聲}), 214 \emph{y\`ish\=eng} (\han{亦聲}), 305 \emph{sh\v{e}ngsh\=eng} (\han{省聲}), 7 unambiguous full-text direct fallbacks, and 2 full-text \emph{y\`ish\=eng} fallbacks. Crucially, our parser filters out classical quotations (\han{詩曰}/\han{周書曰}, e.g., \extb{𧬨}, \han{鉞}) and descriptive sound/pronoun glosses (\han{取其聲}, \han{象其聲}, \han{無聲}/\han{惡聲}/\han{痛聲}/\han{病聲}, e.g., \han{世}, \han{牟}, \han{秃}, \han{靃}, \han{喈}, \han{謐}, \han{醫}) while preserving genuine phonetics such as \han{从示其聲} (\han{祺}) and \han{从艸無聲} (\han{蕪}); only 12 \texttt{shX} entries containing \han{聲} yield no phonetic edge (8 descriptive sound glosses, 3 OCR-corrupted \texttt{L\han{聲}} strings, and 1 self-loop OCR typo \han{新}). Primary analyses use \texttt{direct+yisheng} (7,706 edges), checked against \texttt{direct\_only} (7,490) and \texttt{+shengsheng} (8,011).
+  \item \textbf{Labial-coda macro-bucket subgraph vs.\ strict single-coda sensitivity:} Naive Union--Find over the full \emph{Shu\=ow\'en} graph creates 46 cross-group heavy bridges (subtrees $\ge 4$ on both sides under \texttt{direct+yisheng}), notably linking \han{枼} ($-p$) to \han{世} (\han{祭}) via \han{枼}$\leftarrow$\han{世}, and \han{疌} ($-p$) to \han{專} via \han{疌}$\leftarrow$\han{屮}, \han{叀}$\leftarrow$\han{屮}, \han{專}$\leftarrow$\han{叀}. Our primary \han{深}/\han{咸攝} graph restricts edges to vertices having at least one MC reading in the homorganic labial-coda macro-bucket $\{\text{\han{深}, \han{咸}}\}$: this blocks cross-place bridges while preserving genuine nasal--stop (\han{陽入對轉}) phonetic series whose root sits in the opposite labial coda (\han{帖}[$-p$]$\leftarrow$\han{占}[$-m$], \han{墊}[$-m$]$\leftarrow$\han{執}[$-p$], \han{泛}[$-m$]$\leftarrow$\han{乏}[$-p$], \han{頜}[$-m$]$\leftarrow$\han{合}[$-p$]). Within a target rime set $\mathcal{R}$, a character is included when it has a unique MC base rime inside $\mathcal{R}$ (``within-bucket monophonic''). Because this differs from strict single-coda connectivity ($-m$-only or $-p$-only vertices, reducing $S/N$ from $47/356\to 43/344$ and $31/188\to 27/177$), unique coarse initial place ($14$ multi-place chars in $-m$, $5$ in $-p$), and global monophony across all 206 \emph{Gu\v{a}ngy\`un} rimes ($29$ and $19$ chars carry outside-bucket readings), we test all three stricter filters in sensitivity runs (Section~\ref{sec:gate}).
+  \item \textbf{\emph{Sh\={\i}j\={\i}ng} stanza rhyme annotations across two separately annotated sources:}
+  (i) \emph{Baxter--List lineage} (\texttt{digling/shijing}, \citealt{baxter1992handbook,list2017vowel,digling2017shijing}): \texttt{strict\_primary} (1,773 sets), \texttt{inclusive\_alt} (1,791 sets), \texttt{baxter1992\_\allowbreak raw} (1,762 sets), and stanza-deduplicated \texttt{strict\_\allowbreak primary\_\allowbreak dedup\_\allowbreak types} (collapsing repeated identical characters within a stanza such as \emph{Ode 5.3} \han{揖揖}/\han{蟄蟄}, while strictly discarding OC reconstruction columns; on $-p$, \texttt{strict\_primary} and \texttt{baxter1992\_\allowbreak raw} produce identical token multisets).
+  (ii) \emph{Second traditional Chinese rhyme edition} (\texttt{wangli1980\_yundu}, 1,745 sets / 5,337 tokens across 297 rhymed odes out of 305, with 8 odes marked \han{無韻}, plus deduplicated \texttt{wangli1980\_\allowbreak yundu\_\allowbreak dedup}): extracted directly from \citet{wangli1980shijingyundu} via \texttt{src/parse\_wangli\_shijing.py}, using parenthetical group-closing tags only as structural delimiters and \textbf{strictly stripping all Wang Li OC rhyme-group labels and IPA reconstructions} before exporting pure Traditional character co-occurrence sets (\texttt{data/wangli1980\_shijing\_rhymes.tsv}). Our parser resolves alternating rhymes (\han{交韻}, \han{與}``X''\han{協}, e.g., \emph{Ode 164.7} \han{常棣} separating \han{合翕} from \han{琴湛}, and backward-linked \emph{Ode 245.8} \han{生民} \han{歆今}), maps Simplified graphs to exact Traditional \emph{Gu\v{a}ngy\`un} orthography by consulting verse-aligned Mao text from \texttt{O\_shijing.tsv} (resolving \emph{Gu\v{a}ngy\`un}-colliding pairs such as \han{叶}$\to$\han{葉}, \han{体}$\to$\han{體}, \han{几}$\to$\han{幾}/\han{几}, \han{广}$\to$\han{廣}, \han{极}$\to$\han{極}, \han{虫}$\to$\han{蟲}, \han{达}$\to$\han{達}), preserves verified printed graphs (e.g., \han{洽} in \emph{Ode 254.2} \han{板} \han{輯洽}, where \texttt{O\_shijing.tsv} carried the non-\emph{Gu\v{a}ngy\`un} graph \han{冾}, and \han{梁}/\han{粱} in \emph{Ode 211} \han{甫田}), and applies five OCR errata verified directly against scanned pages of the 2014 Zhonghua Shuju volume (\emph{Ode 198.3} \han{甘餤} on printed p.\ 275 / PDF p.\ 283, cf.\ intro PDF p.\ 78; \emph{Ode 220} \han{怭} on p.\ 298 / PDF p.\ 306; and three alternating-rhyme cross-reference notes in \emph{Odes 257, 280}, archived with source-file and errata SHA-256 hashes in \texttt{outputs/wangli1980\_parse\_audit.json}). Substantively, Wang Li 1980 marks reduplicative rhymes once per line (\han{業業}$\to$\han{業}, \han{捷捷}$\to$\han{捷}, \han{揖揖}$\to$\han{揖}, \han{駸駸}$\to$\han{駸}), omits \han{菡} in \emph{Ode 145.3} (\han{萏儼枕}), retains \emph{Ode 220.2} (raw rhyme group \han{壬林湛}, yielding \han{壬林} after within-bucket monophonic $-m$ filtering because \han{湛} spans \han{侵}/\han{覃}/\han{咸}) and \emph{Ode 254.2} (\han{輯洽}); because stanza boundaries reflect Wang Li's own rhyme judgments and orthography alignment consults Mao text from \texttt{O\_shijing.tsv}, we treat \texttt{wangli1980\_yundu} strictly as a second-source cross-corpus consistency check rather than an out-of-sample test.
+\end{itemize}
+
+\subsection{Audit 1: Cross-Group Contamination and Initial-Place Structural Zeros}
+Because MC rimes map many-to-many onto OC groups, na\"ive MC buckets for traditional single groups suffer $21\%$--$31\%$ cross-group contamination (Table~\ref{tab:audit1}). While \han{宕攝} (\han{唐}/\han{陽}, $98.5\%$) and \han{曾攝} (\han{登}/\han{蒸}, $91.1\%$) are naturally pure, na\"ive \han{山攝} mixes in 73 \han{真部} and 56 \han{文部} words, \han{遇}/\han{假} mixes in 59 \han{鐸部} and 40 \han{歌部} words, \han{通攝} mixes in 45 \han{冬部} words, and \han{梗攝} mixes in 83 \han{陽部} words. Simultaneously, pure \emph{Gu\v{a}ngy\`un} tabulations expose sharp initial-place structural zeros (Table~\ref{tab:audit1}, lower panel): \han{業} is $100\%$ velar/laryngeal ($63/63$), \han{嚴} has $29/30$ velar/laryngeal and $1$ labial row (zero alveolar/sibilant), \han{寒} has zero labials (all labials entered \han{桓}), and \han{帖}/\han{盍}/\han{葉} have zero labials.
+
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\caption{Audit 1: Purity of na\"ive Middle Chinese (\emph{Gu\v{a}ngy\`un}) rime buckets against audit-only Wang Li labels (\texttt{wl\_sw}/\texttt{wl\_002}; purity denominator is the labeled subset), Wang$\cap$Huang (\texttt{wl\_sw}$\cap$\texttt{hk\_sw}) single-group consensus counts, and empirical \emph{Gu\v{a}ngy\`un} initial-place counts across key rimes (25,528 total entries).}
+\label{tab:audit1}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrl}
+\toprule
+MC Bucket (Na\"ive Selection) & Mono $N$ & Labeled $N$ & Target Purity & Wang$\cap$Huang $N$ & Top Audit Distribution \\
+\midrule
+\han{陽部} (\han{唐}/\han{陽}) & 329 & 329 & \textbf{98.5\%} & 321 & \han{陽}:324, \han{魚}:2, \han{文}:1 \\
+\han{蒸部} (\han{登}/\han{蒸}) & 90 & 90 & \textbf{91.1\%} & 78 & \han{蒸}:82, \han{元}:2, \han{月}:2 \\
+\han{元部} (\han{寒桓刪山元仙先}) & 799 & 794 & 78.8\% & 602 & \han{元}:626, \han{真}:73, \han{文}:56 \\
+\han{魚部} (\han{模魚麻}) & 526 & 524 & 76.9\% & 398 & \han{魚}:403, \han{鐸}:59, \han{歌}:40 \\
+\han{東部} (\han{東冬鍾}) & 255 & 253 & 75.1\% & 187 & \han{東}:190, \han{冬}:45, \han{蒸}:9 \\
+\han{耕部} (\han{庚耕清青}) & 349 & 346 & 68.8\% & 236 & \han{耕}:238, \han{陽}:83, \han{蒸}:11 \\
+\bottomrule
+\end{tabular}}
+
+\vspace{0.55em}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrl}
+\toprule
+MC Rime & Total Rows & \han{唇} (Lab.) & \han{舌} (Alv.) & \han{齒} (Sib.) & \han{牙喉} (Vel./Lar.) & Zero Initial Places \\
+\midrule
+\han{業} & 63 & 0 & 0 & 0 & 63 & \han{唇, 舌, 齒} \\
+\han{嚴} & 30 & 1 & 0 & 0 & 29 & \han{舌, 齒} (1 \han{唇} row) \\
+\han{凡} / \han{乏} & 46 / 12 & 30 / 6 & 2 / 4 & 0 / 0 & 14 / 2 & \han{齒} (labial-heavy) \\
+\han{元} & 329 & 109 & 0 & 1 & 219 & \han{舌} (1 \han{齒} row) \\
+\han{寒} / \han{桓} & 310 / 401 & 0 / 101 & 111 / 86 & 58 / 45 & 141 / 169 & \han{唇} in \han{寒} only \\
+\han{帖} / \han{盍} / \han{葉} & 126 / 104 / 165 & 0 / 0 / 0 & 73 / 57 / 55 & 22 / 13 / 74 & 31 / 34 / 36 & \han{唇} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+We therefore separate our benchmarks cleanly into \textbf{Track A (Negative-Control Calibration)}---two naturally pure MC single groups (\han{陽}, \han{蒸}) plus four contaminated buckets cleaned strictly via Wang Li $\cap$ Huang Kan (\texttt{wl\_sw}$\cap$\texttt{hk\_sw}) consensus single-group labels (\han{純魚}, \han{純東}, \han{純耕}, \han{純元})---and \textbf{Track B (Blind Evaluation)}, whose loader (\texttt{build\_\allowbreak track\_\allowbreak b\_\allowbreak benchmarks}) never reads any OC label table.
+
+\section{Methodology: Transparent White-Box Statistical Models}
+
+\subsection{Unsupervised Mixture Models for Phonetic Series}
+Let a corpus contain $S$ independent phonetic families ($n_s \ge 2$ within-bucket monophonic characters across $R$ target MC base rimes), with sufficient counts $C_{s,p,r}$ by coarse initial place $p$ and rime $r$, and marginal rime counts $x_{s,r} = \sum_p C_{s,p,r}$. All models evaluate the identical ordered-sequence marginal log-likelihood $\sum_{s=1}^S \log P(r_{s,1},\dots,r_{s,n_s}\mid p_{s,1},\dots,p_{s,n_s})$:
+
+\begin{enumerate}
+  \item \textbf{Vanilla Multinomial Mixture (\texttt{MM}):} Conditional i.i.d.\ draws from $\boldsymbol{\mu}_k \in \Delta^{R-1}$ ($KR-1$ parameters), fitted by multi-start EM with post-update responsibility/likelihood evaluation.
+  \item \textbf{Unconstrained vs.\ Shared-$\kappa$ Dirichlet--Multinomial (\texttt{DM} and \texttt{SDM}):} Each family draws $\boldsymbol{\theta}_s \mid (z_s=k) \sim \mathrm{Dirichlet}(\kappa_k \boldsymbol{\mu}_k)$. In unconstrained \texttt{DM} ($K(R+1)-1$ parameters), free $\kappa_k$ frequently hits upper bounds ($\kappa_k\approx 245$) on small clusters. Our gate model \texttt{SDM} shares one bounded concentration $\kappa\in[0.15, 25.0]$ across clusters ($KR$ parameters):
+  \begin{equation}
+    \log P(\mathbf{r}_s \mid z_s=k) = \log\Gamma(\kappa) - \log\Gamma(n_s+\kappa) + \sum_{r=1}^R \Big[\log\Gamma(x_{sr}+\kappa\mu_{kr}) - \log\Gamma(\kappa\mu_{kr})\Big].
+  \end{equation}
+  We compute exact box-constrained MLEs ($\mathrm{reg}=0$) via analytic digamma gradients (verified by finite differences to $<10^{-5}$) and multi-start L-BFGS-B. To calibrate finite-sample likelihood ratios $T = 2(\mathcal{L}_{k_0+1} - \mathcal{L}_{k_0})$ under composite $H_0$, we run a \textbf{plug-in parametric bootstrap LRT} \citep{mclachlan1987bootstrapping} ($B=200$): synthetic corpora with identical family sizes $\{n_s\}$ are simulated from the fitted $k_0$-component \texttt{SDM} without distorting $(\boldsymbol{\mu}, \kappa)$, and \emph{both} observed and simulated data use the same fitting budget (8 restarts + nested warm-start from the $k_0$ optimum into $k_0+1$, yielding 0 raw LRTs below $-10^{-4}$ across all 2,800 replicates). We report exceedance counts, Clopper--Pearson 95\% Monte Carlo CIs, optimizer convergence, and boundary hits.
+  \item \textbf{Diagnostic Place-Masked Medial Mixed Mixture (\texttt{Model A}):} Each family receives Gaussian random effects $\mathbf{u}_s \sim \mathcal{N}(\mathbf{0}, \operatorname{diag}(\boldsymbol{\sigma}^2))$ on linearly independent pure MC rime features $\boldsymbol{\phi}(r)$ (\texttt{kaihe}, \texttt{div3}, \texttt{div2}, and optionally \texttt{div4} as a 4D stress test), combined with a binary pure-\emph{Gu\v{a}ngy\`un} initial-place admissibility bias $b_{p,r} \in \{0, -10^9\}$ (zero-entry places disallowed; training mask fixed on held-out folds):
+  \begin{equation}
+    P(r_w = r \mid z_s=k, p_w, \mathbf{u}_s) = \frac{\exp\!\big(b_{p_w, r} + \eta_{k,r} + \mathbf{u}_s^\top\boldsymbol{\phi}(r)\big)}{\sum_{r'\in\mathcal{R}}\exp\!\big(b_{p_w, r'} + \eta_{k,r'} + \mathbf{u}_s^\top\boldsymbol{\phi}(r')\big)}.
+  \end{equation}
+  Because coarse fixed Gauss--Hermite grids ($Q=6$) suffer severe quadrature aliasing when $\sigma$ is large, we fit via two-stage high-order tensor-product Gauss--Hermite optimization ($Q\in\{31,19,13,7\}$ for $F=1..4$) with exact analytic gradients, and score every reported marginal likelihood, responsibility, and held-out fold via \textbf{Adaptive Gauss--Hermite Quadrature} (\texttt{AGHQ}, \citealt{liu1994note}): exploiting strict concavity of $\log p(\mathbf{z}\mid C_s, k)$, damped backtracking Newton--Raphson locates the unique global mode $\hat{\mathbf{z}}_{s,k}$ and scales quadrature nodes by $H_{s,k}^{-1/2}$, logging residual convergence error $|\mathcal{L}_Q - \mathcal{L}_{Q+2}|$.
+\end{enumerate}
+
+\subsection{Confirmatory Scholar Comparison and Conditional \emph{Sh\={\i}j\={\i}ng} Block Scoring}
+To bridge the identifiability gap between latent cluster count $K$ and specific philological hypotheses, we add a \textbf{Confirmatory Named-Hypothesis Comparison} encoding published family assignments directly from primary sources:
+\begin{itemize}
+  \item \textbf{Wang Li ($K=2$):} \han{侵}/\han{談} ($-m$) and \han{緝}/\han{葉} ($-p$, renamed \han{盍} in 1980) from the published Wang Li table \citep{sinica_ccr_phonology,wangli1963hanyuyinyun,wangli1980shijingyundu}.
+  \item \textbf{Chen Xinxiong ($K=3$):} \han{侵}/\han{添}/\han{談} ($-m$) and \han{緝}/\han{帖}/\han{盍} ($-p$, where Chen's printed text uses \han{怗} for \han{帖}) transcribed directly from \citet{chenxinxiong1999guyinyanjiu} (primary phonetic-head tables: Appendix PDF pp.\ 268, 272--275 and Section 3.3 \han{諧聲偏旁表} PDF pp.\ 381--383; \emph{Sh\={\i}j\={\i}ng} rhyme tables verified on scanned printed pp.\ 342--343 / PDF pp.\ 357--358, \han{旁轉} printed p.\ 473 / PDF p.\ 488, and evolution tables PDF pp.\ 538--541). Scanned printed p.\ 473 / PDF p.\ 488 explicitly glosses \han{萏}(\han{添}) and \han{儼}(\han{談}) in \emph{Ode 145.3}, consistent across the three verified pages with \han{嚴聲}=\han{談} and \han{儼}=\han{談} (PDF pp.\ 383, 541), while PDF p.\ 264 documents \han{萏}'s phonetic series \han{臽聲}, \emph{f\v{a}nqi\`e} \han{徒感切}, and \emph{Gu\v{a}ngy\`un} \han{感} rime; when evolution tables differ (\han{氾} under \han{侵} on p.\ 538, \han{乏} under \han{盍} on p.\ 540), our primary rule follows the Section 3.3 / Appendix phonetic-head tables consistently, and we report explicit sensitivity tests for: (i) \citet{chenxinxiong2005shengyunxue} (PDF pp.\ 919--920, shifting \han{尋}$\to$\han{侵}, \han{斬}$\to$\han{添}, \han{氾}$\to$\han{談} on $-m$ and \han{乏}$\to$\han{盍} on $-p$), and (ii) moving Appendix cross-listed \han{兼}, \han{臽} (carrying singleton \han{萏}), and \han{僉} (PDF pp.\ 273--274) to \han{談}. Full provenance for all 78 heads and 17 \emph{Sh\={\i}j\={\i}ng} singletons is archived in \texttt{outputs/confirmatory\_scholars.json}.
+\end{itemize}
+On \emph{Shu\=ow\'en}, we fit a \textbf{Supervised \texttt{SDM}} ($1+K(R-1)$ parameters, labels $z_s$ fixed) and run a \textbf{Monte Carlo whole-family label-permutation LRT} ($B_{\mathrm{perm}}=1,000$ for primary 1999 specifications; $B_{\mathrm{perm}}=500$ for sensitivity variants) permuting Chen's \han{添}/\han{談} and \han{帖}/\han{盍} labels across his non-\han{侵}/\han{緝} (\han{咸攝}) families while preserving 100\% of within-family overdispersion. Because Chen constructed his head lists and rhyme tables with reference to \emph{Gu\v{a}ngy\`un}, \emph{xiesheng}, and \emph{Sh\={\i}j\={\i}ng} evidence, our supervised \emph{Shu\=ow\'en} permutation test quantifies non-random alignment with \emph{Gu\v{a}ngy\`un} reflexes inside \han{咸攝}, and our direct \emph{Sh\={\i}j\={\i}ng} evaluation quantifies \textbf{cross-corpus consistency} rather than a strictly out-of-sample historical test. We also measure agreement between blind $K=3$ clusters and Chen's 1999 table using the Adjusted Rand Index (\texttt{ARI}, \citealt{hubert1985comparing}).
+
+On \emph{Sh\={\i}j\={\i}ng}, our direct confirmatory scholar evaluation uses \textbf{zero model-inferred singletons} across all six tracks (both Baxter--List and Wang Li 1980): family-linked tokens inherit the scholar's primary phonetic-head label, and all 15 $-m$ and 2 $-p$ singletons are looked up directly from Wang Li's \texttt{002} table (all 17 entries directly attested) and Chen 1999 (printed pp.\ 342--343, 473 / PDF pp.\ 274, 357--358, 381--383, 488, 541, with \han{菡} inherited from \han{函聲}, \han{萏}=\han{添} directly from printed p.\ 473 / PDF p.\ 488, and \han{萏}'s \han{臽聲}/\han{徒感切} series provenance on PDF p.\ 264; Wang Li 1980 introduces no unmapped singletons, since \han{壬}$\in$\han{任}, \han{輯}$\in$\han{咠}, and \han{洽}$\in$\han{合} are \emph{Shu\=ow\'en} family members and \han{餤} is already documented in the singleton ledger). For frozen \emph{blind} \emph{Shu\=ow\'en} partitions, ungrouped singletons are assigned conditioned on both $p_w$ and $r_w$. Let $\mathcal{V}$ be the observed rhyme vocabulary with empirical token shares $f_w$ and cluster masses $M_k = \sum_{w: z_w=k} f_w$. Each stanza $t \in \{1,\dots,T\}$ selects a latent group $c_t$ with prior $\rho_k$ and emits each word $w$ from a degree-corrected block distribution:
+\begin{equation}
+  P(w \mid c_t = k) = \begin{cases}
+    (1 - \epsilon)\,\dfrac{f_w}{M_k}, & \text{if } z_w = k \quad (\text{in-group rhyme}), \\[8pt]
+    \epsilon\,\dfrac{f_w}{1 - M_k}, & \text{if } z_w \neq k \quad (\text{cross-group \han{合韻}}),
+  \end{cases}
+\end{equation}
+with $\epsilon \in (10^{-4}, \min_k(1-M_k)-10^{-4})$ so that (i) $\sum_{w\in\mathcal{V}} P(w\mid c_t=k) = 1$ identically for every $k$ and $K\ge 1$ (verified by unit tests), and (ii) in-group relative odds $(1-\epsilon)/M_k$ strictly exceed out-of-group relative odds $\epsilon/(1-M_k)$ relative to $f_w$ for every cluster. Conditional on empirical $f_w$, we optimize $(\rho, \epsilon)$ by grid search plus bounded refinement and converged EM ($\mathrm{tol}=10^{-10}$), charging $K_{\mathrm{act}}$ parameters ($(K_{\mathrm{act}}-1)$ active priors plus $\epsilon$; zero parameters when $K_{\mathrm{act}}\le 1$), and estimate poem-level sampling variability via a \textbf{poem-level cluster bootstrap} ($B=1,000$ resampling whole-Ode stanza log-likelihoods evaluated at full-sample fitted $(\hat\rho,\hat\epsilon)$). For frozen \emph{Shu\=ow\'en} partitions, we also inspect the observation-normalized weighted sensitivity score
+\begin{equation}
+  J_\lambda(K) = \lambda\!\left(-\frac{\bicS^{\mathrm{SW}}(K)}{2 N_{\mathrm{SW}}}\right) + (1-\lambda)\!\left(-\frac{\mathrm{BIC}^{\mathrm{SJ}}(K)}{2 N_{\mathrm{SJ}}}\right), \qquad \lambda\in[0,1],
+\end{equation}
+solving exact analytic linear crossings $\lambda^*$ (explicitly framed as a weighted sensitivity analysis on fixed candidate partitions rather than a jointly re-optimized generative model).
+
+\subsection{Model C: Strictly Directional Cross-Division-3 Initial Contact Contrasts}
+In \emph{Gu\v{a}ngy\`un}, MC \han{羣} occurs in Division 3 in $720/723$ rows ($99.6\%$) and \han{云}(\han{為}) in $100\%$ of rows, whereas \han{匣} is virtually absent from Division 3 ($<1\%$) while \han{見}/\han{溪} span all four divisions (cf.\ \citealt{longyuchun1960yunjing}, PDF p.\ 287 on rime-table seating, e.g., moving \han{鉗} to Division 3). Model C restricts inference strictly to \textbf{directional cross-Division-3 edges} ($\text{Div-3 source} \leftrightarrow \text{non-Div-3 target}$; same-Div-3 is strictly $3\leftrightarrow 3$), eliminating both the Division-3 bias against \han{匣} and bidirectional/self-edge contamination on voiced baselines (\han{並}, \han{澄}).
+
+To guarantee \textbf{zero family double-counting}, every active phonetic family $f$ casts a unit fractional vote vector $w_f(z)$ summing to 1 across the six guttural targets $\{\text{\han{匣}, \han{見}, \han{溪}, \han{疑}, \han{曉}, \han{影}}\}$ and yields a single scalar contrast $\Delta_f = w_f(\text{\han{見}}) - w_f(\text{\han{匣}}) \in [-1, 1]$. We test \han{羣} vs.\ \han{云} via a Monte Carlo two-sample permutation test ($B=10,000$) and family-cluster bootstrap 95\% CI ($B=5,000$) on $\overline{\Delta}(\text{\han{羣}}) - \overline{\Delta}(\text{\han{云}})$, supplemented by a strictly mutually-exclusive family-majority $2\times 2$ Fisher test (each family touching $\{\text{\han{匣},\han{見}}\}$ assigned once; ties reported separately), family-level exact Clopper--Pearson 95\% CIs for zero-count cells, and dual marginal background baselines (full \emph{Gu\v{a}ngy\`un} non-Div-3 shares and eligible \emph{Shu\=ow\'en} graph non-Div-3 endpoint shares; note that these marginal baselines do not condition on fine division, rounding, rime, or phonetic-head opportunity matching). We report strict monophonic (\texttt{mono}) and first-reading (\texttt{primary}) tracks side-by-side without mixing metrics.
+
+\section{Experimental Results}
+
+\subsection{Negative-Control Calibration, Ablation, and Finite-Sample Power}
+\label{sec:gate}
+
+Table~\ref{tab:gate} and Figure~\ref{fig:fig1} present the unified ablation across all six negative controls, the \han{脂}/\han{微} positive control, and both \han{深}/\han{咸攝} battles.
+
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.6pt}
+\caption{Unified negative-control calibration, positive-control sensitivity, and core blind mixture tests across \texttt{MM}, \texttt{Model A} (binary place mask, \texttt{kh+d3+d2}, AGHQ-scored), and \texttt{SDM}. Columns 2--3 show optimal $K^*$ under $\bicS$. For \texttt{SDM}, we report $\bicS$ ($k_0\to k_1$), LRT statistic $2\Delta\mathrm{LL}$, bootstrap $q_{95}$, and plug-in bootstrap $p$ ($B=200$, 95\% Clopper--Pearson MC CI; 0/2,800 raw LRTs below $-10^{-4}$).}
+\label{tab:gate}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccrrrr}
+\toprule
+Dataset ($S / N / R$) & MM $K^*$ & Mod.\ A $K^*$ & $H_0\!\to\!H_1$ & SDM $\bicS$ ($k_0\!\to\!k_1$) & $2\Delta\mathrm{LL}$ & $q_{95}$ & Boot.\ $p$ [95\% MC CI] \\
+\midrule
+\multicolumn{8}{l}{\textit{Track A: Six Traditional Consensus Single-Group Negative Controls (Expected $K=1$)}} \\
+\han{陽部} \han{唐陽} (34/285/2) & 3 (fail) & \textbf{1} & $1\to 2$ & 300.7 $\to$ 306.9 (\textbf{1}) & 0.83 & 6.55 & \textbf{0.726} [0.658, 0.786] \\
+\han{蒸部} \han{登蒸} (14/60/2) & 2 (fail) & 2 (fail) & $1\to 2$ & 75.1 $\to$ 76.5 (\textbf{1}) & 3.93 & 4.28 & \textbf{0.070} [0.035, 0.109] \\
+\han{純魚部} (44/368/3) & 3 (fail) & \textbf{1} & $1\to 2$ & 456.5 $\to$ 464.9 (\textbf{1}) & 2.97 & 6.08 & \textbf{0.363} [0.294, 0.431] \\
+\han{純東部} (22/178/3) & 3 (fail) & \textbf{1} & $1\to 2$ & 280.4 $\to$ 287.6 (\textbf{1}) & 2.14 & 8.33 & \textbf{0.642} [0.569, 0.707] \\
+\han{純耕部} (25/196/4) & 3 (fail) & 2 (fail) & $1\to 2$ & 368.1 $\to$ 379.5 (\textbf{1}) & 1.51 & 10.75 & \textbf{0.980} [0.950, 0.995] \\
+\han{純元部}$^*$ (72/491/7) & 3 (fail) & 3 (fail) & $1\to 2$ & 1155.0 $\to$ 1157.5 (\textbf{1}) & 27.37 & 17.07 & 0.010$^*$ [0.000, 0.028] \\
+\midrule
+\multicolumn{8}{l}{\textit{Track B-1: Zero-Leakage Positive Control (\han{止}/\han{蟹} Core Bucket)}} \\
+\han{脂微} \han{止蟹} (124/746/5) & 4 & \textbf{2} & $1\to 2$ & 1235.6 $\to$ 1234.5 (\textbf{2}) & 25.24 & 11.86 & \textbf{0.005} [0.000, 0.018] \\
+\han{脂微} \han{止蟹} (124/746/5) & -- & -- & $2\to 3$ & 1234.5 $\to$ 1252.0 (\textbf{2}) & 6.56 & 12.17 & \textbf{0.373} [0.303, 0.441] \\
+\midrule
+\multicolumn{8}{l}{\textit{Track B-2: Zero-Leakage Core Controversies (\han{深}/\han{咸攝}, Unconstrained Component Count $K$)}} \\
+\han{深咸} $-m$ (47/356/9) & 4 & 3$^\dagger$ & $1\to 2$ & 942.2 $\to$ 939.0 (\textbf{2}) & 37.84 & 20.64 & \textbf{0.005} [0.000, 0.018] \\
+\han{深咸} $-m$ (47/356/9) & -- & -- & $2\to 3$ & 939.0 $\to$ 958.3 (\textbf{2}) & 15.37 & 18.69 & \textbf{0.194} [0.138, 0.251] \\
+\han{深咸} $-m$ (47/356/9) & -- & -- & $3\to 4$ & 958.3 $\to$ 978.5 (\textbf{2}) & 14.42 & 15.35 & 0.110 [0.066, 0.156] \\
+\han{深咸} $-p$ (31/188/9) & 3 & 3$^\dagger$ & $1\to 2$ & 490.6 $\to$ 501.2 (1) & 20.31 & 18.82 & \textbf{0.050} [0.021, 0.084] \\
+\han{深咸} $-p$ (31/188/9) & -- & -- & $2\to 3$ & 501.2 $\to$ 523.1 (1) & 9.06 & 15.48 & \textbf{0.617} [0.544, 0.683] \\
+\han{深咸} $-p$ (31/188/9) & -- & -- & $3\to 4$ & 523.1 $\to$ 547.5 (1) & 6.45 & 12.28 & 0.622 [0.549, 0.688] \\
+\bottomrule
+\multicolumn{8}{l}{\scriptsize $^*$On 7-rime \han{純元部}, \texttt{SDM} retains $K^*=1$ on $\bicS$ and 5-fold CV ($-575.87 > -584.55$) but rejects under LRT ($p=0.010$).}\\
+\multicolumn{8}{l}{\scriptsize $^\dagger$Under the 4D stress test (\texttt{kh+d3+d2+div4}), \texttt{Model A} drops to $K^*=2$ on all criteria for $-p$ and on CV/$\bicN$ for $-m$.}
+\end{tabular}}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig1_controls_and_lrt.pdf}
+  \caption{Negative-control calibration and finite-sample bootstrap LRT. (a) Vanilla \texttt{MM} falsely fractures four representative consensus single groups spanning $R=2,3,4,7$ (\han{陽}, \han{純魚}, \han{純耕}, \han{純元}; dashed curves plunging up to $383$ $\bicS$ points; all six controls appear in Table~\ref{tab:gate}), whereas \texttt{SDM} stabilizes at $K=1$ ($\Delta\bicS > 0$). (b) \texttt{SDM} plug-in bootstrap LRT ($B=200$, 95\% Clopper--Pearson MC CIs) does not reject $K=1$ on 5/6 controls (flagging only 7-rime \han{純元部}, $p=0.010$), recovers 2 components in \han{止}/\han{蟹} ($p=0.005$, stopping at $K=2$) and \han{深}/\han{咸} $-m$ ($p=0.005$), and does not detect a significant third component in $-m$ ($p=0.194$) or $-p$ ($p=0.617$).}
+  \label{fig:fig1}
+\end{figure}
+
+Four methodological findings are decisive:
+\begin{enumerate}
+  \item \textbf{Model calibration hierarchy:} Vanilla \texttt{MM} fails 6/6 negative controls ($\bicS$ drops by $12.7$ on \han{蒸部} up to $382.5$ on \han{純元部}). Unconstrained \texttt{DM} stabilizes at $K=1$ on $\bicS$ yet suffers point-mass boundary collapse ($\kappa_k=244.7$) on small clusters. \texttt{Model A} (\texttt{kh+d3+d2}, verified via AGHQ with residual integration error $0.0001$--$0.174$ nats on controls and $0.001$--$0.336$ nats on \han{深}/\han{咸}) still fails 3/6 controls on $\bicS$ (\han{蒸}, \han{耕}, \han{元}) and 4/6 on 5-fold CV; moreover, adding a \texttt{div4} random effect collapses $-p$ back to $K^*=2$ on CV, $\bicS$ ($516.9 < 521.9$), and $\bicN$, and collapses $-m$ to $K^*=2$ on CV and $\bicN$. Thus \texttt{Model A} does \emph{not} pass the negative-control gate and serves strictly as a diagnostic baseline.
+  \item \textbf{\texttt{SDM} achieves 6/6 on $\bicS$ and 5/6 on Bootstrap LRT (with an honest caveat on \han{純元部}):} \texttt{SDM} selects $K^*=1$ on all 6 negative controls under $\bicS$, and does not reject $K=1$ on 5/6 controls under bootstrap LRT ($p\in[0.070, 0.980]$; note that tiny \han{蒸部} $S=14$ hits the upper bound $\hat\kappa_1=25.0$ at $K=2$ with $13/200$ exceedances, 95\% CI $[0.035, 0.109]$). Under 5-fold family CV, \texttt{SDM} selects $K=1$ on 4/6 controls (and on both core $-m$/$-p$ samples) while preferring $K=3$ on \han{陽} and \han{純魚}. On 7-rime \han{純元部}, \texttt{SDM} preserves $K^*=1$ on both $\bicS$ ($1155.0 < 1157.5$) and 5-fold CV ($-575.87 > -584.55$), yet its LRT flags $p=0.010$ ($2\Delta\mathrm{LL}=27.37$); whether this single high-$R$ rejection reflects genuine within-\han{元} vowel/rounding substructure ($*-an/-en/-on$, \citealt{baxter1992handbook}) or liberal plug-in LRT behavior at higher $R$ cannot be separated from one control alone. On Track B-1 (\han{止}/\han{蟹}), \texttt{SDM} recovers two distributional components ($p_{1\to 2}=0.005$, $p_{2\to 3}=0.373$; note that pure MC \han{止}/\han{蟹} contains minor \han{之}/\han{支} spillover alongside \han{脂}/\han{微}, so this validates sensitivity to two-component heterogeneity rather than clean character-level recovery).
+  \item \textbf{Robustness to data-filtering definitions:} Across all three stricter Track B filters, \texttt{SDM} LRT never rejects $K=2\to 3$: strict single-coda graph ($-m$: $S=43$, $p_{1\to 2}=0.005$, $p_{2\to 3}=0.169$; $-p$: $S=27$, $p_{1\to 2}=0.070$, $p_{2\to 3}=0.702$), unique coarse place ($-m$: $p_{2\to 3}=0.194$; $-p$: $p_{1\to 2}=0.035$, $p_{2\to 3}=0.453$), and globally monophonic across all \emph{Gu\v{a}ngy\`un} ($-m$: $S=42$, $p_{1\to 2}=0.005$, $p_{2\to 3}=0.139$; $-p$: $S=28$, $p_{1\to 2}=0.129$, $p_{2\to 3}=0.647$).
+  \item \textbf{Finite-sample power ceiling:} Simulating synthetic corpora ($n=100$ replicates each) on the exact observed family sizes $\{n_s\}$ with fitted $K=2$ concentrations shows why non-rejection must be interpreted carefully: on $-m$ ($S=47, \hat\kappa=2.23$), a strongly separated ($90\%$--$95\%$) third cluster has $42.0\%$ power $[32.2\%, 52.3\%]$ at $\sim 7$ families, $70.0\%$ $[60.0\%, 78.8\%]$ at $\sim 12$ families, and $78.0\%$ $[68.6\%, 85.7\%]$ at $\sim 15.5$ families; on $-p$ ($S=31, \hat\kappa=1.19$), power is only $13.0\%$--$20.0\%$ even for a strongly separated $5$--$10$ family subgroup. Blind \texttt{SDM} therefore achieves moderate-to-good sensitivity ($70\%$--$78\%$ power, still leaving a $22\%$--$30\%$ miss rate) for a large strongly separated third cluster in $-m$, and lacks statistical power to rule out a small localized subgroup in $-p$.
+\end{enumerate}
+
+\subsection{Core Battle 1: Confirmatory Comparison of Wang Li (30) vs.\ Chen Xinxiong (32) on \texorpdfstring{\han{深}/\han{咸攝}}{Shen/Xian}}
+
+Combining our blind \texttt{SDM} gate with direct confirmatory tests of the scholars' published tables yields a sharply differentiated, philologically coherent reconciliation (Table~\ref{tab:confirmatory}, Figure~\ref{fig:fig2}, and Figure~\ref{fig:fig3}).
+
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\caption{Confirmatory named-hypothesis comparison of Wang Li ($K=2$) vs.\ Chen Xinxiong (1999 \emph{G\v{u}y\={\i}n Y\'anji\=u} primary phonetic-head tables, PDF pp.\ 268, 272--275, 381--383, $K=3$, with scanned-page \han{萏}=\han{添} and \han{儼}=\han{談} from printed p.\ 473 / PDF p.\ 488; plus 2005 \emph{Sh\=engy\`unxu\'e} and 1999 Appendix cross-listed \han{兼}/\han{臽}(\han{萏})/\han{僉}$\to$\han{談} variants) on \emph{Shu\=ow\'en} (Supervised \texttt{SDM} + within-\han{咸} permutation LRT: $B=1,000$ primary, $B=500$ sensitivity) and \emph{Sh\={\i}j\={\i}ng} cross-corpus consistency across both annotation sources (zero model-inferred singletons).}
+\label{tab:confirmatory}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrrlll}
+\toprule
+Coda & Hypothesis (Fams) & SW LL & $\bicS$ & 5f-CV & Perm.\ $2\Delta\mathrm{LL}$ ($p$) & BL BIC (Pur.) & BL Dedup & WL80 BIC (Pur.) \\
+\midrule
+\multirow{6}{*}{$-m$}
+ & $K=1$ Null (47) & $-453.79$ & 942.23 & $-463.69$ & -- & 699.18 (100\%) & 640.80 & 677.14 (100\%) \\
+ & \textbf{Wang Li $K=2$} (26/21) & $-406.91$ & \textbf{879.26} & \textbf{$-453.58$} & -- & \textbf{648.94} (97.6\%) & \textbf{594.17} & \textbf{630.29} (97.6\%) \\
+ & Chen Merged $K=2$ (24/23) & $-414.82$ & 895.09 & $-457.53$ & (nested $H_0$) & 648.94 (97.6\%) & 594.17 & 630.29 (97.6\%) \\
+ & \textbf{Chen 1999 $K=3$} (24/16/7) & $-400.61$ & 897.47 & $-513.32$ & \textbf{28.43} ($\mathbf{.0020}$) & 652.48 (97.6\%) & 597.33 & 631.83 (97.6\%) \\
+ & Chen 2005 var.\ (25/15/7) & $-397.79$ & 891.83 & $-511.35$ & \textbf{22.83} ($\mathbf{.0319}$) & 662.62 (95.1\%) & 607.07 & 641.45 (95.1\%) \\
+ & Chen \han{兼臽僉}$\to$\han{談}$^\dagger$ (24/13/10) & $-402.43$ & 901.11 & $-524.25$ & \textbf{24.78} ($\mathbf{.0060}$) & 655.53 (97.6\%) & 600.34 & \textbf{626.69} (97.6\%) \\
+\midrule
+\multirow{4}{*}{$-p$}
+ & $K=1$ Null (31) & $-229.87$ & 490.65 & $-248.85$ & -- & 157.63 (100\%) & 122.73 & 153.89 (100\%) \\
+ & \textbf{Wang Li $K=2$} (14/17)$^*$ & $-208.28$ & \textbf{474.93} & \textbf{$-247.37$} & (nested $H_0$) & \textbf{146.37} (\textbf{91.7\%}) & \textbf{119.51} & \textbf{149.41} (\textbf{92.3\%}) \\
+ & \textbf{Chen 1999 $K=3$} (14/11/6) & $-198.71$ & 483.26 & $-278.07$ & \textbf{19.14} ($\mathbf{.0230}$) & 165.08 (66.7\%) & 129.92 & 161.58 (69.2\%) \\
+ & Chen 2005 \han{乏}$\to$\han{盍} (14/10/7) & $-195.88$ & 477.60 & $-289.40$ & \textbf{24.80} ($\mathbf{.0020}$) & 165.08 (66.7\%) & 129.92 & 161.58 (69.2\%) \\
+\bottomrule
+\end{tabular}}
+\par\vspace{3pt}
+\noindent\parbox{\linewidth}{\scriptsize
+$^*$On $-p$, Wang Li's \han{緝}/\han{葉} (14/17) coincides identically with Chen's nested merger \han{緝} vs.\ [\han{帖}+\han{盍}]. $^\dagger$Carries \han{萏}$\in$\han{臽} to \han{談} alongside Appendix p.\ 273 cross-listed \han{兼}/\han{臽}/\han{僉}; null $q_{95}$ values for the five permutation LRTs are $18.18, 20.97, 18.97, 17.30, 17.00$. Fixed-fit poem-bootstrap $\Delta\mathrm{LL}(\text{Wang}-\text{Chen 1999 primary})$: $-m$ BL \texttt{strict} $-0.09$ $[-6.55,+7.21]$, BL \texttt{raw} $-1.09$ $[-6.16,+4.32]$, WL80 $-1.09$ $[-6.27,+4.51]$ (under \han{兼臽僉}(\han{萏})$\to$\han{談}: WL80 $-3.66$ $[-9.34,-0.32]$); $-p$ BL \texttt{strict} $\mathbf{+8.11}$ $\mathbf{[+5.13,+11.80]}$, BL \texttt{raw} $+8.11$ $[+4.96,+11.79]$, BL \texttt{incl.} $+8.51$ $[+5.53,+12.19]$, BL dedup $+4.01$ $[-0.79,+8.17]$, WL80 $+4.80$ $[-0.37,+9.55]$ (dedup $+4.52$ $[-0.37,+9.00]$).}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig2_shen_xian_heatmap.pdf}
+  \caption{Empirical phonetic-family by \emph{Gu\v{a}ngy\`un} base-rime heatmap for the largest 24 of 47 ($-m$) and 22 of 31 ($-p$) families in \han{深}/\han{咸攝}, ordered strictly by \citet{chenxinxiong1999guyinyanjiu}'s published 1999 phonetic-head assignments (PDF pp.\ 268, 272--275, 381--383; no post-hoc cluster relabeling). Raw counts appear in non-zero cells; rare Ext-B heads are denoted by BMP members: \han{嚴}$^*$ (\extb{𣪏}), \han{蹋}$^*$ (\extb{𦐇}). Visual inspection reveals both the genuine \han{添}/\han{帖} vs.\ \han{談}/\han{銜}/\han{盍}/\han{狎} asymmetry and cross-group heads such as \han{執} (\han{緝}) and \extb{𠩘}[\han{狎}]$\leftarrow$\han{夾}[\han{洽}].}
+  \label{fig:fig2}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig3_shijing_phase_transition.pdf}
+  \caption{(a) Direct confirmatory cross-corpus comparison of \citet{chenxinxiong1999guyinyanjiu}'s $K=3$ primary tables (scanned-page \han{萏}=\han{添}, \han{儼}=\han{談} on p.\ 473 / PDF p.\ 488) against Wang Li's $K=2$ tables (zero model-inferred singletons; WL80 stanza boundaries come from Wang Li 1980 with Traditional orthography aligned via Mao text from \texttt{O\_shijing.tsv}, serving as a cross-corpus consistency check): positive $\Delta\mathrm{BIC}$ favors Wang Li $K=2$ across \emph{Shu\=ow\'en}, BL \texttt{strict\_primary}/\texttt{dedup}, and WL80 on both codas ($-m$: $+18.2, +3.5, +3.2, +1.5^*$; $-p$: $+8.3, +18.7, +10.4, +12.2$), while moving Appendix cross-listed \han{兼}/\han{臽}(\han{萏})/\han{僉}$\to$\han{談} flips WL80 $-m$ to $-3.6$ (inset also shows within-\han{咸} permutation LRT $p=0.0020, 0.0230$). (b) Model B weighted sensitivity curves on frozen \texttt{Model A} (AGHQ) candidate partitions for $-p$: all four plotted curves and background shading correspond to Baxter--List \texttt{strict\_primary} (\texttt{BL}, crossing $K=2\to 3$ at $\lambda^*_{\mathrm{BL}}=0.376$; deduplicated $K=1\to 2$ at $0.175$, $K=2\to 3$ at $0.424$), while dotted vertical lines mark Wang Li 1980 (\texttt{WL80})'s two analytic crossings ($\lambda^*_{\mathrm{WL80}}(1\!\to\!2)=0.123$ and $\lambda^*_{\mathrm{WL80}}(2\!\to\!3)=0.402$; deduplicated $0.144$ and $0.412$).}
+  \label{fig:fig3}
+\end{figure}
+
+\paragraph{1. Chen Xinxiong's 1999 Split Aligns Non-Randomly With \emph{Gu\v{a}ngy\`un} Reflexes.}
+When we fix Chen's documented 1999 phonetic-head lists (\han{添}: 16 families including \han{毚} p.\ 268, \han{尋} p.\ 274, and \han{氾} p.\ 275; \han{談}: 7 families; \han{帖}: 11 families including \han{劦} pp.\ 272, 275; \han{盍}: 6 families) and permute those labels across his non-\han{侵}/\han{緝} families while keeping every family intact, Chen's specific assignment achieves a supervised \texttt{SDM} gain of $2\Delta\mathrm{LL}=28.43$ ($p=0.0020$, $q_{95}=18.18$) on $-m$ and $2\Delta\mathrm{LL}=19.14$ ($p=0.0230$, $q_{95}=17.30$) on $-p$, remaining significant across both the 2005 \emph{Sh\=engy\`unxu\'e} shifts ($p=0.0319$ on $-m$, $p=0.0020$ on $-p$) and moving the three Appendix cross-listed heads (\han{兼}, \han{臽}, \han{僉}) to \han{談} ($p=0.0060$, Table~\ref{tab:confirmatory}). Because Chen compiled his tables with reference to \emph{Gu\v{a}ngy\`un} and \emph{xiesheng} data, this permutation result confirms strong internal alignment between Dong/Chen's classification and MC-reflex asymmetry inside \han{咸攝} (also compatible with Wang Li's acknowledgement of possible $am$/ɐ$m$ and $ap$/ɐ$p$ internal subtypes, \citealt{chenxinxiong1999guyinyanjiu}, PDF pp.\ 448--449), while cross-corpus consistency is evaluated next on \emph{Sh\={\i}j\={\i}ng}.
+
+At the same time, our \textbf{blind-vs.-scholar alignment audit} proves why unconstrained clustering cannot be equated with Chen's system: blind \texttt{Model A} ($K=3$) achieves only moderate agreement with Chen's 1999 table ($\mathrm{ARI}=0.516$ on $-m$, $0.406$ on $-p$; \texttt{SDM} $K=3$: $\mathrm{ARI}=0.518$ and $0.244$). While \texttt{Model A} separates core \han{添}/\han{帖} heads (\han{占}, \han{兼}, \han{僉}, \han{韱}, \han{夾}, \han{枼}, \han{疌}, \han{劦}) from core \han{談}/\han{盍} heads (\han{炎}, \han{監}, \han{詹}, \han{甘}, \han{斬}, \han{甲}, \han{妾}, \extb{𦐇}[\han{蹋}]), it assigns Chen's \han{添}-group heads \han{臽}, \han{奄}, \han{乏}, \han{毚}, \han{欠}, \han{氾}, \han{陝}, \han{弇} to the \han{談}-like cluster, assigns Chen's \han{緝}-group head \han{執} (\han{蟄} in \citealt{chenxinxiong2005shengyunxue}, PDF p.\ 919) into the \han{帖}-like cluster, and splits Chen's \han{帖}-group heads \han{乏}, \han{聶}, \extb{𦔮} into the \han{盍}-like cluster.
+
+\paragraph{2. Localized Edge Concentration vs.\ Family-Level Sparsity.}
+Across \texttt{direct\_only} and \texttt{direct+yisheng}, direct edges from Division-4 \han{添} to \han{談}/\han{銜} are $0/30$ (vs.\ $4/30$ to \han{覃}/\han{咸}, split equally between \han{覃}:2 and \han{兼}:2), and $0/31$ (vs.\ $4/31$) under \texttt{+shengsheng}; for \han{帖}, direct edges to \han{盍}/\han{狎} are $0/26$ vs.\ $12/26$ to \han{洽} across all three tiers. Crucially, however, \textbf{all $12/12$ ($100\%$) of direct \han{帖}$\leftrightarrow$\han{洽} edges belong to the single hub family \han{夾}}. At the independent family level ($1\text{ family}=1\text{ unit}$), the $2\times 2$ co-occurrence table of having \han{添} vs.\ having \han{談}/\han{銜} is $[[0,7],[10,30]]$ across all families ($p=0.164$) and $[[0,5],[9,16]]$ within non-\han{侵} families ($p=0.143$); for \han{帖} vs.\ \han{盍}/\han{狎}, it is $[[1,6],[6,18]]$ ($p=0.490$) and $[[1,6],[6,9]]$ within non-\han{緝} families ($p=0.243$), where the single co-occurring family \han{夾} contains the direct Han \emph{Shu\=ow\'en} edge \extb{𠩘}[\han{狎}]$\leftarrow$\han{夾}[\han{洽}] (\han{从厂夾聲}), creating a two-hop path from \extb{𠩘}[\han{狎}] to \han{夾}'s 13 \han{帖}-rime descendants.
+
+\paragraph{3. Parsimony and Cross-Corpus \emph{Sh\={\i}j\={\i}ng} Consistency.}
+Adding a third cluster's eight additional MC rime parameters does \emph{not} pay for itself on \emph{Shu\=ow\'en}, and yields an instructive coda asymmetry in \emph{Sh\={\i}j\={\i}ng} cross-corpus consistency (Table~\ref{tab:confirmatory}, Figure~\ref{fig:fig3}a):
+\begin{itemize}
+  \item \textbf{On \emph{Shu\=ow\'en} Supervised \texttt{SDM}:} Across all five scholar specifications, Wang Li $K=2$ outperforms Chen $K=3$ on both $\bicS$ ($-m$: $879.26$ vs.\ $897.47$ [1999], $891.83$ [2005], $901.11$ [\han{兼臽僉}$\to$\han{談}]; $-p$: $474.93$ vs.\ $483.26$ [1999], $477.60$ [2005]) and 5-fold family cross-validation ($-m$: $-453.58$ vs.\ $-513.32$; $-p$: $-247.37$ vs.\ $-278.07$).
+  \item \textbf{On Direct \emph{Sh\={\i}j\={\i}ng} Cross-Corpus Scoring Across Both Annotation Sources (zero model-imputed singletons):}
+  On $-m$, under Chen 1999's scanned-page primary assignments (\han{萏}=\han{添} and \han{儼}=\han{談} on printed p.\ 473 / PDF p.\ 488, matching \han{嚴聲}=\han{談} and \han{儼}=\han{談} across verified PDF pp.\ 383, 488, 541, while PDF p.\ 264 documents \han{萏}'s \han{臽聲}/\han{徒感切} provenance and \emph{Gu\v{a}ngy\`un} \han{感} rime), \emph{both} Wang Li and Chen 1999 achieve identical stanza purity across all six tracks ($\mathbf{97.6\%}$ on all four all-token tracks, including Baxter--List \texttt{strict\_primary} [41 stanzas / 103 tokens; 85 family-linked, 18 documented singletons] and Wang Li 1980 \texttt{wangli1980\_yundu} [41/101; 85 family-linked, 16 documented singletons], $\mathbf{97.4\%}$ on BL dedup [39/94], and $\mathbf{97.5\%}$ on WL80 dedup [40/96]): the lone impure stanza is \emph{Ode 145.3} \han{澤陂} (explicitly listed by Chen 1999, printed p.\ 343 / PDF p.\ 358, as \han{侵添談合韻}: \han{萏}[\han{添}]--\han{儼}[\han{談}]--\han{枕}[\han{侵}]). Because Wang Li pays one fewer active stanza-prior parameter, Wang Li $K=2$ achieves lower $\mathrm{BIC}^{\mathrm{SJ}}$ across \emph{all six} primary $-m$ tracks: BL \texttt{strict\_primary} $648.94$ vs.\ $652.48$ (dedup $594.17$ vs.\ $597.33$; inclusive $663.76$ vs.\ $667.39$; fixed-fit poem-bootstrap $\Delta\mathrm{LL}=-0.09$ $[-6.55, +7.21]$), BL \texttt{baxter1992\_raw} $635.39$ vs.\ $636.92$ ($\Delta\mathrm{LL}=-1.09$ $[-6.16, +4.32]$), and WL80 $630.29$ vs.\ $631.83$ (dedup $606.34$ vs.\ $607.79$; $\Delta\mathrm{LL}=-1.09$ $[-6.27, +4.51]$), while Chen 2005 worsens further ($662.62$ BL \texttt{strict}, $641.45$ WL80, $95.1\%$) due to \han{斬}$\to$\han{添} in \emph{Ode 191.1}. Crucially, all six fixed-fit poem-bootstrap 95\% CIs span zero, confirming a genuine log-likelihood near-tie on $-m$; indeed, under our Appendix cross-listed sensitivity moving \han{兼}/\han{臽}(\han{萏})/\han{僉}$\to$\han{談} (PDF p.\ 273), \emph{Ode 145.3} becomes $\{\text{\han{談}}:2,\text{\han{侵}}:1\}$ whenever \han{菡} is omitted (while filtered \emph{Ode 265.3} \han{玷貶} stays pure in \han{添}), flipping all three evaluation tracks under the two \han{菡}-omitting editions (\texttt{baxter1992\_raw}, \texttt{wangli1980\_yundu}, and \texttt{wangli1980\_yundu\_dedup}) to Chen: BL \texttt{raw} $631.78$ vs.\ $635.39$ ($\Delta\mathrm{LL}=-3.66$ $[-9.22, -0.36]$), WL80 $626.69$ vs.\ $630.29$ ($\Delta\mathrm{LL}=-3.66$ $[-9.34, -0.32]$), and WL80 dedup $602.71$ vs.\ $606.34$ ($\Delta\mathrm{LL}=-3.66$ $[-9.345, -0.321]$).
+  On $-p$, Wang Li $K=2$ achieves lower $\mathrm{BIC}^{\mathrm{SJ}}$ across \emph{all six tracks} and both Chen editions: under Baxter--List (12 stanzas / 31 tokens; 29 family-linked, 2 singletons \han{軜}, \han{隰}), purity drops from $\mathbf{91.7\%}$ to $\mathbf{66.7\%}$, $\mathrm{BIC}^{\mathrm{SJ}}$ worsens by $+18.7$ ($146.37$ vs.\ $165.08$; dedup $119.51$ vs.\ $129.92$), and fixed-fit poem-cluster bootstrap $\Delta\mathrm{LL}(\text{Wang}-\text{Chen})$ is strictly positive on \texttt{strict\_primary} ($\mathbf{+8.11}$ $\mathbf{[+5.13, +11.80]}$), \texttt{baxter1992\_raw} ($\mathbf{+8.11}$ $\mathbf{[+4.96, +11.79]}$), and \texttt{inclusive\_alt} ($\mathbf{+8.51}$ $\mathbf{[+5.53, +12.19]}$), narrowing to $+4.01$ $[-0.79, +8.17]$ ($95.2\%$ of fixed-fit resamples $>0$) when deduplicated. On \texttt{wangli1980\_yundu} (13 stanzas / 29 tokens, rescuing pure \han{緝} \emph{Ode 254.2} \han{輯洽}; dedup 13/28), Wang Li preserves $\mathbf{92.3\%}$ purity vs.\ Chen's $\mathbf{69.2\%}$ and wins BIC by $+12.17$ ($149.41$ vs.\ $161.58$; dedup $145.11$ vs.\ $156.70$), while the fixed-fit poem-bootstrap gap is $+4.80$ $[-0.37, +9.55]$ ($96.6\%$ positive resamples; dedup $+4.52$ $[-0.37, +9.00]$, $95.9\%$ positive)---closely matching deduplicated Baxter--List and showing that Baxter--List's strictly positive all-token CIs were boosted by double-counting reduplicatives (\han{業業}, \han{捷捷}). Every cross-group stanza penalized against Chen 1999 is explicitly documented as \han{合韻} in \citet{chenxinxiong1999guyinyanjiu} (verified directly on scanned printed pp.\ 342--343 / PDF pp.\ 357--358, preserving Chen's printed graph \han{怗} for \han{帖} and white-on-black \han{反白} graphs): \emph{Ode 60.2} (\han{芄蘭}: \han{葉韘韘甲}, mono-filtered to \han{葉}/\han{甲}), \emph{Ode 167.4} (\han{采薇}: \han{業捷}), \emph{Ode 260.7} (\han{烝民}: \han{業捷及} under \han{緝怗盍合韻}, p.\ 342 / PDF p.\ 357), and \emph{Ode 304.7} (\han{長發}: \han{葉業} under \han{怗盍合韻}, p.\ 343 / PDF p.\ 358, matching Wang Li 1980 \han{盍部} \han{葉業}). This statistical pattern directly echoes \citet{chenxinxiong1999guyinyanjiu}'s own candid observation on printed p.\ 343 fn.\ 1 / PDF p.\ 358 fn.\ 1 that \emph{Sh\={\i}j\={\i}ng} rhymes alone do not sharply separate \han{談}/\han{添} and \han{盍}/\han{怗} because so few relevant rhyme words occur.
+  \item \textbf{Model B Frozen-Partition Sensitivity:} Evaluating frozen \emph{blind} partitions confirms both consistent cross-source behavior and high sensitivity to the partition generator: on blind \texttt{SDM} partitions for $-p$, \emph{Sh\={\i}j\={\i}ng} prefers $K=2$ over $K=3$ across both sources (BL $149.58$ vs.\ $156.70$; WL80 $153.59$ vs.\ $157.45$, crossing $K=2\to 1$ at $\lambda^*=0.8217$ BL / $0.1560$ WL80), and on \han{脂}/\han{微} selects $K=2$ on BL ($4474.53$ vs.\ $4475.42$) and nearly ties $K=3$/$K=2$ on WL80 ($3935.03$ vs.\ $3935.22$, crossing $3\to 2$ at $\lambda^*=0.0183$; cf.\ Wang Li's firsthand tally of $84$ pure vs.\ $26$ \han{合韻} out of $110$ \han{脂}/\han{微} rhyming loci [\han{押韻處}] in \citealt{wangli1963hanyuyinyun}, printed p.\ 165 / PDF p.\ 175). On blind \texttt{SDM} for $-m$, $K=2$ outperforms $K=3$ on both sources (BL $656.57$ vs.\ $667.46$; WL80 $635.41$ vs.\ $646.20$), yet the lowest \emph{Sh\={\i}j\={\i}ng} BIC across all six tracks actually occurs at \emph{nominal $K=4$ with $3$ active clusters in \emph{Sh\={\i}j\={\i}ng}} (BL $653.03$, WL80 $631.87$, crossing $K=4\to 2$ at $\lambda^*=0.2364$ BL / $0.2398$ WL80) even though blind \texttt{SDM} bootstrap LRT does not reject $K=2\to 3$ ($p=0.194$) or $3\to 4$ ($p=0.110$). On frozen \texttt{Model A} (AGHQ) partitions, $-p$ exhibits an analytic trade-off crossing into $K=3$ at $\lambda^*=0.3758$ on BL \texttt{strict\_primary}/\texttt{raw} ($0.3745$ inclusive; dedup $K=1\to 2$ at $0.1749$, $K=2\to 3$ at $0.4236$) and on \texttt{wangli1980\_yundu} crosses $K=1\to 2$ at $\lambda^*=0.1226$ and $K=2\to 3$ at $\lambda^*=0.4023$ (dedup $0.1442$ and $0.4122$; Figure~\ref{fig:fig3}b), whereas on $-m$ \texttt{Model A}'s blind $K=3$ favors $K=3$ on both sources across all six tracks. This partition-generator sensitivity underscores why direct confirmatory testing of published scholar tables is far more reliable than blind $\lambda$-curves alone.
+\end{itemize}
+
+\subsection{Core Battle 2: Old Chinese Initials \texorpdfstring{\han{羣} and \han{云}(\han{為})}{Qun and Yun} on the Fair Cross-Div-3 Track}
+
+Table~\ref{tab:modelc} and Figure~\ref{fig:fig4} report Model C's strictly directional ($\text{Div-3}\to\text{non-Div-3}$) contact profiles and family-level difference-in-differences tests across both \texttt{mono} and \texttt{primary} reading rules.
+
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.4pt}
+\caption{Model C strictly directional cross-Division-3 ($\text{Div-3}\to\text{non-Div-3}$) contact profiles for MC \han{羣}, \han{云}(\han{為}), and voiced stop baselines (\han{並}, \han{澄}), with family-equal-weighted shares, 95\% family bootstrap CIs ($B=5,000$), and lifts relative to both \emph{Gu\v{a}ngy\`un} (GY) and \emph{Shu\=ow\'en} (SW) non-Div-3 backgrounds.}
+\label{tab:modelc}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrrrrr}
+\toprule
+Track & Source $\to$ Target & Same-d3 & Cross-d3 & Fams & Edge\% & Fam\% [95\% Boot.\ CI] & GY / SW BG\% & Fam Lift (GY/SW) \\
+\midrule
+\multirow{8}{*}{\texttt{mono}}
+ & \han{羣} $\to$ \han{匣} (Chen) & 0 & 6 & 3 & 30.0\% & 26.0\% [0.0, 56.0] & 26.5 / 27.3 & 0.98$\times$ / 0.95$\times$ \\
+ & \han{羣} $\to$ \han{見} (stop contact) & 68 & \textbf{13} & \textbf{7} & 65.0\% & \textbf{64.0\%} [34.0, 90.0] & 27.1 / 31.5 & \textbf{2.37$\times$} / \textbf{2.03$\times$} \\
+ & \han{羣} $\to$ \han{溪} (Huang Kan) & 3 & \textbf{0} & \textbf{0} & 0.0\% & \textbf{0.0\%} (CP $\le 30.8\%$) & 13.0 / 11.9 & \textbf{0.00$\times$} / \textbf{0.00$\times$} \\
+ \cmidrule(lr){2-9}
+ & \han{云} $\to$ \han{匣} (Consensus) & 0 & \textbf{5} & \textbf{4} & 29.4\% & \textbf{36.4\%} [9.1, 63.6] & 26.5 / 27.3 & \textbf{1.37$\times$} / \textbf{1.33$\times$} \\
+ & \han{云} $\to$ \han{見} & 6 & 4 & 3 & 23.5\% & 22.7\% [0.0, 50.0] & 27.1 / 31.5 & 0.84$\times$ / 0.72$\times$ \\
+ & \han{云} $\to$ \han{影} (Huang Kan) & 4 & 4 & 2 & 23.5\% & 15.2\% [0.0, 36.4] & 13.1 / 12.2 & 1.15$\times$ / 1.24$\times$ \\
+ \cmidrule(lr){2-9}
+ & \han{並} $\to$ \han{並} (lab.\ baseline) & 15 & 7 & 5 & 35.0\% & \textbf{47.6\%} [21.4, 76.2] & 25.6 / 27.3 & 1.86$\times$ / 1.74$\times$ \\
+ & \han{澄} $\to$ \han{定} (alv.\ baseline) & 0 & 12 & 3 & 52.2\% & 26.6\% [6.2, 53.1] & 41.3 / 45.7 & 0.64$\times$ / 0.58$\times$ \\
+\midrule
+\multirow{8}{*}{\texttt{primary}}
+ & \han{羣} $\to$ \han{匣} (Chen) & 0 & 9 & 3 & 19.6\% & 16.4\% [0.0, 35.2] & 26.3 / 27.4 & 0.62$\times$ / 0.60$\times$ \\
+ & \han{羣} $\to$ \han{見} (stop contact) & 125 & \textbf{31} & \textbf{10} & 67.4\% & \textbf{58.0\%} [33.6, 80.7] & 27.4 / 31.2 & \textbf{2.12$\times$} / \textbf{1.86$\times$} \\
+ & \han{羣} $\to$ \han{溪} (Huang Kan) & 18 & 1 & 1 & 2.2\% & 6.2\% [0.0, 18.8] & 13.0 / 12.3 & 0.48$\times$ / 0.51$\times$ \\
+ \cmidrule(lr){2-9}
+ & \han{云} $\to$ \han{匣} (Consensus) & 0 & \textbf{11} & \textbf{7} & 40.7\% & \textbf{46.1\%} [21.1, 72.2] & 26.3 / 27.4 & \textbf{1.76$\times$} / \textbf{1.68$\times$} \\
+ & \han{云} $\to$ \han{見} & 7 & 6 & 4 & 22.2\% & 21.1\% [2.8, 44.4] & 27.4 / 31.2 & 0.77$\times$ / 0.68$\times$ \\
+ & \han{云} $\to$ \han{影} (Huang Kan) & 7 & 5 & 2 & 18.5\% & 11.7\% [0.0, 30.0] & 13.1 / 11.9 & 0.89$\times$ / 0.98$\times$ \\
+ \cmidrule(lr){2-9}
+ & \han{並} $\to$ \han{並} (lab.\ baseline) & 31 & 14 & 8 & 35.0\% & \textbf{48.2\%} [25.4, 70.9] & 26.7 / 28.7 & 1.80$\times$ / 1.68$\times$ \\
+ & \han{澄} $\to$ \han{定} (alv.\ baseline) & 0 & 20 & 7 & 45.5\% & 40.0\% [16.9, 64.1] & 41.5 / 45.2 & 0.96$\times$ / 0.89$\times$ \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig4_initials_fair_track.pdf}
+  \caption{Model C strictly directional cross-Division-3 initial contact shares (family-equal-weighted with 95\% family bootstrap CIs) for \han{羣} (red) vs.\ \han{云}/\han{為} (blue) against both \emph{Gu\v{a}ngy\`un} (dashed) and \emph{Shu\=ow\'en} (dotted) non-Div-3 backgrounds. Zero-count \han{羣}$\to$\han{溪} on \texttt{mono} displays its exact Clopper--Pearson 95\% upper bound ($\le 30.8\%$ of families). Inset boxes show zero-double-counting family difference-in-differences $\overline{\Delta}(\text{\han{羣}})-\overline{\Delta}(\text{\han{云}})$ and two-sided permutation $p$-values.}
+  \label{fig:fig4}
+\end{figure}
+
+Three clear, carefully scoped conclusions emerge:
+\begin{enumerate}
+  \item \textbf{Directional cross-Div-3 \han{羣}$\to$\han{溪} contacts are rare in \emph{Shu\=ow\'en}:} On \texttt{mono}, directional cross-Div-3 \han{羣}$\leftrightarrow$\han{溪} occurs in $0/10$ families (exact family-level Clopper--Pearson 95\% CI $[0.0\%, 30.8\%]$) and $0/20$ cross-Div-3 edges (while same-Div-3 retains $3$ \han{羣}$\leftrightarrow$\han{溪} edges; we do not compute an edge-level binomial CI because edges correlate within families). On \texttt{primary}, cross-Div-3 \han{羣}$\leftrightarrow$\han{溪} occurs in $1/16$ families ($1/46$ cross-Div-3 edges vs.\ $18$ same-Div-3 edges, $0.48\times$ GY / $0.51\times$ SW lift).
+  \item \textbf{Consensus \han{云}(\han{為})$\to$\han{匣} is directionally supported:} \han{匣} is the highest-ranking non-Div-3 partner of \han{云} on both tracks: $36.4\%$ family share ($1.37\times$ GY / $1.33\times$ SW lift, 4/11 families) on \texttt{mono} and $46.1\%$ $[21.1\%, 72.2\%]$ ($1.76\times$ / $1.68\times$, 7/12 families) on \texttt{primary}.
+  \item \textbf{Directional divergence between \han{羣} and \han{云}, with reading-rule sensitivity and philological caveats:} On both tracks, \han{羣} contacts non-Div-3 \han{見} far more frequently than \han{匣} (\texttt{mono}: $64.0\%$ vs.\ $26.0\%$, $\overline{\Delta}(\text{\han{羣}})=+0.380$ $[-0.120,+0.800]$; \texttt{primary}: $58.0\%$ vs.\ $16.4\%$, $\overline{\Delta}(\text{\han{羣}})=+0.416$ $[+0.051,+0.744]$), whereas \han{云} leans toward \han{匣} ($\overline{\Delta}(\text{\han{云}})=-0.136$ on \texttt{mono}, $-0.250$ on \texttt{primary}). Crucially, the statistical strength of the zero-double-counting family difference-in-differences depends on the reading rule:
+  \begin{itemize}
+    \item On \textbf{\texttt{mono}} ($10$ \han{羣} / $11$ \han{云} families), $\overline{\Delta}(\text{\han{羣}})-\overline{\Delta}(\text{\han{云}}) = +0.516$ (95\% CI $[-0.149, +1.153]$, two-sided Monte Carlo permutation $p=0.162$, one-sided $p=0.084$; mutually exclusive family-majority $2\times 2$: $[[3,6],[4,3]]$, $p=0.615$; clustered edges $[[6,13],[5,4]]$, $p=0.409$).
+    \item On \textbf{\texttt{primary}} ($16$ \han{羣} / $12$ \han{云} families), the identical direction reaches conventional family-level significance: $\overline{\Delta}(\text{\han{羣}})-\overline{\Delta}(\text{\han{云}}) = +0.666$ (95\% CI $[+0.119, +1.182]$, two-sided Monte Carlo permutation $p=0.0295$, one-sided $p=0.0215$; mutually exclusive family $2\times 2$: $[[3,9],[5,2]]$, $p=0.074$; clustered edges $[[9,31],[11,6]]$, $p=0.0052$, \texttt{direct\_only} $p=0.0066$).
+  \end{itemize}
+  Our voiced baselines show how voiced stops behave under identical directional filtering: \han{並} retains strong voiced-to-voiced alignment ($47.6\%$ \texttt{mono} / $48.2\%$ \texttt{primary}, $1.86\times$/$1.80\times$ GY lift), while \han{澄} splits across voiced \han{定} ($52.2\%$ edge share / $26.6\%$ family share on \texttt{mono}; $45.5\%$ edge / $40.0\%$ family on \texttt{primary}) and voiceless stops \han{端}/\han{透}.
+  \emph{Scope boundary:} As \citet{chenxinxiong1999guyinyanjiu} (PDF pp.\ 628--629, 634, 645--646) rightly emphasizes, frequent \han{羣}$\leftrightarrow$\han{見} contact does not equate \han{羣} with \han{見}, monophonic filtering omits multi-reading \han{以聲別義} voicing pairs, and his conditioned $*{\gamma}$ vs.\ $*{\gamma}j$ trajectory already permits \han{羣} and \han{云} to diverge. More broadly, strictly adjudicating Huang Kan's conditioned \han{溪}-shift, Wang Li's independent $*g$-, and Chen's conditioned $*{\gamma}$/$*{\gamma}j$ split requires explicit contact-probability predictions under matched division, rounding, rime, and phonetic-head opportunities beyond marginal GY/SW frequencies. What Model C establishes cleanly is a descriptive empirical asymmetry: in \emph{Shu\=ow\'en} cross-Div-3 graphic contacts, \han{羣}$\to$\han{溪} is rare while \han{羣} pairs markedly more often with \han{見} than \han{云} does, aligning naturally with Wang Li's (and Ding Bangxin's) independent $*g$- though statistical strength on strict monophonic series remains bounded by small sample size ($N_{\mathrm{fam}}=10$).
+\end{enumerate}
+
+\section{Discussion, Limitations, and Reproducibility}
+
+\paragraph{Synthesis Within Identifiable Boundaries.}
+Enforcing negative-control calibration, quadrature verification, and primary-source confirmatory testing (with zero model-imputed singletons) overturns na\"ive conclusions in both directions. Stopping at Pilot 0 multinomial clustering would have falsely proclaimed an overwhelming victory for $K=3$ everywhere; conversely, stopping at blind \texttt{SDM} LRT non-rejection ($p=0.194, 0.617$) would have missed that Chen Xinxiong's 1999 \han{添}/\han{談} and \han{帖}/\han{盍} tables align non-randomly with \emph{Gu\v{a}ngy\`un} reflex distributions inside \han{咸攝} ($p=0.0020, 0.0230$). Placed side-by-side, the evidence favors a disciplined synthesis:
+\begin{itemize}
+  \item \textbf{Where Wang Li and Chen Xinxiong agree against Huang Kan:} \texttt{SDM} confirms two-component distributional heterogeneity in \han{止}/\han{蟹} ($p=0.005$, halting at $K=2$), directional cross-Div-3 \han{羣}$\to$\han{溪} contacts are rare in \emph{Shu\=ow\'en} ($0/10$ monophonic families, while $3$ same-Div-3 edges remain), and \han{云}$\to$\han{匣} is directionally supported.
+  \item \textbf{Where Wang Li and Chen Xinxiong disagree:} On \han{深}/\han{咸攝}, Chen's 1999 tables show non-random alignment with \emph{Gu\v{a}ngy\`un} reflexes ($p=0.0020, 0.0230$), blind \texttt{SDM} does not detect a significant third component (selecting $K=2$ on $-m$ $\bicS$, $K=1$ on $-p$ $\bicS$, and $K=1$ on 5-fold CV), and Wang Li's parsimonious $K=2$ tables achieve lower supervised \texttt{SDM} $\bicS$ and higher 5-fold CV. On \emph{Sh\={\i}j\={\i}ng} cross-corpus scoring across both annotation sources, Wang Li $K=2$ achieves lower BIC than Chen 1999 primary (\han{萏}=\han{添}, \han{儼}=\han{談}, p.\ 473 / PDF p.\ 488) across all six $-m$ tracks ($648.9$ vs.\ $652.5$ BL \texttt{strict}, $630.3$ vs.\ $631.8$ WL80; all fixed-fit poem-bootstrap CIs spanning zero, with Appendix cross-listed \han{兼}/\han{臽}(\han{萏})/\han{僉}$\to$\han{談} flipping all three evaluation tracks under the two \han{菡}-omitting editions to Chen: BL \texttt{raw} $631.8$ vs.\ $635.4$, WL80 $626.69$ vs.\ $630.29$, and WL80 dedup $602.71$ vs.\ $606.34$); on $-p$, Wang Li wins BIC across all six tracks ($146.4$ vs.\ $165.1$ BL; $149.4$ vs.\ $161.6$ WL80; purity $91.7\%$--$92.3\%$ vs.\ $66.7\%$--$69.2\%$), with fixed-fit poem-bootstrap CIs strictly positive on Baxter--List all-token tracks ($+8.11$ $[+5.13, +11.80]$ \texttt{strict}, $[+4.96, +11.79]$ \texttt{raw}, $+8.51$ $[+5.53, +12.19]$ \texttt{inclusive}) and narrowly spanning zero once reduplicatives are not double-counted ($+4.01$ $[-0.79, +8.17]$ BL dedup; $+4.80$ $[-0.37, +9.55]$ WL80). On initials, \han{羣} diverges directionally from \han{云} toward \han{見}, aligning naturally with Wang Li's independent $*g$- (reaching family-level Monte Carlo permutation $p=0.0295$ on \texttt{primary}, though $p=0.162$ on strict \texttt{mono}).
+\end{itemize}
+
+\paragraph{Limitations and Planned v2.0 Scope.}
+Four limitations remain transparent by design:
+(1) \emph{Small effective family counts} ($S=31$ on $-p$, $10$--$16$ \han{羣} families) impose hard statistical power limits ($13\%$--$20\%$ on blind $-p$ \texttt{SDM});
+(2) \emph{Chronological layering} between Western Zhou \emph{Sh\={\i}j\={\i}ng} rhymes and Han \emph{Shu\=ow\'en} graphic analyses motivates incorporating pre-Qin Warring States bamboo-slip loanwords (\han{簡帛通假}) in future work;
+(3) \emph{Rhyme-edition provenance symmetry}: while adding \texttt{wangli1980\_yundu} alongside Baxter--List removes single-lineage dependence, its orthography alignment consults Mao text from \texttt{O\_shijing.tsv} and scoring Wang Li's $K=2$ partition on Wang Li's own 1980 stanza boundaries constitutes a cross-corpus consistency check (and under Appendix cross-listed \han{兼}/\han{臽}(\han{萏})/\han{僉}$\to$\han{談}, Chen 1999 still edges ahead on WL80 $-m$); digitizing Qing-era or Chen-school rhyme editions (Jiang Yougao, Duan Yucai, or Chen 1999's complete rhyme tables) remains a valuable future complement; and
+(4) \emph{Departing-tone $*-s$}, \emph{multi-reading voicing morphology} (\han{破讀}), and opportunity-matched contact models for OC initials lie outside our current identifiable scope.
+
+\paragraph{Reproducibility.}
+All external data paths are configurable via environment variables (\texttt{SHUOWEN\_\allowbreak ENTRIES\_\allowbreak JSONL}, \texttt{SINICA\_\allowbreak DATA\_\allowbreak DIR}, and optional \texttt{WANGLI\_\allowbreak SHIJING\_\allowbreak MD} for regenerating the tracked pure-character snapshot \texttt{data/wangli1980\_shijing\_rhymes.tsv} and its source/errata checksum ledger \texttt{outputs/wangli1980\_parse\_audit.json} via \texttt{python -m src.parse\_wangli\_shijing}), with 7-file SHA-256 verification against the published manifest via \texttt{python -m src.reproduce\_all \allowbreak --checksums} and 7 unit test suites verifying exact analytic gradients, AGHQ convergence, exact emission normalization across $K=1..4$, parser regression rules, complete \emph{Gu\v{a}ngy\`un} rime mapping, Wang Li 1980 orthography/alternating-rhyme/errata hygiene, and directional Model C invariants. Measured wall-clock runtimes on a 16-thread desktop CPU (Windows 11, Python 3.13) are: Phase 1 + Model C + unit tests $\approx 15\text{ s}$; Confirmatory scholar comparison (all 5 specs $\times$ 6 \emph{Sh\={\i}j\={\i}ng} tracks) $\approx 260\text{ s}$; Model B (6 \emph{Sh\={\i}j\={\i}ng} tracks) $\approx 300\text{ s}$; Phase 2 12-core AGHQ ablation $\approx 451\text{ s}$; and 12-core \texttt{SDM} bootstrap LRT + CV + sensitivity + power analysis $\approx 447\text{ s}$.
+
+\appendix
+\section{Transparent Family-Level Ledgers}
+
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{All Han-dynasty \emph{Shu\=ow\'en} phonetic families containing within-bucket monophonic \han{添} ($-m$) or \han{帖} ($-p$) characters (labial-coda macro-bucket $\{\text{\han{深},\han{咸}}\}$, \texttt{direct+yisheng}, excluding Song \emph{X\={\i}nf\`u} entries), with documented \citet{chenxinxiong1999guyinyanjiu} group labels.}
+\label{tab:ledger_tian}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llcrl}
+\toprule
+Coda & Phonetic Head & Chen 1999 & Mono $n_s$ & \emph{Gu\v{a}ngy\`un} Base-Rime Breakdown \\
+\midrule
+\multirow{7}{*}{$-m$ (\han{添})}
+ & \han{今} & \han{侵} & 40 & \han{侵}:27, \han{覃}:8, \han{添}:2, \han{咸}:1, \han{鹽}:1, \han{嚴}:1 \\
+ & \han{占} & \han{添} & 20 & \han{鹽}:11, \han{添}:8, \han{咸}:1 \\
+ & \han{兼} & \han{添} & 18 & \han{添}:9, \han{鹽}:7, \han{咸}:2 \\
+ & \han{朁} & \han{侵} & 10 & \han{侵}:5, \han{覃}:3, \han{添}:1, \han{鹽}:1 \\
+ & \han{覃} & \han{侵} & 10 & \han{覃}:6, \han{添}:2, \han{侵}:2 \\
+ & \han{執} & \han{緝}$^*$ & 3 & \han{添}:3 (\han{陽入對轉} from $-p$ root \han{執}) \\
+ & \han{夾} & \han{帖}$^*$ & 2 & \han{鹽}:1, \han{添}:1 (\han{陽入對轉} from $-p$ root \han{夾}) \\
+\midrule
+\multirow{7}{*}{$-p$ (\han{帖})}
+ & \han{夾} & \han{帖} & 19 & \han{帖}:13, \han{洽}:4, \han{葉}:1, \textbf{\han{狎}:1} (direct edge \extb{𠩘}$\leftarrow$\han{夾}, 2-hop to \han{帖}) \\
+ & \han{執} & \han{緝} & 11 & \han{帖}:5, \han{緝}:5, \han{葉}:1 \\
+ & \han{枼} & \han{帖} & 10 & \han{葉}:5, \han{帖}:4, \han{洽}:1 \\
+ & \han{疌} & \han{帖} & 9 & \han{葉}:6, \han{洽}:1, \han{帖}:1, \han{緝}:1 \\
+ & \han{占} & \han{帖} & 5 & \han{帖}:4, \han{葉}:1 \\
+ & \han{劦} & \han{帖} & 4 & \han{業}:3, \han{帖}:1 \\
+ & \han{燮} & \han{帖} & 2 & \han{帖}:2 \\
+\bottomrule
+\multicolumn{5}{l}{\scriptsize $^*$Cross-coda labial-root heads mapped into their homorganic $-m$ counterpart (\han{侵}/\han{添}) in confirmatory $-m$ scoring.}
+\end{tabular}}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Summary of all cross-Division-3 monophonic initial contact families for \han{羣} (10 families, 20 edges) and \han{云}(\han{為}) (11 families, 17 edges), listing each family's representative phonetic head (highest parent out-degree) and representative edges (full edge lists in \texttt{outputs/model\_c\_initials.json}).}
+\label{tab:ledger_initials}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llll}
+\toprule
+Source & Representative Phonetic Head & Cross-Div-3 Counts & Representative Edges (Child $\leftarrow$ Parent) \\
+\midrule
+\multirow{6}{*}{\han{羣}}
+ & \han{瞏} & \han{匣}:3, \han{見}:2 & \han{環}(\han{匣})$\leftarrow$\han{瞏}(\han{羣}), \han{獧}(\han{見})$\leftarrow$\han{瞏}(\han{羣}) \\
+ & \han{單} (\han{雚} sub-branch) & \han{見}:4 & \han{權}(\han{羣})$\leftarrow$\han{雚}(\han{見}), \han{䟒}(\han{羣})$\leftarrow$\han{雚}(\han{見}) \\
+ & \han{甘} & \han{見}:3 & \han{鉗}(\han{羣})$\leftarrow$\han{甘}(\han{見}), \han{拑}(\han{羣})$\leftarrow$\han{甘}(\han{見}) \\
+ & \han{曷} & \han{匣}:2 & \han{碣}(\han{羣})$\leftarrow$\han{曷}(\han{匣}), \han{竭}(\han{羣})$\leftarrow$\han{曷}(\han{匣}) \\
+ & \han{臼} & \han{匣}:1 & \han{斆}(\han{匣})$\leftarrow$\han{臼}(\han{羣}) \\
+ & 5 single-edge fams (\han{工}/\han{干}/\han{巠}/\han{及}/\han{堯}) & \han{見}:4, \han{疑}:1 & \han{邛}$\leftarrow$\han{工}, \han{赶}$\leftarrow$\han{干}, \han{痙}$\leftarrow$\han{巠}, \han{㠷}$\leftarrow$\han{及}, \han{翹}$\leftarrow$\han{堯} \\
+\midrule
+\multirow{5}{*}{\han{云}(\han{為})}
+ & \han{或} & \han{匣}:2 & \han{棫}(\han{云})$\leftarrow$\han{或}(\han{匣}), \extb{𦈸}(\han{云})$\leftarrow$\han{或}(\han{匣}) \\
+ & 3 \han{匣}-only fams (\han{爰}/\han{王}/\han{号}) & \han{匣}:3 & \han{鍰}$\leftarrow$\han{爰}, \han{䍿}$\leftarrow$\han{王}, \han{鴞}$\leftarrow$\han{号} \\
+ & 3 \han{見}-contact fams (\han{亘}/\han{圭}/\han{有}) & \han{見}:4, \han{曉}:1 & \han{垣}$\leftarrow$\han{亘}, \han{帷}$\leftarrow$\han{佳}, \han{絠}/\han{賄}$\leftarrow$\han{有} \\
+ & 2 \han{影}-contact fams (\han{于}/\han{台}) & \han{影}:4, \han{溪}:1 & \han{杇}/\han{污}/\han{夸}$\leftarrow$\han{于}, \han{挨}/\han{埃}$\leftarrow$\han{矣} \\
+ & 2 other fams (\han{戉}/\han{爲}) & \han{曉}:1, \han{疑}:1 & \han{眓}$\leftarrow$\han{戉}, \han{譌}$\leftarrow$\han{爲} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\clearpage
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

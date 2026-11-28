@@ -1,0 +1,5685 @@
+{
+  "direct_plus_yisheng__mono": {
+    "qun": {
+      "source": "羣",
+      "n_active_cross_families": 10,
+      "total_div3_src_edges": 96,
+      "total_same_div3_edges": 76,
+      "total_cross_div3_edges": 20,
+      "by_target": {
+        "匣": {
+          "all_div3_src_edges": 6,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 6,
+          "cross_div3_families": 3,
+          "fam_fractional_votes": 2.6,
+          "edge_share": 0.3,
+          "edge_share_ci95": [
+            0.0,
+            0.5652
+          ],
+          "edge_exact_cp_ci95": [
+            0.1189,
+            0.5428
+          ],
+          "fam_vote_share": 0.26,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.56
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0667,
+            0.6525
+          ],
+          "bg_non_div3_share": 0.2647,
+          "bg_shuowen_non_div3_share": 0.2731,
+          "lift_edge": 1.13,
+          "lift_fam": 0.98,
+          "lift_fam_shuowen_bg": 0.95,
+          "p_edge_vs_bg": 0.799929,
+          "p_edge_vs_shuowen_bg": 0.803121
+        },
+        "見": {
+          "all_div3_src_edges": 81,
+          "same_div3_edges": 68,
+          "cross_div3_edges": 13,
+          "cross_div3_families": 7,
+          "fam_fractional_votes": 6.4,
+          "edge_share": 0.65,
+          "edge_share_ci95": [
+            0.3684,
+            0.9231
+          ],
+          "edge_exact_cp_ci95": [
+            0.4078,
+            0.8461
+          ],
+          "fam_vote_share": 0.64,
+          "fam_vote_share_ci95": [
+            0.34,
+            0.9
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.3475,
+            0.9333
+          ],
+          "bg_non_div3_share": 0.2705,
+          "bg_shuowen_non_div3_share": 0.315,
+          "lift_edge": 2.4,
+          "lift_fam": 2.37,
+          "lift_fam_shuowen_bg": 2.03,
+          "p_edge_vs_bg": 0.000431,
+          "p_edge_vs_shuowen_bg": 0.002628
+        },
+        "溪": {
+          "all_div3_src_edges": 3,
+          "same_div3_edges": 3,
+          "cross_div3_edges": 0,
+          "cross_div3_families": 0,
+          "fam_fractional_votes": 0,
+          "edge_share": 0.0,
+          "edge_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "edge_exact_cp_ci95": [
+            0.0,
+            0.1684
+          ],
+          "fam_vote_share": 0.0,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0,
+            0.3085
+          ],
+          "bg_non_div3_share": 0.1304,
+          "bg_shuowen_non_div3_share": 0.119,
+          "lift_edge": 0.0,
+          "lift_fam": 0.0,
+          "lift_fam_shuowen_bg": 0.0,
+          "p_edge_vs_bg": 0.098609,
+          "p_edge_vs_shuowen_bg": 0.159717
+        },
+        "疑": {
+          "all_div3_src_edges": 1,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 1,
+          "cross_div3_families": 1,
+          "fam_fractional_votes": 1.0,
+          "edge_share": 0.05,
+          "edge_share_ci95": [
+            0.0,
+            0.2105
+          ],
+          "edge_exact_cp_ci95": [
+            0.0013,
+            0.2487
+          ],
+          "fam_vote_share": 0.1,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.3
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0025,
+            0.445
+          ],
+          "bg_non_div3_share": 0.0942,
+          "bg_shuowen_non_div3_share": 0.0908,
+          "lift_edge": 0.53,
+          "lift_fam": 1.06,
+          "lift_fam_shuowen_bg": 1.1,
+          "p_edge_vs_bg": 1.0,
+          "p_edge_vs_shuowen_bg": 1.0
+        },
+        "曉": {
+          "all_div3_src_edges": 5,
+          "same_div3_edges": 5,
+          "cross_div3_edges": 0,
+          "cross_div3_families": 0,
+          "fam_fractional_votes": 0,
+          "edge_share": 0.0,
+          "edge_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "edge_exact_cp_ci95": [
+            0.0,
+            0.1684
+          ],
+          "fam_vote_share": 0.0,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0,
+            0.3085
+          ],
+          "bg_non_div3_share": 0.1088,
+          "bg_shuowen_non_div3_share": 0.0801,
+          "lift_edge": 0.0,
+          "lift_fam": 0.0,
+          "lift_fam_shuowen_bg": 0.0,
+          "p_edge_vs_bg": 0.158566,
+          "p_edge_vs_shuowen_bg": 0.400858
+        },
+        "影": {
+          "all_div3_src_edges": 0,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 0,
+          "cross_div3_families": 0,
+          "fam_fractional_votes": 0,
+          "edge_share": 0.0,
+          "edge_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "edge_exact_cp_ci95": [
+            0.0,
+            0.1684
+          ],
+          "fam_vote_share": 0.0,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0,
+            0.3085
+          ],
+          "bg_non_div3_share": 0.1313,
+          "bg_shuowen_non_div3_share": 0.122,
+          "lift_edge": 0.0,
+          "lift_fam": 0.0,
+          "lift_fam_shuowen_bg": 0.0,
+          "p_edge_vs_bg": 0.098488,
+          "p_edge_vs_shuowen_bg": 0.161667
+        }
+      },
+      "family_ledger": [
+        {
+          "component_id": "䁵",
+          "family_rep": "瞏",
+          "counts": {
+            "匣": 3,
+            "見": 2
+          },
+          "votes": {
+            "匣": 0.6,
+            "見": 0.4
+          },
+          "examples": [
+            "環(匣,d124)<-瞏(羣,d3)",
+            "獧(見,d124)<-瞏(羣,d3)",
+            "懁(見,d124)<-瞏(羣,d3)",
+            "繯(匣,d124)<-瞏(羣,d3)",
+            "轘(匣,d124)<-瞏(羣,d3)"
+          ]
+        },
+        {
+          "component_id": "䚭",
+          "family_rep": "單",
+          "counts": {
+            "見": 4
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "䟒(羣,d3)<-雚(見,d124)",
+            "權(羣,d3)<-雚(見,d124)",
+            "𢑆(羣,d3)<-雚(見,d124)",
+            "蠸(羣,d3)<-雚(見,d124)"
+          ]
+        },
+        {
+          "component_id": "拑",
+          "family_rep": "甘",
+          "counts": {
+            "見": 3
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "黚(羣,d3)<-甘(見,d124)",
+            "拑(羣,d3)<-甘(見,d124)",
+            "鉗(羣,d3)<-甘(見,d124)"
+          ]
+        },
+        {
+          "component_id": "㵣",
+          "family_rep": "曷",
+          "counts": {
+            "匣": 2
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "碣(羣,d3)<-曷(匣,d124)",
+            "竭(羣,d3)<-曷(匣,d124)"
+          ]
+        },
+        {
+          "component_id": "㠷",
+          "family_rep": "及",
+          "counts": {
+            "見": 1
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "㠷(見,d124)<-及(羣,d3)"
+          ]
+        },
+        {
+          "component_id": "䥵",
+          "family_rep": "堯",
+          "counts": {
+            "疑": 1
+          },
+          "votes": {
+            "疑": 1.0
+          },
+          "examples": [
+            "翹(羣,d3)<-堯(疑,d124)"
+          ]
+        },
+        {
+          "component_id": "䞓",
+          "family_rep": "巠",
+          "counts": {
+            "見": 1
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "痙(羣,d3)<-巠(見,d124)"
+          ]
+        },
+        {
+          "component_id": "䉺",
+          "family_rep": "工",
+          "counts": {
+            "見": 1
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "邛(羣,d3)<-工(見,d124)"
+          ]
+        },
+        {
+          "component_id": "䍐",
+          "family_rep": "干",
+          "counts": {
+            "見": 1
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "赶(羣,d3)<-干(見,d124)"
+          ]
+        },
+        {
+          "component_id": "斆",
+          "family_rep": "臼",
+          "counts": {
+            "匣": 1
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "斆(匣,d124)<-臼(羣,d3)"
+          ]
+        }
+      ]
+    },
+    "yun": {
+      "source": "云",
+      "n_active_cross_families": 11,
+      "total_div3_src_edges": 43,
+      "total_same_div3_edges": 26,
+      "total_cross_div3_edges": 17,
+      "by_target": {
+        "匣": {
+          "all_div3_src_edges": 5,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 5,
+          "cross_div3_families": 4,
+          "fam_fractional_votes": 4.0,
+          "edge_share": 0.2941,
+          "edge_share_ci95": [
+            0.0587,
+            0.6154
+          ],
+          "edge_exact_cp_ci95": [
+            0.1031,
+            0.5596
+          ],
+          "fam_vote_share": 0.3636,
+          "fam_vote_share_ci95": [
+            0.0909,
+            0.6364
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.1093,
+            0.6921
+          ],
+          "bg_non_div3_share": 0.2647,
+          "bg_shuowen_non_div3_share": 0.2731,
+          "lift_edge": 1.11,
+          "lift_fam": 1.37,
+          "lift_fam_shuowen_bg": 1.33,
+          "p_edge_vs_bg": 0.785397,
+          "p_edge_vs_shuowen_bg": 0.790555
+        },
+        "見": {
+          "all_div3_src_edges": 10,
+          "same_div3_edges": 6,
+          "cross_div3_edges": 4,
+          "cross_div3_families": 3,
+          "fam_fractional_votes": 2.5,
+          "edge_share": 0.2353,
+          "edge_share_ci95": [
+            0.0,
+            0.5
+          ],
+          "edge_exact_cp_ci95": [
+            0.0681,
+            0.499
+          ],
+          "fam_vote_share": 0.2273,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.5
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0602,
+            0.6097
+          ],
+          "bg_non_div3_share": 0.2705,
+          "bg_shuowen_non_div3_share": 0.315,
+          "lift_edge": 0.87,
+          "lift_fam": 0.84,
+          "lift_fam_shuowen_bg": 0.72,
+          "p_edge_vs_bg": 1.0,
+          "p_edge_vs_shuowen_bg": 0.606783
+        },
+        "溪": {
+          "all_div3_src_edges": 1,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 1,
+          "cross_div3_families": 1,
+          "fam_fractional_votes": 0.333,
+          "edge_share": 0.0588,
+          "edge_share_ci95": [
+            0.0,
+            0.1579
+          ],
+          "edge_exact_cp_ci95": [
+            0.0015,
+            0.2869
+          ],
+          "fam_vote_share": 0.0303,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.0909
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0023,
+            0.4128
+          ],
+          "bg_non_div3_share": 0.1304,
+          "bg_shuowen_non_div3_share": 0.119,
+          "lift_edge": 0.45,
+          "lift_fam": 0.23,
+          "lift_fam_shuowen_bg": 0.25,
+          "p_edge_vs_bg": 0.715654,
+          "p_edge_vs_shuowen_bg": 0.71208
+        },
+        "疑": {
+          "all_div3_src_edges": 3,
+          "same_div3_edges": 2,
+          "cross_div3_edges": 1,
+          "cross_div3_families": 1,
+          "fam_fractional_votes": 1.0,
+          "edge_share": 0.0588,
+          "edge_share_ci95": [
+            0.0,
+            0.2
+          ],
+          "edge_exact_cp_ci95": [
+            0.0015,
+            0.2869
+          ],
+          "fam_vote_share": 0.0909,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.2727
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0023,
+            0.4128
+          ],
+          "bg_non_div3_share": 0.0942,
+          "bg_shuowen_non_div3_share": 0.0908,
+          "lift_edge": 0.62,
+          "lift_fam": 0.97,
+          "lift_fam_shuowen_bg": 1.0,
+          "p_edge_vs_bg": 1.0,
+          "p_edge_vs_shuowen_bg": 1.0
+        },
+        "曉": {
+          "all_div3_src_edges": 16,
+          "same_div3_edges": 14,
+          "cross_div3_edges": 2,
+          "cross_div3_families": 2,
+          "fam_fractional_votes": 1.5,
+          "edge_share": 0.1176,
+          "edge_share_ci95": [
+            0.0,
+            0.3077
+          ],
+          "edge_exact_cp_ci95": [
+            0.0146,
+            0.3644
+          ],
+          "fam_vote_share": 0.1364,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.3636
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0228,
+            0.5178
+          ],
+          "bg_non_div3_share": 0.1088,
+          "bg_shuowen_non_div3_share": 0.0801,
+          "lift_edge": 1.08,
+          "lift_fam": 1.25,
+          "lift_fam_shuowen_bg": 1.7,
+          "p_edge_vs_bg": 0.707136,
+          "p_edge_vs_shuowen_bg": 0.641945
+        },
+        "影": {
+          "all_div3_src_edges": 8,
+          "same_div3_edges": 4,
+          "cross_div3_edges": 4,
+          "cross_div3_families": 2,
+          "fam_fractional_votes": 1.667,
+          "edge_share": 0.2353,
+          "edge_share_ci95": [
+            0.0,
+            0.4762
+          ],
+          "edge_exact_cp_ci95": [
+            0.0681,
+            0.499
+          ],
+          "fam_vote_share": 0.1515,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.3636
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0228,
+            0.5178
+          ],
+          "bg_non_div3_share": 0.1313,
+          "bg_shuowen_non_div3_share": 0.122,
+          "lift_edge": 1.79,
+          "lift_fam": 1.15,
+          "lift_fam_shuowen_bg": 1.24,
+          "p_edge_vs_bg": 0.266884,
+          "p_edge_vs_shuowen_bg": 0.144701
+        }
+      },
+      "family_ledger": [
+        {
+          "component_id": "㝼",
+          "family_rep": "于",
+          "counts": {
+            "影": 2,
+            "溪": 1
+          },
+          "votes": {
+            "溪": 0.3333,
+            "影": 0.6667
+          },
+          "examples": [
+            "杇(影,d124)<-于(云,d3)",
+            "夸(溪,d124)<-于(云,d3)",
+            "污(影,d124)<-于(云,d3)"
+          ]
+        },
+        {
+          "component_id": "䚙",
+          "family_rep": "亘",
+          "counts": {
+            "見": 2
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "𧻚(云,d3)<-亘(見,d124)",
+            "垣(云,d3)<-亘(見,d124)"
+          ]
+        },
+        {
+          "component_id": "㠯",
+          "family_rep": "台",
+          "counts": {
+            "影": 2
+          },
+          "votes": {
+            "影": 1.0
+          },
+          "examples": [
+            "挨(影,d124)<-矣(云,d3)",
+            "埃(影,d124)<-矣(云,d3)"
+          ]
+        },
+        {
+          "component_id": "㦽",
+          "family_rep": "或",
+          "counts": {
+            "匣": 2
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "𦈸(云,d3)<-或(匣,d124)",
+            "棫(云,d3)<-或(匣,d124)"
+          ]
+        },
+        {
+          "component_id": "䀁",
+          "family_rep": "有",
+          "counts": {
+            "曉": 1,
+            "見": 1
+          },
+          "votes": {
+            "見": 0.5,
+            "曉": 0.5
+          },
+          "examples": [
+            "賄(曉,d124)<-有(云,d3)",
+            "絠(見,d124)<-有(云,d3)"
+          ]
+        },
+        {
+          "component_id": "号",
+          "family_rep": "号",
+          "counts": {
+            "匣": 1
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "鴞(云,d3)<-号(匣,d124)"
+          ]
+        },
+        {
+          "component_id": "㜇",
+          "family_rep": "圭",
+          "counts": {
+            "見": 1
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "帷(云,d3)<-佳(見,d124)"
+          ]
+        },
+        {
+          "component_id": "䋐",
+          "family_rep": "戉",
+          "counts": {
+            "曉": 1
+          },
+          "votes": {
+            "曉": 1.0
+          },
+          "examples": [
+            "眓(曉,d124)<-戉(云,d3)"
+          ]
+        },
+        {
+          "component_id": "䁔",
+          "family_rep": "爰",
+          "counts": {
+            "匣": 1
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "鍰(匣,d124)<-爰(云,d3)"
+          ]
+        },
+        {
+          "component_id": "䞈",
+          "family_rep": "爲",
+          "counts": {
+            "疑": 1
+          },
+          "votes": {
+            "疑": 1.0
+          },
+          "examples": [
+            "譌(疑,d124)<-爲(云,d3)"
+          ]
+        },
+        {
+          "component_id": "䍿",
+          "family_rep": "王",
+          "counts": {
+            "匣": 1
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "䍿(匣,d124)<-王(云,d3)"
+          ]
+        }
+      ]
+    },
+    "baseline_bing": {
+      "source": "並",
+      "n_active_cross_families": 7,
+      "total_div3_src_edges": 69,
+      "total_same_div3_edges": 49,
+      "total_cross_div3_edges": 20,
+      "by_target": {
+        "並": {
+          "all_div3_src_edges": 22,
+          "same_div3_edges": 15,
+          "cross_div3_edges": 7,
+          "cross_div3_families": 5,
+          "fam_fractional_votes": 3.333,
+          "edge_share": 0.35,
+          "edge_share_ci95": [
+            0.1364,
+            0.6154
+          ],
+          "edge_exact_cp_ci95": [
+            0.1539,
+            0.5922
+          ],
+          "fam_vote_share": 0.4762,
+          "fam_vote_share_ci95": [
+            0.2143,
+            0.7619
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.2904,
+            0.9633
+          ],
+          "bg_non_div3_share": 0.2555,
+          "bg_shuowen_non_div3_share": 0.2729,
+          "lift_edge": 1.37,
+          "lift_fam": 1.86,
+          "lift_fam_shuowen_bg": 1.74,
+          "p_edge_vs_bg": 0.314644,
+          "p_edge_vs_shuowen_bg": 0.454298
+        },
+        "幫": {
+          "all_div3_src_edges": 32,
+          "same_div3_edges": 27,
+          "cross_div3_edges": 5,
+          "cross_div3_families": 3,
+          "fam_fractional_votes": 1.75,
+          "edge_share": 0.25,
+          "edge_share_ci95": [
+            0.0455,
+            0.45
+          ],
+          "edge_exact_cp_ci95": [
+            0.0866,
+            0.491
+          ],
+          "fam_vote_share": 0.25,
+          "fam_vote_share_ci95": [
+            0.0357,
+            0.5357
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.099,
+            0.8159
+          ],
+          "bg_non_div3_share": 0.2071,
+          "bg_shuowen_non_div3_share": 0.2029,
+          "lift_edge": 1.21,
+          "lift_fam": 1.21,
+          "lift_fam_shuowen_bg": 1.23,
+          "p_edge_vs_bg": 0.586567,
+          "p_edge_vs_shuowen_bg": 0.580323
+        },
+        "滂": {
+          "all_div3_src_edges": 15,
+          "same_div3_edges": 7,
+          "cross_div3_edges": 8,
+          "cross_div3_families": 4,
+          "fam_fractional_votes": 1.917,
+          "edge_share": 0.4,
+          "edge_share_ci95": [
+            0.2,
+            0.5185
+          ],
+          "edge_exact_cp_ci95": [
+            0.1912,
+            0.6395
+          ],
+          "fam_vote_share": 0.2738,
+          "fam_vote_share_ci95": [
+            0.0714,
+            0.4643
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.1841,
+            0.901
+          ],
+          "bg_non_div3_share": 0.1469,
+          "bg_shuowen_non_div3_share": 0.1087,
+          "lift_edge": 2.72,
+          "lift_fam": 1.86,
+          "lift_fam_shuowen_bg": 2.52,
+          "p_edge_vs_bg": 0.00519,
+          "p_edge_vs_shuowen_bg": 0.000732
+        },
+        "明": {
+          "all_div3_src_edges": 0,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 0,
+          "cross_div3_families": 0,
+          "fam_fractional_votes": 0,
+          "edge_share": 0.0,
+          "edge_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "edge_exact_cp_ci95": [
+            0.0,
+            0.1684
+          ],
+          "fam_vote_share": 0.0,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0,
+            0.4096
+          ],
+          "bg_non_div3_share": 0.3905,
+          "bg_shuowen_non_div3_share": 0.4155,
+          "lift_edge": 0.0,
+          "lift_fam": 0.0,
+          "lift_fam_shuowen_bg": 0.0,
+          "p_edge_vs_bg": 8.3e-05,
+          "p_edge_vs_shuowen_bg": 3.1e-05
+        }
+      },
+      "family_ledger": [
+        {
+          "component_id": "㝿",
+          "family_rep": "皮",
+          "counts": {
+            "幫": 3,
+            "滂": 3
+          },
+          "votes": {
+            "幫": 0.5,
+            "滂": 0.5
+          },
+          "examples": [
+            "簸(幫,d124)<-皮(並,d3)",
+            "頗(滂,d124)<-皮(並,d3)",
+            "破(滂,d124)<-皮(並,d3)",
+            "㝿(幫,d124)<-皮(並,d3)",
+            "波(幫,d124)<-皮(並,d3)",
+            "坡(滂,d124)<-皮(並,d3)"
+          ]
+        },
+        {
+          "component_id": "䶄",
+          "family_rep": "平",
+          "counts": {
+            "滂": 2,
+            "並": 2
+          },
+          "votes": {
+            "並": 0.5,
+            "滂": 0.5
+          },
+          "examples": [
+            "𤘾(滂,d124)<-平(並,d3)",
+            "䶄(並,d124)<-平(並,d3)",
+            "萍(並,d124)<-苹(並,d3)",
+            "抨(滂,d124)<-平(並,d3)"
+          ]
+        },
+        {
+          "component_id": "㮰",
+          "family_rep": "比",
+          "counts": {
+            "並": 2,
+            "滂": 1,
+            "幫": 1
+          },
+          "votes": {
+            "並": 0.5,
+            "幫": 0.25,
+            "滂": 0.25
+          },
+          "examples": [
+            "𢱧(並,d124)<-𣬈(並,d3)",
+            "媲(滂,d124)<-𣬈(並,d3)",
+            "螕(幫,d124)<-𣬈(並,d3)",
+            "陛(並,d124)<-坒(並,d3)"
+          ]
+        },
+        {
+          "component_id": "㡀",
+          "family_rep": "敝",
+          "counts": {
+            "並": 1,
+            "滂": 2
+          },
+          "votes": {
+            "並": 0.3333,
+            "滂": 0.6667
+          },
+          "examples": [
+            "蹩(並,d124)<-敝(並,d3)",
+            "嫳(滂,d124)<-敝(並,d3)",
+            "鐅(滂,d124)<-敝(並,d3)"
+          ]
+        },
+        {
+          "component_id": "弁",
+          "family_rep": "弁",
+          "counts": {
+            "幫": 1
+          },
+          "votes": {
+            "幫": 1.0
+          },
+          "examples": [
+            "𤲙(幫,d124)<-弁(並,d3)"
+          ]
+        },
+        {
+          "component_id": "䣙",
+          "family_rep": "朋",
+          "counts": {
+            "並": 1
+          },
+          "votes": {
+            "並": 1.0
+          },
+          "examples": [
+            "淜(並,d3)<-朋(並,d124)"
+          ]
+        },
+        {
+          "component_id": "備",
+          "family_rep": "𤰈",
+          "counts": {
+            "並": 1
+          },
+          "votes": {
+            "並": 1.0
+          },
+          "examples": [
+            "𢞎(並,d124)<-𤰈(並,d3)"
+          ]
+        }
+      ]
+    },
+    "baseline_cheng": {
+      "source": "澄",
+      "n_active_cross_families": 8,
+      "total_div3_src_edges": 23,
+      "total_same_div3_edges": 0,
+      "total_cross_div3_edges": 23,
+      "by_target": {
+        "定": {
+          "all_div3_src_edges": 12,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 12,
+          "cross_div3_families": 3,
+          "fam_fractional_votes": 2.125,
+          "edge_share": 0.5217,
+          "edge_share_ci95": [
+            0.0667,
+            0.7742
+          ],
+          "edge_exact_cp_ci95": [
+            0.3059,
+            0.7318
+          ],
+          "fam_vote_share": 0.2656,
+          "fam_vote_share_ci95": [
+            0.0625,
+            0.5312
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0852,
+            0.7551
+          ],
+          "bg_non_div3_share": 0.4135,
+          "bg_shuowen_non_div3_share": 0.4568,
+          "lift_edge": 1.26,
+          "lift_fam": 0.64,
+          "lift_fam_shuowen_bg": 0.58,
+          "p_edge_vs_bg": 0.298304,
+          "p_edge_vs_shuowen_bg": 0.538693
+        },
+        "端": {
+          "all_div3_src_edges": 3,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 3,
+          "cross_div3_families": 3,
+          "fam_fractional_votes": 2.5,
+          "edge_share": 0.1304,
+          "edge_share_ci95": [
+            0.0213,
+            0.4375
+          ],
+          "edge_exact_cp_ci95": [
+            0.0278,
+            0.3359
+          ],
+          "fam_vote_share": 0.3125,
+          "fam_vote_share_ci95": [
+            0.0625,
+            0.625
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0852,
+            0.7551
+          ],
+          "bg_non_div3_share": 0.2523,
+          "bg_shuowen_non_div3_share": 0.2553,
+          "lift_edge": 0.52,
+          "lift_fam": 1.24,
+          "lift_fam_shuowen_bg": 1.22,
+          "p_edge_vs_bg": 0.232648,
+          "p_edge_vs_shuowen_bg": 0.232284
+        },
+        "透": {
+          "all_div3_src_edges": 8,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 8,
+          "cross_div3_families": 4,
+          "fam_fractional_votes": 3.375,
+          "edge_share": 0.3478,
+          "edge_share_ci95": [
+            0.1,
+            0.7002
+          ],
+          "edge_exact_cp_ci95": [
+            0.1638,
+            0.5727
+          ],
+          "fam_vote_share": 0.4219,
+          "fam_vote_share_ci95": [
+            0.125,
+            0.75
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.157,
+            0.843
+          ],
+          "bg_non_div3_share": 0.2148,
+          "bg_shuowen_non_div3_share": 0.19,
+          "lift_edge": 1.62,
+          "lift_fam": 1.96,
+          "lift_fam_shuowen_bg": 2.22,
+          "p_edge_vs_bg": 0.128812,
+          "p_edge_vs_shuowen_bg": 0.063133
+        },
+        "泥": {
+          "all_div3_src_edges": 0,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 0,
+          "cross_div3_families": 0,
+          "fam_fractional_votes": 0,
+          "edge_share": 0.0,
+          "edge_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "edge_exact_cp_ci95": [
+            0.0,
+            0.1482
+          ],
+          "fam_vote_share": 0.0,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0,
+            0.3694
+          ],
+          "bg_non_div3_share": 0.1194,
+          "bg_shuowen_non_div3_share": 0.0979,
+          "lift_edge": 0.0,
+          "lift_fam": 0.0,
+          "lift_fam_shuowen_bg": 0.0,
+          "p_edge_vs_bg": 0.102296,
+          "p_edge_vs_shuowen_bg": 0.161431
+        }
+      },
+      "family_ledger": [
+        {
+          "component_id": "䍮",
+          "family_rep": "兆",
+          "counts": {
+            "定": 5,
+            "透": 3
+          },
+          "votes": {
+            "定": 0.625,
+            "透": 0.375
+          },
+          "examples": [
+            "逃(定,d124)<-兆(澄,d3)",
+            "跳(定,d124)<-兆(澄,d3)",
+            "誂(定,d124)<-兆(澄,d3)",
+            "眺(透,d124)<-兆(澄,d3)",
+            "桃(定,d124)<-兆(澄,d3)",
+            "窕(定,d124)<-兆(澄,d3)",
+            "覜(透,d124)<-兆(澄,d3)",
+            "絩(透,d124)<-兆(澄,d3)"
+          ]
+        },
+        {
+          "component_id": "勝",
+          "family_rep": "朕",
+          "counts": {
+            "定": 6
+          },
+          "votes": {
+            "定": 1.0
+          },
+          "examples": [
+            "謄(定,d124)<-朕(澄,d3)",
+            "幐(定,d124)<-朕(澄,d3)",
+            "騰(定,d124)<-朕(澄,d3)",
+            "黱(定,d124)<-朕(澄,d3)",
+            "滕(定,d124)<-朕(澄,d3)",
+            "縢(定,d124)<-朕(澄,d3)"
+          ]
+        },
+        {
+          "component_id": "㥟",
+          "family_rep": "彖",
+          "counts": {
+            "透": 3
+          },
+          "votes": {
+            "透": 1.0
+          },
+          "examples": [
+            "篆(澄,d3)<-彖(透,d124)",
+            "椽(澄,d3)<-彖(透,d124)",
+            "䧘(澄,d3)<-彖(透,d124)"
+          ]
+        },
+        {
+          "component_id": "㣫",
+          "family_rep": "重",
+          "counts": {
+            "端": 1,
+            "定": 1
+          },
+          "votes": {
+            "定": 0.5,
+            "端": 0.5
+          },
+          "examples": [
+            "重(澄,d3)<-東(端,d124)",
+            "動(定,d124)<-重(澄,d3)"
+          ]
+        },
+        {
+          "component_id": "㐁",
+          "family_rep": "㐁",
+          "counts": {
+            "透": 1
+          },
+          "votes": {
+            "透": 1.0
+          },
+          "examples": [
+            "𦭮(澄,d3)<-㐁(透,d124)"
+          ]
+        },
+        {
+          "component_id": "對",
+          "family_rep": "對",
+          "counts": {
+            "端": 1
+          },
+          "votes": {
+            "端": 1.0
+          },
+          "examples": [
+            "懟(澄,d3)<-對(端,d124)"
+          ]
+        },
+        {
+          "component_id": "帶",
+          "family_rep": "帶",
+          "counts": {
+            "端": 1
+          },
+          "votes": {
+            "端": 1.0
+          },
+          "examples": [
+            "滯(澄,d3)<-帶(端,d124)"
+          ]
+        },
+        {
+          "component_id": "䟈",
+          "family_rep": "廷",
+          "counts": {
+            "透": 1
+          },
+          "votes": {
+            "透": 1.0
+          },
+          "examples": [
+            "呈(澄,d3)<-𡈼(透,d124)"
+          ]
+        }
+      ]
+    },
+    "hypothesis_tests": {
+      "qun_mean_delta_jian_minus_xia": 0.38,
+      "qun_delta_boot_ci95": [
+        -0.12,
+        0.8
+      ],
+      "yun_mean_delta_jian_minus_xia": -0.1364,
+      "yun_delta_boot_ci95": [
+        -0.5455,
+        0.2727
+      ],
+      "diff_in_diff_qun_minus_yun": 0.5164,
+      "diff_in_diff_boot_ci95": [
+        -0.1491,
+        1.1527
+      ],
+      "diff_in_diff_perm_p_two_sided": 0.16158,
+      "diff_in_diff_perm_p_one_sided": 0.08399,
+      "qun_within_signflip_p_one_sided": 0.14239,
+      "qun_within_signflip_p_two_sided": 0.29537,
+      "fam_exclusive_2x2_table_xia_vs_jian": [
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "fam_exclusive_ties_qun_yun": [
+        0,
+        0
+      ],
+      "fam_mixed_xia_and_jian": {
+        "qun": [
+          "瞏(匣:3,見:2)"
+        ],
+        "yun": []
+      },
+      "fam_exclusive_fisher_p": 0.61451,
+      "fam_exclusive_fisher_or": 0.375,
+      "qun_exclusive_fam_jian_gt_xia_binom_p": 0.26469,
+      "edge_clustered_2x2_table": [
+        [
+          6,
+          13
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "edge_clustered_fisher_p": 0.408696,
+      "edge_clustered_fisher_or": 0.3692,
+      "qun_xi_below_bg_edge_p": 0.061149,
+      "yun_xia_above_bg_edge_p": 0.482222
+    }
+  },
+  "direct_plus_yisheng__primary": {
+    "qun": {
+      "source": "羣",
+      "n_active_cross_families": 16,
+      "total_div3_src_edges": 208,
+      "total_same_div3_edges": 162,
+      "total_cross_div3_edges": 46,
+      "by_target": {
+        "匣": {
+          "all_div3_src_edges": 9,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 9,
+          "cross_div3_families": 3,
+          "fam_fractional_votes": 2.625,
+          "edge_share": 0.1957,
+          "edge_share_ci95": [
+            0.0,
+            0.4151
+          ],
+          "edge_exact_cp_ci95": [
+            0.0936,
+            0.3391
+          ],
+          "fam_vote_share": 0.1641,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.3516
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0405,
+            0.4565
+          ],
+          "bg_non_div3_share": 0.2627,
+          "bg_shuowen_non_div3_share": 0.2739,
+          "lift_edge": 0.74,
+          "lift_fam": 0.62,
+          "lift_fam_shuowen_bg": 0.6,
+          "p_edge_vs_bg": 0.401745,
+          "p_edge_vs_shuowen_bg": 0.320325
+        },
+        "見": {
+          "all_div3_src_edges": 156,
+          "same_div3_edges": 125,
+          "cross_div3_edges": 31,
+          "cross_div3_families": 10,
+          "fam_fractional_votes": 9.284,
+          "edge_share": 0.6739,
+          "edge_share_ci95": [
+            0.4333,
+            0.8605
+          ],
+          "edge_exact_cp_ci95": [
+            0.5198,
+            0.8047
+          ],
+          "fam_vote_share": 0.5803,
+          "fam_vote_share_ci95": [
+            0.3359,
+            0.8068
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.3543,
+            0.848
+          ],
+          "bg_non_div3_share": 0.274,
+          "bg_shuowen_non_div3_share": 0.3118,
+          "lift_edge": 2.46,
+          "lift_fam": 2.12,
+          "lift_fam_shuowen_bg": 1.86,
+          "p_edge_vs_bg": 0.0,
+          "p_edge_vs_shuowen_bg": 1e-06
+        },
+        "溪": {
+          "all_div3_src_edges": 19,
+          "same_div3_edges": 18,
+          "cross_div3_edges": 1,
+          "cross_div3_families": 1,
+          "fam_fractional_votes": 1.0,
+          "edge_share": 0.0217,
+          "edge_share_ci95": [
+            0.0,
+            0.087
+          ],
+          "edge_exact_cp_ci95": [
+            0.0006,
+            0.1153
+          ],
+          "fam_vote_share": 0.0625,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.1875
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0016,
+            0.3023
+          ],
+          "bg_non_div3_share": 0.1301,
+          "bg_shuowen_non_div3_share": 0.1233,
+          "lift_edge": 0.17,
+          "lift_fam": 0.48,
+          "lift_fam_shuowen_bg": 0.51,
+          "p_edge_vs_bg": 0.025672,
+          "p_edge_vs_shuowen_bg": 0.039357
+        },
+        "疑": {
+          "all_div3_src_edges": 4,
+          "same_div3_edges": 3,
+          "cross_div3_edges": 1,
+          "cross_div3_families": 1,
+          "fam_fractional_votes": 1.0,
+          "edge_share": 0.0217,
+          "edge_share_ci95": [
+            0.0,
+            0.0909
+          ],
+          "edge_exact_cp_ci95": [
+            0.0006,
+            0.1153
+          ],
+          "fam_vote_share": 0.0625,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.1875
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0016,
+            0.3023
+          ],
+          "bg_non_div3_share": 0.0917,
+          "bg_shuowen_non_div3_share": 0.0898,
+          "lift_edge": 0.24,
+          "lift_fam": 0.68,
+          "lift_fam_shuowen_bg": 0.7,
+          "p_edge_vs_bg": 0.123605,
+          "p_edge_vs_shuowen_bg": 0.123623
+        },
+        "曉": {
+          "all_div3_src_edges": 14,
+          "same_div3_edges": 10,
+          "cross_div3_edges": 4,
+          "cross_div3_families": 3,
+          "fam_fractional_votes": 2.091,
+          "edge_share": 0.087,
+          "edge_share_ci95": [
+            0.0,
+            0.2195
+          ],
+          "edge_exact_cp_ci95": [
+            0.0242,
+            0.2079
+          ],
+          "fam_vote_share": 0.1307,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.3125
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0405,
+            0.4565
+          ],
+          "bg_non_div3_share": 0.1101,
+          "bg_shuowen_non_div3_share": 0.0822,
+          "lift_edge": 0.79,
+          "lift_fam": 1.19,
+          "lift_fam_shuowen_bg": 1.59,
+          "p_edge_vs_bg": 0.81427,
+          "p_edge_vs_shuowen_bg": 0.789169
+        },
+        "影": {
+          "all_div3_src_edges": 6,
+          "same_div3_edges": 6,
+          "cross_div3_edges": 0,
+          "cross_div3_families": 0,
+          "fam_fractional_votes": 0,
+          "edge_share": 0.0,
+          "edge_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "edge_exact_cp_ci95": [
+            0.0,
+            0.0771
+          ],
+          "fam_vote_share": 0.0,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0,
+            0.2059
+          ],
+          "bg_non_div3_share": 0.1314,
+          "bg_shuowen_non_div3_share": 0.1189,
+          "lift_edge": 0.0,
+          "lift_fam": 0.0,
+          "lift_fam_shuowen_bg": 0.0,
+          "p_edge_vs_bg": 0.003286,
+          "p_edge_vs_shuowen_bg": 0.005094
+        }
+      },
+      "family_ledger": [
+        {
+          "component_id": "㽱",
+          "family_rep": "句",
+          "counts": {
+            "見": 10,
+            "曉": 1
+          },
+          "votes": {
+            "見": 0.9091,
+            "曉": 0.0909
+          },
+          "examples": [
+            "玽(見,d124)<-句(羣,d3)",
+            "苟(見,d124)<-句(羣,d3)",
+            "笱(見,d124)<-句(羣,d3)",
+            "鉤(見,d124)<-句(羣,d3)",
+            "敂(見,d124)<-句(羣,d3)",
+            "雊(見,d124)<-句(羣,d3)",
+            "𠛎(見,d124)<-句(羣,d3)",
+            "枸(見,d124)<-句(羣,d3)",
+            "佝(曉,d124)<-句(羣,d3)",
+            "耇(見,d124)<-句(羣,d3)",
+            "狗(見,d124)<-句(羣,d3)"
+          ]
+        },
+        {
+          "component_id": "䁵",
+          "family_rep": "瞏",
+          "counts": {
+            "匣": 5,
+            "見": 3
+          },
+          "votes": {
+            "匣": 0.625,
+            "見": 0.375
+          },
+          "examples": [
+            "環(匣,d124)<-瞏(羣,d3)",
+            "還(匣,d124)<-瞏(羣,d3)",
+            "圜(匣,d124)<-瞏(羣,d3)",
+            "獧(見,d124)<-瞏(羣,d3)",
+            "懁(見,d124)<-瞏(羣,d3)",
+            "擐(見,d124)<-瞏(羣,d3)",
+            "繯(匣,d124)<-瞏(羣,d3)",
+            "轘(匣,d124)<-瞏(羣,d3)"
+          ]
+        },
+        {
+          "component_id": "䚭",
+          "family_rep": "單",
+          "counts": {
+            "見": 4
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "䟒(羣,d3)<-雚(見,d124)",
+            "權(羣,d3)<-雚(見,d124)",
+            "𢑆(羣,d3)<-雚(見,d124)",
+            "蠸(羣,d3)<-雚(見,d124)"
+          ]
+        },
+        {
+          "component_id": "加",
+          "family_rep": "加",
+          "counts": {
+            "見": 3
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "茄(羣,d3)<-加(見,d124)",
+            "𨔣(見,d124)<-枷(羣,d3)",
+            "枷(羣,d3)<-加(見,d124)"
+          ]
+        },
+        {
+          "component_id": "䞓",
+          "family_rep": "巠",
+          "counts": {
+            "見": 3
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "痙(羣,d3)<-巠(見,d124)",
+            "頸(羣,d3)<-巠(見,d124)",
+            "𩷏(羣,d3)<-巠(見,d124)"
+          ]
+        },
+        {
+          "component_id": "㵣",
+          "family_rep": "曷",
+          "counts": {
+            "匣": 3
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "楬(羣,d3)<-曷(匣,d124)",
+            "碣(羣,d3)<-曷(匣,d124)",
+            "竭(羣,d3)<-曷(匣,d124)"
+          ]
+        },
+        {
+          "component_id": "拑",
+          "family_rep": "甘",
+          "counts": {
+            "見": 3
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "黚(羣,d3)<-甘(見,d124)",
+            "拑(羣,d3)<-甘(見,d124)",
+            "鉗(羣,d3)<-甘(見,d124)"
+          ]
+        },
+        {
+          "component_id": "㰶",
+          "family_rep": "咎",
+          "counts": {
+            "見": 2
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "麔(羣,d3)<-咎(見,d124)",
+            "𢛃(羣,d3)<-咎(見,d124)"
+          ]
+        },
+        {
+          "component_id": "敻",
+          "family_rep": "敻",
+          "counts": {
+            "曉": 2
+          },
+          "votes": {
+            "曉": 1.0
+          },
+          "examples": [
+            "瓊(羣,d3)<-敻(曉,d124)",
+            "藑(羣,d3)<-敻(曉,d124)"
+          ]
+        },
+        {
+          "component_id": "㠷",
+          "family_rep": "及",
+          "counts": {
+            "見": 1
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "㠷(見,d124)<-及(羣,d3)"
+          ]
+        },
+        {
+          "component_id": "㨷",
+          "family_rep": "堇",
+          "counts": {
+            "曉": 1
+          },
+          "votes": {
+            "曉": 1.0
+          },
+          "examples": [
+            "暵(曉,d124)<-堇(羣,d3)"
+          ]
+        },
+        {
+          "component_id": "䥵",
+          "family_rep": "堯",
+          "counts": {
+            "疑": 1
+          },
+          "votes": {
+            "疑": 1.0
+          },
+          "examples": [
+            "翹(羣,d3)<-堯(疑,d124)"
+          ]
+        },
+        {
+          "component_id": "䉺",
+          "family_rep": "工",
+          "counts": {
+            "見": 1
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "邛(羣,d3)<-工(見,d124)"
+          ]
+        },
+        {
+          "component_id": "䍐",
+          "family_rep": "干",
+          "counts": {
+            "見": 1
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "赶(羣,d3)<-干(見,d124)"
+          ]
+        },
+        {
+          "component_id": "㹂",
+          "family_rep": "臤",
+          "counts": {
+            "溪": 1
+          },
+          "votes": {
+            "溪": 1.0
+          },
+          "examples": [
+            "𧼒(羣,d3)<-臤(溪,d124)"
+          ]
+        },
+        {
+          "component_id": "斆",
+          "family_rep": "臼",
+          "counts": {
+            "匣": 1
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "斆(匣,d124)<-臼(羣,d3)"
+          ]
+        }
+      ]
+    },
+    "yun": {
+      "source": "云",
+      "n_active_cross_families": 12,
+      "total_div3_src_edges": 66,
+      "total_same_div3_edges": 39,
+      "total_cross_div3_edges": 27,
+      "by_target": {
+        "匣": {
+          "all_div3_src_edges": 11,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 11,
+          "cross_div3_families": 7,
+          "fam_fractional_votes": 5.533,
+          "edge_share": 0.4074,
+          "edge_share_ci95": [
+            0.1713,
+            0.6957
+          ],
+          "edge_exact_cp_ci95": [
+            0.2239,
+            0.612
+          ],
+          "fam_vote_share": 0.4611,
+          "fam_vote_share_ci95": [
+            0.2108,
+            0.7222
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.2767,
+            0.8483
+          ],
+          "bg_non_div3_share": 0.2627,
+          "bg_shuowen_non_div3_share": 0.2739,
+          "lift_edge": 1.55,
+          "lift_fam": 1.76,
+          "lift_fam_shuowen_bg": 1.68,
+          "p_edge_vs_bg": 0.122388,
+          "p_edge_vs_shuowen_bg": 0.131776
+        },
+        "見": {
+          "all_div3_src_edges": 13,
+          "same_div3_edges": 7,
+          "cross_div3_edges": 6,
+          "cross_div3_families": 4,
+          "fam_fractional_votes": 2.533,
+          "edge_share": 0.2222,
+          "edge_share_ci95": [
+            0.0417,
+            0.4583
+          ],
+          "edge_exact_cp_ci95": [
+            0.0862,
+            0.4226
+          ],
+          "fam_vote_share": 0.2111,
+          "fam_vote_share_ci95": [
+            0.0278,
+            0.4444
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0992,
+            0.6511
+          ],
+          "bg_non_div3_share": 0.274,
+          "bg_shuowen_non_div3_share": 0.3118,
+          "lift_edge": 0.81,
+          "lift_fam": 0.77,
+          "lift_fam_shuowen_bg": 0.68,
+          "p_edge_vs_bg": 0.668864,
+          "p_edge_vs_shuowen_bg": 0.407634
+        },
+        "溪": {
+          "all_div3_src_edges": 4,
+          "same_div3_edges": 2,
+          "cross_div3_edges": 2,
+          "cross_div3_families": 2,
+          "fam_fractional_votes": 0.7,
+          "edge_share": 0.0741,
+          "edge_share_ci95": [
+            0.0,
+            0.1667
+          ],
+          "edge_exact_cp_ci95": [
+            0.0091,
+            0.2429
+          ],
+          "fam_vote_share": 0.0583,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.1417
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0209,
+            0.4841
+          ],
+          "bg_non_div3_share": 0.1301,
+          "bg_shuowen_non_div3_share": 0.1233,
+          "lift_edge": 0.57,
+          "lift_fam": 0.45,
+          "lift_fam_shuowen_bg": 0.47,
+          "p_edge_vs_bg": 0.569107,
+          "p_edge_vs_shuowen_bg": 0.766983
+        },
+        "疑": {
+          "all_div3_src_edges": 3,
+          "same_div3_edges": 2,
+          "cross_div3_edges": 1,
+          "cross_div3_families": 1,
+          "fam_fractional_votes": 0.5,
+          "edge_share": 0.037,
+          "edge_share_ci95": [
+            0.0,
+            0.1304
+          ],
+          "edge_exact_cp_ci95": [
+            0.0009,
+            0.1897
+          ],
+          "fam_vote_share": 0.0417,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.125
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0021,
+            0.3848
+          ],
+          "bg_non_div3_share": 0.0917,
+          "bg_shuowen_non_div3_share": 0.0898,
+          "lift_edge": 0.4,
+          "lift_fam": 0.45,
+          "lift_fam_shuowen_bg": 0.46,
+          "p_edge_vs_bg": 0.509195,
+          "p_edge_vs_shuowen_bg": 0.509239
+        },
+        "曉": {
+          "all_div3_src_edges": 23,
+          "same_div3_edges": 21,
+          "cross_div3_edges": 2,
+          "cross_div3_families": 2,
+          "fam_fractional_votes": 1.333,
+          "edge_share": 0.0741,
+          "edge_share_ci95": [
+            0.0,
+            0.2
+          ],
+          "edge_exact_cp_ci95": [
+            0.0091,
+            0.2429
+          ],
+          "fam_vote_share": 0.1111,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.3056
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0209,
+            0.4841
+          ],
+          "bg_non_div3_share": 0.1101,
+          "bg_shuowen_non_div3_share": 0.0822,
+          "lift_edge": 0.67,
+          "lift_fam": 1.01,
+          "lift_fam_shuowen_bg": 1.35,
+          "p_edge_vs_bg": 0.762492,
+          "p_edge_vs_shuowen_bg": 1.0
+        },
+        "影": {
+          "all_div3_src_edges": 12,
+          "same_div3_edges": 7,
+          "cross_div3_edges": 5,
+          "cross_div3_families": 2,
+          "fam_fractional_votes": 1.4,
+          "edge_share": 0.1852,
+          "edge_share_ci95": [
+            0.0,
+            0.4091
+          ],
+          "edge_exact_cp_ci95": [
+            0.063,
+            0.3808
+          ],
+          "fam_vote_share": 0.1167,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.3
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0209,
+            0.4841
+          ],
+          "bg_non_div3_share": 0.1314,
+          "bg_shuowen_non_div3_share": 0.1189,
+          "lift_edge": 1.41,
+          "lift_fam": 0.89,
+          "lift_fam_shuowen_bg": 0.98,
+          "p_edge_vs_bg": 0.390245,
+          "p_edge_vs_shuowen_bg": 0.24458
+        }
+      },
+      "family_ledger": [
+        {
+          "component_id": "㝼",
+          "family_rep": "于",
+          "counts": {
+            "影": 2,
+            "匣": 1,
+            "溪": 1,
+            "見": 1
+          },
+          "votes": {
+            "匣": 0.2,
+            "見": 0.2,
+            "溪": 0.2,
+            "影": 0.4
+          },
+          "examples": [
+            "杇(影,d124)<-于(云,d3)",
+            "鄠(匣,d124)<-雩(云,d3)",
+            "夸(溪,d124)<-于(云,d3)",
+            "忓(見,d124)<-于(云,d3)",
+            "污(影,d124)<-于(云,d3)"
+          ]
+        },
+        {
+          "component_id": "㦽",
+          "family_rep": "或",
+          "counts": {
+            "匣": 4
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "𦈸(云,d3)<-或(匣,d124)",
+            "棫(云,d3)<-或(匣,d124)",
+            "淢(云,d3)<-或(匣,d124)",
+            "蜮(云,d3)<-或(匣,d124)"
+          ]
+        },
+        {
+          "component_id": "䚙",
+          "family_rep": "亘",
+          "counts": {
+            "見": 3
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "𧻚(云,d3)<-亘(見,d124)",
+            "洹(云,d3)<-亘(見,d124)",
+            "垣(云,d3)<-亘(見,d124)"
+          ]
+        },
+        {
+          "component_id": "㠯",
+          "family_rep": "台",
+          "counts": {
+            "影": 3
+          },
+          "votes": {
+            "影": 1.0
+          },
+          "examples": [
+            "欸(影,d124)<-矣(云,d3)",
+            "挨(影,d124)<-矣(云,d3)",
+            "埃(影,d124)<-矣(云,d3)"
+          ]
+        },
+        {
+          "component_id": "䀁",
+          "family_rep": "有",
+          "counts": {
+            "曉": 1,
+            "見": 1,
+            "匣": 1
+          },
+          "votes": {
+            "匣": 0.3333,
+            "見": 0.3333,
+            "曉": 0.3333
+          },
+          "examples": [
+            "賄(曉,d124)<-有(云,d3)",
+            "絠(見,d124)<-有(云,d3)",
+            "蛕(匣,d124)<-有(云,d3)"
+          ]
+        },
+        {
+          "component_id": "号",
+          "family_rep": "号",
+          "counts": {
+            "匣": 2
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "鴞(云,d3)<-号(匣,d124)",
+            "𨚙(云,d3)<-号(匣,d124)"
+          ]
+        },
+        {
+          "component_id": "䞈",
+          "family_rep": "爲",
+          "counts": {
+            "疑": 1,
+            "溪": 1
+          },
+          "votes": {
+            "溪": 0.5,
+            "疑": 0.5
+          },
+          "examples": [
+            "譌(疑,d124)<-爲(云,d3)",
+            "䦱(溪,d124)<-爲(云,d3)"
+          ]
+        },
+        {
+          "component_id": "㜇",
+          "family_rep": "圭",
+          "counts": {
+            "見": 1
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "帷(云,d3)<-佳(見,d124)"
+          ]
+        },
+        {
+          "component_id": "䋐",
+          "family_rep": "戉",
+          "counts": {
+            "曉": 1
+          },
+          "votes": {
+            "曉": 1.0
+          },
+          "examples": [
+            "眓(曉,d124)<-戉(云,d3)"
+          ]
+        },
+        {
+          "component_id": "汙",
+          "family_rep": "汙",
+          "counts": {
+            "匣": 1
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "𡜂(匣,d124)<-汙(云,d3)"
+          ]
+        },
+        {
+          "component_id": "䁔",
+          "family_rep": "爰",
+          "counts": {
+            "匣": 1
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "鍰(匣,d124)<-爰(云,d3)"
+          ]
+        },
+        {
+          "component_id": "䍿",
+          "family_rep": "王",
+          "counts": {
+            "匣": 1
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "䍿(匣,d124)<-王(云,d3)"
+          ]
+        }
+      ]
+    },
+    "baseline_bing": {
+      "source": "並",
+      "n_active_cross_families": 11,
+      "total_div3_src_edges": 132,
+      "total_same_div3_edges": 92,
+      "total_cross_div3_edges": 40,
+      "by_target": {
+        "並": {
+          "all_div3_src_edges": 45,
+          "same_div3_edges": 31,
+          "cross_div3_edges": 14,
+          "cross_div3_families": 8,
+          "fam_fractional_votes": 5.3,
+          "edge_share": 0.35,
+          "edge_share_ci95": [
+            0.1803,
+            0.5882
+          ],
+          "edge_exact_cp_ci95": [
+            0.2063,
+            0.5168
+          ],
+          "fam_vote_share": 0.4818,
+          "fam_vote_share_ci95": [
+            0.2545,
+            0.7091
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.3903,
+            0.9398
+          ],
+          "bg_non_div3_share": 0.2671,
+          "bg_shuowen_non_div3_share": 0.2874,
+          "lift_edge": 1.31,
+          "lift_fam": 1.8,
+          "lift_fam_shuowen_bg": 1.68,
+          "p_edge_vs_bg": 0.28223,
+          "p_edge_vs_shuowen_bg": 0.384943
+        },
+        "幫": {
+          "all_div3_src_edges": 58,
+          "same_div3_edges": 43,
+          "cross_div3_edges": 15,
+          "cross_div3_families": 6,
+          "fam_fractional_votes": 3.667,
+          "edge_share": 0.375,
+          "edge_share_ci95": [
+            0.1379,
+            0.5385
+          ],
+          "edge_exact_cp_ci95": [
+            0.2273,
+            0.542
+          ],
+          "fam_vote_share": 0.3333,
+          "fam_vote_share_ci95": [
+            0.1288,
+            0.5682
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.2338,
+            0.8325
+          ],
+          "bg_non_div3_share": 0.2144,
+          "bg_shuowen_non_div3_share": 0.2136,
+          "lift_edge": 1.75,
+          "lift_fam": 1.55,
+          "lift_fam_shuowen_bg": 1.56,
+          "p_edge_vs_bg": 0.019508,
+          "p_edge_vs_shuowen_bg": 0.019151
+        },
+        "滂": {
+          "all_div3_src_edges": 28,
+          "same_div3_edges": 18,
+          "cross_div3_edges": 10,
+          "cross_div3_families": 5,
+          "fam_fractional_votes": 1.933,
+          "edge_share": 0.25,
+          "edge_share_ci95": [
+            0.1034,
+            0.4186
+          ],
+          "edge_exact_cp_ci95": [
+            0.1269,
+            0.412
+          ],
+          "fam_vote_share": 0.1758,
+          "fam_vote_share_ci95": [
+            0.0455,
+            0.3409
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.1675,
+            0.7662
+          ],
+          "bg_non_div3_share": 0.1528,
+          "bg_shuowen_non_div3_share": 0.1218,
+          "lift_edge": 1.64,
+          "lift_fam": 1.15,
+          "lift_fam_shuowen_bg": 1.44,
+          "p_edge_vs_bg": 0.118666,
+          "p_edge_vs_shuowen_bg": 0.024765
+        },
+        "明": {
+          "all_div3_src_edges": 1,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 1,
+          "cross_div3_families": 1,
+          "fam_fractional_votes": 0.1,
+          "edge_share": 0.025,
+          "edge_share_ci95": [
+            0.0,
+            0.0612
+          ],
+          "edge_exact_cp_ci95": [
+            0.0006,
+            0.1316
+          ],
+          "fam_vote_share": 0.0091,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.0273
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0023,
+            0.4128
+          ],
+          "bg_non_div3_share": 0.3657,
+          "bg_shuowen_non_div3_share": 0.3772,
+          "lift_edge": 0.07,
+          "lift_fam": 0.02,
+          "lift_fam_shuowen_bg": 0.02,
+          "p_edge_vs_bg": 0.0,
+          "p_edge_vs_shuowen_bg": 0.0
+        }
+      },
+      "family_ledger": [
+        {
+          "component_id": "僻",
+          "family_rep": "辟",
+          "counts": {
+            "並": 3,
+            "滂": 1,
+            "幫": 5,
+            "明": 1
+          },
+          "votes": {
+            "並": 0.3,
+            "幫": 0.5,
+            "滂": 0.1,
+            "明": 0.1
+          },
+          "examples": [
+            "薜(並,d124)<-辟(並,d3)",
+            "劈(滂,d124)<-辟(並,d3)",
+            "檗(幫,d124)<-辟(並,d3)",
+            "糪(幫,d124)<-辟(並,d3)",
+            "幦(明,d124)<-辟(並,d3)",
+            "擘(幫,d124)<-辟(並,d3)",
+            "嬖(幫,d124)<-辟(並,d3)",
+            "甓(並,d124)<-辟(並,d3)",
+            "繴(並,d124)<-辟(並,d3)",
+            "壁(幫,d124)<-辟(並,d3)"
+          ]
+        },
+        {
+          "component_id": "㝿",
+          "family_rep": "皮",
+          "counts": {
+            "幫": 6,
+            "滂": 3
+          },
+          "votes": {
+            "幫": 0.6667,
+            "滂": 0.3333
+          },
+          "examples": [
+            "跛(幫,d124)<-皮(並,d3)",
+            "簸(幫,d124)<-皮(並,d3)",
+            "頗(滂,d124)<-皮(並,d3)",
+            "破(滂,d124)<-皮(並,d3)",
+            "駊(幫,d124)<-皮(並,d3)",
+            "㝿(幫,d124)<-皮(並,d3)",
+            "波(幫,d124)<-皮(並,d3)",
+            "紴(幫,d124)<-皮(並,d3)",
+            "坡(滂,d124)<-皮(並,d3)"
+          ]
+        },
+        {
+          "component_id": "䶄",
+          "family_rep": "平",
+          "counts": {
+            "滂": 2,
+            "並": 2
+          },
+          "votes": {
+            "並": 0.5,
+            "滂": 0.5
+          },
+          "examples": [
+            "𤘾(滂,d124)<-平(並,d3)",
+            "䶄(並,d124)<-平(並,d3)",
+            "萍(並,d124)<-苹(並,d3)",
+            "抨(滂,d124)<-平(並,d3)"
+          ]
+        },
+        {
+          "component_id": "㡀",
+          "family_rep": "敝",
+          "counts": {
+            "並": 1,
+            "滂": 3
+          },
+          "votes": {
+            "並": 0.25,
+            "滂": 0.75
+          },
+          "examples": [
+            "蹩(並,d124)<-敝(並,d3)",
+            "瞥(滂,d124)<-敝(並,d3)",
+            "嫳(滂,d124)<-敝(並,d3)",
+            "鐅(滂,d124)<-敝(並,d3)"
+          ]
+        },
+        {
+          "component_id": "㮰",
+          "family_rep": "比",
+          "counts": {
+            "並": 2,
+            "滂": 1,
+            "幫": 1
+          },
+          "votes": {
+            "並": 0.5,
+            "幫": 0.25,
+            "滂": 0.25
+          },
+          "examples": [
+            "𢱧(並,d124)<-𣬈(並,d3)",
+            "媲(滂,d124)<-𣬈(並,d3)",
+            "螕(幫,d124)<-𣬈(並,d3)",
+            "陛(並,d124)<-坒(並,d3)"
+          ]
+        },
+        {
+          "component_id": "㦚",
+          "family_rep": "辡",
+          "counts": {
+            "並": 3,
+            "幫": 1
+          },
+          "votes": {
+            "並": 0.75,
+            "幫": 0.25
+          },
+          "examples": [
+            "𥌊(並,d124)<-辡(並,d3)",
+            "瓣(並,d124)<-辡(並,d3)",
+            "辬(幫,d124)<-辡(並,d3)",
+            "辮(並,d124)<-辡(並,d3)"
+          ]
+        },
+        {
+          "component_id": "䋨",
+          "family_rep": "咅",
+          "counts": {
+            "幫": 1
+          },
+          "votes": {
+            "幫": 1.0
+          },
+          "examples": [
+            "桮(幫,d124)<-否(並,d3)"
+          ]
+        },
+        {
+          "component_id": "弁",
+          "family_rep": "弁",
+          "counts": {
+            "幫": 1
+          },
+          "votes": {
+            "幫": 1.0
+          },
+          "examples": [
+            "𤲙(幫,d124)<-弁(並,d3)"
+          ]
+        },
+        {
+          "component_id": "䣙",
+          "family_rep": "朋",
+          "counts": {
+            "並": 1
+          },
+          "votes": {
+            "並": 1.0
+          },
+          "examples": [
+            "淜(並,d3)<-朋(並,d124)"
+          ]
+        },
+        {
+          "component_id": "䥯",
+          "family_rep": "罷",
+          "counts": {
+            "並": 1
+          },
+          "votes": {
+            "並": 1.0
+          },
+          "examples": [
+            "䥯(並,d124)<-罷(並,d3)"
+          ]
+        },
+        {
+          "component_id": "備",
+          "family_rep": "𤰈",
+          "counts": {
+            "並": 1
+          },
+          "votes": {
+            "並": 1.0
+          },
+          "examples": [
+            "𢞎(並,d124)<-𤰈(並,d3)"
+          ]
+        }
+      ]
+    },
+    "baseline_cheng": {
+      "source": "澄",
+      "n_active_cross_families": 13,
+      "total_div3_src_edges": 44,
+      "total_same_div3_edges": 0,
+      "total_cross_div3_edges": 44,
+      "by_target": {
+        "定": {
+          "all_div3_src_edges": 20,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 20,
+          "cross_div3_families": 7,
+          "fam_fractional_votes": 5.2,
+          "edge_share": 0.4545,
+          "edge_share_ci95": [
+            0.2,
+            0.6731
+          ],
+          "edge_exact_cp_ci95": [
+            0.3039,
+            0.6115
+          ],
+          "fam_vote_share": 0.4,
+          "fam_vote_share_ci95": [
+            0.1692,
+            0.641
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.2513,
+            0.8078
+          ],
+          "bg_non_div3_share": 0.4155,
+          "bg_shuowen_non_div3_share": 0.452,
+          "lift_edge": 1.09,
+          "lift_fam": 0.96,
+          "lift_fam_shuowen_bg": 0.89,
+          "p_edge_vs_bg": 0.647379,
+          "p_edge_vs_shuowen_bg": 1.0
+        },
+        "端": {
+          "all_div3_src_edges": 11,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 11,
+          "cross_div3_families": 5,
+          "fam_fractional_votes": 4.267,
+          "edge_share": 0.25,
+          "edge_share_ci95": [
+            0.0682,
+            0.5854
+          ],
+          "edge_exact_cp_ci95": [
+            0.1319,
+            0.4034
+          ],
+          "fam_vote_share": 0.3282,
+          "fam_vote_share_ci95": [
+            0.1231,
+            0.5642
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.1386,
+            0.6842
+          ],
+          "bg_non_div3_share": 0.2507,
+          "bg_shuowen_non_div3_share": 0.2538,
+          "lift_edge": 1.0,
+          "lift_fam": 1.31,
+          "lift_fam_shuowen_bg": 1.29,
+          "p_edge_vs_bg": 1.0,
+          "p_edge_vs_shuowen_bg": 1.0
+        },
+        "透": {
+          "all_div3_src_edges": 13,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 13,
+          "cross_div3_families": 4,
+          "fam_fractional_votes": 3.533,
+          "edge_share": 0.2955,
+          "edge_share_ci95": [
+            0.037,
+            0.4909
+          ],
+          "edge_exact_cp_ci95": [
+            0.1676,
+            0.452
+          ],
+          "fam_vote_share": 0.2718,
+          "fam_vote_share_ci95": [
+            0.0769,
+            0.5077
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0909,
+            0.6143
+          ],
+          "bg_non_div3_share": 0.2173,
+          "bg_shuowen_non_div3_share": 0.2042,
+          "lift_edge": 1.36,
+          "lift_fam": 1.25,
+          "lift_fam_shuowen_bg": 1.33,
+          "p_edge_vs_bg": 0.203665,
+          "p_edge_vs_shuowen_bg": 0.136089
+        },
+        "泥": {
+          "all_div3_src_edges": 0,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 0,
+          "cross_div3_families": 0,
+          "fam_fractional_votes": 0,
+          "edge_share": 0.0,
+          "edge_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "edge_exact_cp_ci95": [
+            0.0,
+            0.0804
+          ],
+          "fam_vote_share": 0.0,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0,
+            0.2471
+          ],
+          "bg_non_div3_share": 0.1166,
+          "bg_shuowen_non_div3_share": 0.0901,
+          "lift_edge": 0.0,
+          "lift_fam": 0.0,
+          "lift_fam_shuowen_bg": 0.0,
+          "p_edge_vs_bg": 0.007936,
+          "p_edge_vs_shuowen_bg": 0.03087
+        }
+      },
+      "family_ledger": [
+        {
+          "component_id": "䍮",
+          "family_rep": "兆",
+          "counts": {
+            "定": 7,
+            "透": 8
+          },
+          "votes": {
+            "定": 0.4667,
+            "透": 0.5333
+          },
+          "examples": [
+            "咷(定,d124)<-兆(澄,d3)",
+            "趒(透,d124)<-兆(澄,d3)",
+            "逃(定,d124)<-兆(澄,d3)",
+            "跳(定,d124)<-兆(澄,d3)",
+            "誂(定,d124)<-兆(澄,d3)",
+            "眺(透,d124)<-兆(澄,d3)",
+            "桃(定,d124)<-兆(澄,d3)",
+            "朓(透,d124)<-兆(澄,d3)",
+            "窕(定,d124)<-兆(澄,d3)",
+            "佻(透,d124)<-兆(澄,d3)",
+            "覜(透,d124)<-兆(澄,d3)",
+            "鮡(定,d124)<-兆(澄,d3)",
+            "挑(透,d124)<-兆(澄,d3)",
+            "絩(透,d124)<-兆(澄,d3)",
+            "銚(透,d124)<-兆(澄,d3)"
+          ]
+        },
+        {
+          "component_id": "勝",
+          "family_rep": "朕",
+          "counts": {
+            "定": 7
+          },
+          "votes": {
+            "定": 1.0
+          },
+          "examples": [
+            "謄(定,d124)<-朕(澄,d3)",
+            "幐(定,d124)<-朕(澄,d3)",
+            "騰(定,d124)<-朕(澄,d3)",
+            "黱(定,d124)<-朕(澄,d3)",
+            "滕(定,d124)<-朕(澄,d3)",
+            "縢(定,d124)<-朕(澄,d3)",
+            "螣(定,d124)<-朕(澄,d3)"
+          ]
+        },
+        {
+          "component_id": "佋",
+          "family_rep": "召",
+          "counts": {
+            "定": 2,
+            "端": 3
+          },
+          "votes": {
+            "定": 0.4,
+            "端": 0.6
+          },
+          "examples": [
+            "苕(定,d124)<-召(澄,d3)",
+            "召(澄,d3)<-刀(端,d124)",
+            "鞀(定,d124)<-召(澄,d3)",
+            "貂(端,d124)<-召(澄,d3)",
+            "蛁(端,d124)<-召(澄,d3)"
+          ]
+        },
+        {
+          "component_id": "㢋",
+          "family_rep": "多",
+          "counts": {
+            "端": 3
+          },
+          "votes": {
+            "端": 1.0
+          },
+          "examples": [
+            "趍(澄,d3)<-多(端,d124)",
+            "誃(澄,d3)<-多(端,d124)",
+            "陊(澄,d3)<-多(端,d124)"
+          ]
+        },
+        {
+          "component_id": "㥟",
+          "family_rep": "彖",
+          "counts": {
+            "透": 3
+          },
+          "votes": {
+            "透": 1.0
+          },
+          "examples": [
+            "篆(澄,d3)<-彖(透,d124)",
+            "椽(澄,d3)<-彖(透,d124)",
+            "䧘(澄,d3)<-彖(透,d124)"
+          ]
+        },
+        {
+          "component_id": "㣫",
+          "family_rep": "重",
+          "counts": {
+            "端": 2,
+            "定": 1
+          },
+          "votes": {
+            "定": 0.3333,
+            "端": 0.6667
+          },
+          "examples": [
+            "重(澄,d3)<-東(端,d124)",
+            "湩(端,d124)<-重(澄,d3)",
+            "動(定,d124)<-重(澄,d3)"
+          ]
+        },
+        {
+          "component_id": "帶",
+          "family_rep": "帶",
+          "counts": {
+            "端": 2
+          },
+          "votes": {
+            "端": 1.0
+          },
+          "examples": [
+            "蹛(澄,d3)<-帶(端,d124)",
+            "滯(澄,d3)<-帶(端,d124)"
+          ]
+        },
+        {
+          "component_id": "㐁",
+          "family_rep": "㐁",
+          "counts": {
+            "透": 1
+          },
+          "votes": {
+            "透": 1.0
+          },
+          "examples": [
+            "𦭮(澄,d3)<-㐁(透,d124)"
+          ]
+        },
+        {
+          "component_id": "㞟",
+          "family_rep": "奠",
+          "counts": {
+            "定": 1
+          },
+          "votes": {
+            "定": 1.0
+          },
+          "examples": [
+            "鄭(澄,d3)<-奠(定,d124)"
+          ]
+        },
+        {
+          "component_id": "對",
+          "family_rep": "對",
+          "counts": {
+            "端": 1
+          },
+          "votes": {
+            "端": 1.0
+          },
+          "examples": [
+            "懟(澄,d3)<-對(端,d124)"
+          ]
+        },
+        {
+          "component_id": "䟈",
+          "family_rep": "廷",
+          "counts": {
+            "透": 1
+          },
+          "votes": {
+            "透": 1.0
+          },
+          "examples": [
+            "呈(澄,d3)<-𡈼(透,d124)"
+          ]
+        },
+        {
+          "component_id": "䠧",
+          "family_rep": "者",
+          "counts": {
+            "定": 1
+          },
+          "votes": {
+            "定": 1.0
+          },
+          "examples": [
+            "䣝(定,d124)<-屠(澄,d3)"
+          ]
+        },
+        {
+          "component_id": "䱏",
+          "family_rep": "豆",
+          "counts": {
+            "定": 1
+          },
+          "votes": {
+            "定": 1.0
+          },
+          "examples": [
+            "逗(澄,d3)<-豆(定,d124)"
+          ]
+        }
+      ]
+    },
+    "hypothesis_tests": {
+      "qun_mean_delta_jian_minus_xia": 0.4162,
+      "qun_delta_boot_ci95": [
+        0.051,
+        0.7443
+      ],
+      "yun_mean_delta_jian_minus_xia": -0.25,
+      "yun_delta_boot_ci95": [
+        -0.6667,
+        0.1667
+      ],
+      "diff_in_diff_qun_minus_yun": 0.6662,
+      "diff_in_diff_boot_ci95": [
+        0.1193,
+        1.1818
+      ],
+      "diff_in_diff_perm_p_two_sided": 0.0295,
+      "diff_in_diff_perm_p_one_sided": 0.0215,
+      "qun_within_signflip_p_one_sided": 0.0311,
+      "qun_within_signflip_p_two_sided": 0.06549,
+      "fam_exclusive_2x2_table_xia_vs_jian": [
+        [
+          3,
+          9
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "fam_exclusive_ties_qun_yun": [
+        0,
+        2
+      ],
+      "fam_mixed_xia_and_jian": {
+        "qun": [
+          "瞏(匣:5,見:3)"
+        ],
+        "yun": [
+          "于(匣:1,見:1)",
+          "有(匣:1,見:1)"
+        ]
+      },
+      "fam_exclusive_fisher_p": 0.07395,
+      "fam_exclusive_fisher_or": 0.1333,
+      "qun_exclusive_fam_jian_gt_xia_binom_p": 0.08372,
+      "edge_clustered_2x2_table": [
+        [
+          9,
+          31
+        ],
+        [
+          11,
+          6
+        ]
+      ],
+      "edge_clustered_fisher_p": 0.005186,
+      "edge_clustered_fisher_or": 0.1584,
+      "qun_xi_below_bg_edge_p": 0.012945,
+      "yun_xia_above_bg_edge_p": 0.072321
+    }
+  },
+  "direct_only__mono": {
+    "qun": {
+      "source": "羣",
+      "n_active_cross_families": 10,
+      "total_div3_src_edges": 94,
+      "total_same_div3_edges": 74,
+      "total_cross_div3_edges": 20,
+      "by_target": {
+        "匣": {
+          "all_div3_src_edges": 6,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 6,
+          "cross_div3_families": 3,
+          "fam_fractional_votes": 2.6,
+          "edge_share": 0.3,
+          "edge_share_ci95": [
+            0.0,
+            0.5652
+          ],
+          "edge_exact_cp_ci95": [
+            0.1189,
+            0.5428
+          ],
+          "fam_vote_share": 0.26,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.56
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0667,
+            0.6525
+          ],
+          "bg_non_div3_share": 0.2647,
+          "bg_shuowen_non_div3_share": 0.2727,
+          "lift_edge": 1.13,
+          "lift_fam": 0.98,
+          "lift_fam_shuowen_bg": 0.95,
+          "p_edge_vs_bg": 0.799929,
+          "p_edge_vs_shuowen_bg": 0.802932
+        },
+        "見": {
+          "all_div3_src_edges": 79,
+          "same_div3_edges": 66,
+          "cross_div3_edges": 13,
+          "cross_div3_families": 7,
+          "fam_fractional_votes": 6.4,
+          "edge_share": 0.65,
+          "edge_share_ci95": [
+            0.3684,
+            0.9231
+          ],
+          "edge_exact_cp_ci95": [
+            0.4078,
+            0.8461
+          ],
+          "fam_vote_share": 0.64,
+          "fam_vote_share_ci95": [
+            0.34,
+            0.9
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.3475,
+            0.9333
+          ],
+          "bg_non_div3_share": 0.2705,
+          "bg_shuowen_non_div3_share": 0.3141,
+          "lift_edge": 2.4,
+          "lift_fam": 2.37,
+          "lift_fam_shuowen_bg": 2.04,
+          "p_edge_vs_bg": 0.000431,
+          "p_edge_vs_shuowen_bg": 0.002578
+        },
+        "溪": {
+          "all_div3_src_edges": 3,
+          "same_div3_edges": 3,
+          "cross_div3_edges": 0,
+          "cross_div3_families": 0,
+          "fam_fractional_votes": 0,
+          "edge_share": 0.0,
+          "edge_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "edge_exact_cp_ci95": [
+            0.0,
+            0.1684
+          ],
+          "fam_vote_share": 0.0,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0,
+            0.3085
+          ],
+          "bg_non_div3_share": 0.1304,
+          "bg_shuowen_non_div3_share": 0.1195,
+          "lift_edge": 0.0,
+          "lift_fam": 0.0,
+          "lift_fam_shuowen_bg": 0.0,
+          "p_edge_vs_bg": 0.098609,
+          "p_edge_vs_shuowen_bg": 0.160009
+        },
+        "疑": {
+          "all_div3_src_edges": 1,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 1,
+          "cross_div3_families": 1,
+          "fam_fractional_votes": 1.0,
+          "edge_share": 0.05,
+          "edge_share_ci95": [
+            0.0,
+            0.2105
+          ],
+          "edge_exact_cp_ci95": [
+            0.0013,
+            0.2487
+          ],
+          "fam_vote_share": 0.1,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.3
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0025,
+            0.445
+          ],
+          "bg_non_div3_share": 0.0942,
+          "bg_shuowen_non_div3_share": 0.0914,
+          "lift_edge": 0.53,
+          "lift_fam": 1.06,
+          "lift_fam_shuowen_bg": 1.09,
+          "p_edge_vs_bg": 1.0,
+          "p_edge_vs_shuowen_bg": 1.0
+        },
+        "曉": {
+          "all_div3_src_edges": 5,
+          "same_div3_edges": 5,
+          "cross_div3_edges": 0,
+          "cross_div3_families": 0,
+          "fam_fractional_votes": 0,
+          "edge_share": 0.0,
+          "edge_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "edge_exact_cp_ci95": [
+            0.0,
+            0.1684
+          ],
+          "fam_vote_share": 0.0,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0,
+            0.3085
+          ],
+          "bg_non_div3_share": 0.1088,
+          "bg_shuowen_non_div3_share": 0.0781,
+          "lift_edge": 0.0,
+          "lift_fam": 0.0,
+          "lift_fam_shuowen_bg": 0.0,
+          "p_edge_vs_bg": 0.158566,
+          "p_edge_vs_shuowen_bg": 0.398707
+        },
+        "影": {
+          "all_div3_src_edges": 0,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 0,
+          "cross_div3_families": 0,
+          "fam_fractional_votes": 0,
+          "edge_share": 0.0,
+          "edge_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "edge_exact_cp_ci95": [
+            0.0,
+            0.1684
+          ],
+          "fam_vote_share": 0.0,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0,
+            0.3085
+          ],
+          "bg_non_div3_share": 0.1313,
+          "bg_shuowen_non_div3_share": 0.1242,
+          "lift_edge": 0.0,
+          "lift_fam": 0.0,
+          "lift_fam_shuowen_bg": 0.0,
+          "p_edge_vs_bg": 0.098488,
+          "p_edge_vs_shuowen_bg": 0.163483
+        }
+      },
+      "family_ledger": [
+        {
+          "component_id": "䁵",
+          "family_rep": "瞏",
+          "counts": {
+            "匣": 3,
+            "見": 2
+          },
+          "votes": {
+            "匣": 0.6,
+            "見": 0.4
+          },
+          "examples": [
+            "環(匣,d124)<-瞏(羣,d3)",
+            "獧(見,d124)<-瞏(羣,d3)",
+            "懁(見,d124)<-瞏(羣,d3)",
+            "繯(匣,d124)<-瞏(羣,d3)",
+            "轘(匣,d124)<-瞏(羣,d3)"
+          ]
+        },
+        {
+          "component_id": "䚭",
+          "family_rep": "雚",
+          "counts": {
+            "見": 4
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "䟒(羣,d3)<-雚(見,d124)",
+            "權(羣,d3)<-雚(見,d124)",
+            "𢑆(羣,d3)<-雚(見,d124)",
+            "蠸(羣,d3)<-雚(見,d124)"
+          ]
+        },
+        {
+          "component_id": "拑",
+          "family_rep": "甘",
+          "counts": {
+            "見": 3
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "黚(羣,d3)<-甘(見,d124)",
+            "拑(羣,d3)<-甘(見,d124)",
+            "鉗(羣,d3)<-甘(見,d124)"
+          ]
+        },
+        {
+          "component_id": "㵣",
+          "family_rep": "曷",
+          "counts": {
+            "匣": 2
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "碣(羣,d3)<-曷(匣,d124)",
+            "竭(羣,d3)<-曷(匣,d124)"
+          ]
+        },
+        {
+          "component_id": "㠷",
+          "family_rep": "及",
+          "counts": {
+            "見": 1
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "㠷(見,d124)<-及(羣,d3)"
+          ]
+        },
+        {
+          "component_id": "䥵",
+          "family_rep": "堯",
+          "counts": {
+            "疑": 1
+          },
+          "votes": {
+            "疑": 1.0
+          },
+          "examples": [
+            "翹(羣,d3)<-堯(疑,d124)"
+          ]
+        },
+        {
+          "component_id": "䞓",
+          "family_rep": "巠",
+          "counts": {
+            "見": 1
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "痙(羣,d3)<-巠(見,d124)"
+          ]
+        },
+        {
+          "component_id": "䉺",
+          "family_rep": "工",
+          "counts": {
+            "見": 1
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "邛(羣,d3)<-工(見,d124)"
+          ]
+        },
+        {
+          "component_id": "䍐",
+          "family_rep": "干",
+          "counts": {
+            "見": 1
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "赶(羣,d3)<-干(見,d124)"
+          ]
+        },
+        {
+          "component_id": "斆",
+          "family_rep": "臼",
+          "counts": {
+            "匣": 1
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "斆(匣,d124)<-臼(羣,d3)"
+          ]
+        }
+      ]
+    },
+    "yun": {
+      "source": "云",
+      "n_active_cross_families": 11,
+      "total_div3_src_edges": 43,
+      "total_same_div3_edges": 26,
+      "total_cross_div3_edges": 17,
+      "by_target": {
+        "匣": {
+          "all_div3_src_edges": 5,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 5,
+          "cross_div3_families": 4,
+          "fam_fractional_votes": 4.0,
+          "edge_share": 0.2941,
+          "edge_share_ci95": [
+            0.0587,
+            0.6154
+          ],
+          "edge_exact_cp_ci95": [
+            0.1031,
+            0.5596
+          ],
+          "fam_vote_share": 0.3636,
+          "fam_vote_share_ci95": [
+            0.0909,
+            0.6364
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.1093,
+            0.6921
+          ],
+          "bg_non_div3_share": 0.2647,
+          "bg_shuowen_non_div3_share": 0.2727,
+          "lift_edge": 1.11,
+          "lift_fam": 1.37,
+          "lift_fam_shuowen_bg": 1.33,
+          "p_edge_vs_bg": 0.785397,
+          "p_edge_vs_shuowen_bg": 0.790273
+        },
+        "見": {
+          "all_div3_src_edges": 10,
+          "same_div3_edges": 6,
+          "cross_div3_edges": 4,
+          "cross_div3_families": 3,
+          "fam_fractional_votes": 2.5,
+          "edge_share": 0.2353,
+          "edge_share_ci95": [
+            0.0,
+            0.5
+          ],
+          "edge_exact_cp_ci95": [
+            0.0681,
+            0.499
+          ],
+          "fam_vote_share": 0.2273,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.5
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0602,
+            0.6097
+          ],
+          "bg_non_div3_share": 0.2705,
+          "bg_shuowen_non_div3_share": 0.3141,
+          "lift_edge": 0.87,
+          "lift_fam": 0.84,
+          "lift_fam_shuowen_bg": 0.72,
+          "p_edge_vs_bg": 1.0,
+          "p_edge_vs_shuowen_bg": 0.607014
+        },
+        "溪": {
+          "all_div3_src_edges": 1,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 1,
+          "cross_div3_families": 1,
+          "fam_fractional_votes": 0.333,
+          "edge_share": 0.0588,
+          "edge_share_ci95": [
+            0.0,
+            0.1579
+          ],
+          "edge_exact_cp_ci95": [
+            0.0015,
+            0.2869
+          ],
+          "fam_vote_share": 0.0303,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.0909
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0023,
+            0.4128
+          ],
+          "bg_non_div3_share": 0.1304,
+          "bg_shuowen_non_div3_share": 0.1195,
+          "lift_edge": 0.45,
+          "lift_fam": 0.23,
+          "lift_fam_shuowen_bg": 0.25,
+          "p_edge_vs_bg": 0.715654,
+          "p_edge_vs_shuowen_bg": 0.71212
+        },
+        "疑": {
+          "all_div3_src_edges": 3,
+          "same_div3_edges": 2,
+          "cross_div3_edges": 1,
+          "cross_div3_families": 1,
+          "fam_fractional_votes": 1.0,
+          "edge_share": 0.0588,
+          "edge_share_ci95": [
+            0.0,
+            0.2
+          ],
+          "edge_exact_cp_ci95": [
+            0.0015,
+            0.2869
+          ],
+          "fam_vote_share": 0.0909,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.2727
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0023,
+            0.4128
+          ],
+          "bg_non_div3_share": 0.0942,
+          "bg_shuowen_non_div3_share": 0.0914,
+          "lift_edge": 0.62,
+          "lift_fam": 0.97,
+          "lift_fam_shuowen_bg": 0.99,
+          "p_edge_vs_bg": 1.0,
+          "p_edge_vs_shuowen_bg": 1.0
+        },
+        "曉": {
+          "all_div3_src_edges": 16,
+          "same_div3_edges": 14,
+          "cross_div3_edges": 2,
+          "cross_div3_families": 2,
+          "fam_fractional_votes": 1.5,
+          "edge_share": 0.1176,
+          "edge_share_ci95": [
+            0.0,
+            0.3077
+          ],
+          "edge_exact_cp_ci95": [
+            0.0146,
+            0.3644
+          ],
+          "fam_vote_share": 0.1364,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.3636
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0228,
+            0.5178
+          ],
+          "bg_non_div3_share": 0.1088,
+          "bg_shuowen_non_div3_share": 0.0781,
+          "lift_edge": 1.08,
+          "lift_fam": 1.25,
+          "lift_fam_shuowen_bg": 1.75,
+          "p_edge_vs_bg": 0.707136,
+          "p_edge_vs_shuowen_bg": 0.387741
+        },
+        "影": {
+          "all_div3_src_edges": 8,
+          "same_div3_edges": 4,
+          "cross_div3_edges": 4,
+          "cross_div3_families": 2,
+          "fam_fractional_votes": 1.667,
+          "edge_share": 0.2353,
+          "edge_share_ci95": [
+            0.0,
+            0.4762
+          ],
+          "edge_exact_cp_ci95": [
+            0.0681,
+            0.499
+          ],
+          "fam_vote_share": 0.1515,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.3636
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0228,
+            0.5178
+          ],
+          "bg_non_div3_share": 0.1313,
+          "bg_shuowen_non_div3_share": 0.1242,
+          "lift_edge": 1.79,
+          "lift_fam": 1.15,
+          "lift_fam_shuowen_bg": 1.22,
+          "p_edge_vs_bg": 0.266884,
+          "p_edge_vs_shuowen_bg": 0.151703
+        }
+      },
+      "family_ledger": [
+        {
+          "component_id": "㝼",
+          "family_rep": "于",
+          "counts": {
+            "影": 2,
+            "溪": 1
+          },
+          "votes": {
+            "溪": 0.3333,
+            "影": 0.6667
+          },
+          "examples": [
+            "杇(影,d124)<-于(云,d3)",
+            "夸(溪,d124)<-于(云,d3)",
+            "污(影,d124)<-于(云,d3)"
+          ]
+        },
+        {
+          "component_id": "䚙",
+          "family_rep": "亘",
+          "counts": {
+            "見": 2
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "𧻚(云,d3)<-亘(見,d124)",
+            "垣(云,d3)<-亘(見,d124)"
+          ]
+        },
+        {
+          "component_id": "㠯",
+          "family_rep": "台",
+          "counts": {
+            "影": 2
+          },
+          "votes": {
+            "影": 1.0
+          },
+          "examples": [
+            "挨(影,d124)<-矣(云,d3)",
+            "埃(影,d124)<-矣(云,d3)"
+          ]
+        },
+        {
+          "component_id": "㦽",
+          "family_rep": "或",
+          "counts": {
+            "匣": 2
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "𦈸(云,d3)<-或(匣,d124)",
+            "棫(云,d3)<-或(匣,d124)"
+          ]
+        },
+        {
+          "component_id": "䀁",
+          "family_rep": "有",
+          "counts": {
+            "曉": 1,
+            "見": 1
+          },
+          "votes": {
+            "見": 0.5,
+            "曉": 0.5
+          },
+          "examples": [
+            "賄(曉,d124)<-有(云,d3)",
+            "絠(見,d124)<-有(云,d3)"
+          ]
+        },
+        {
+          "component_id": "号",
+          "family_rep": "号",
+          "counts": {
+            "匣": 1
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "鴞(云,d3)<-号(匣,d124)"
+          ]
+        },
+        {
+          "component_id": "㜇",
+          "family_rep": "圭",
+          "counts": {
+            "見": 1
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "帷(云,d3)<-佳(見,d124)"
+          ]
+        },
+        {
+          "component_id": "䋐",
+          "family_rep": "戉",
+          "counts": {
+            "曉": 1
+          },
+          "votes": {
+            "曉": 1.0
+          },
+          "examples": [
+            "眓(曉,d124)<-戉(云,d3)"
+          ]
+        },
+        {
+          "component_id": "䁔",
+          "family_rep": "爰",
+          "counts": {
+            "匣": 1
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "鍰(匣,d124)<-爰(云,d3)"
+          ]
+        },
+        {
+          "component_id": "䞈",
+          "family_rep": "爲",
+          "counts": {
+            "疑": 1
+          },
+          "votes": {
+            "疑": 1.0
+          },
+          "examples": [
+            "譌(疑,d124)<-爲(云,d3)"
+          ]
+        },
+        {
+          "component_id": "䍿",
+          "family_rep": "王",
+          "counts": {
+            "匣": 1
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "䍿(匣,d124)<-王(云,d3)"
+          ]
+        }
+      ]
+    },
+    "baseline_bing": {
+      "source": "並",
+      "n_active_cross_families": 7,
+      "total_div3_src_edges": 65,
+      "total_same_div3_edges": 46,
+      "total_cross_div3_edges": 19,
+      "by_target": {
+        "並": {
+          "all_div3_src_edges": 19,
+          "same_div3_edges": 13,
+          "cross_div3_edges": 6,
+          "cross_div3_families": 5,
+          "fam_fractional_votes": 3.167,
+          "edge_share": 0.3158,
+          "edge_share_ci95": [
+            0.12,
+            0.6
+          ],
+          "edge_exact_cp_ci95": [
+            0.1258,
+            0.5655
+          ],
+          "fam_vote_share": 0.4524,
+          "fam_vote_share_ci95": [
+            0.1905,
+            0.7619
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.2904,
+            0.9633
+          ],
+          "bg_non_div3_share": 0.2555,
+          "bg_shuowen_non_div3_share": 0.2807,
+          "lift_edge": 1.24,
+          "lift_fam": 1.77,
+          "lift_fam_shuowen_bg": 1.61,
+          "p_edge_vs_bg": 0.598853,
+          "p_edge_vs_shuowen_bg": 0.798879
+        },
+        "幫": {
+          "all_div3_src_edges": 31,
+          "same_div3_edges": 26,
+          "cross_div3_edges": 5,
+          "cross_div3_families": 3,
+          "fam_fractional_votes": 1.75,
+          "edge_share": 0.2632,
+          "edge_share_ci95": [
+            0.05,
+            0.4545
+          ],
+          "edge_exact_cp_ci95": [
+            0.0915,
+            0.512
+          ],
+          "fam_vote_share": 0.25,
+          "fam_vote_share_ci95": [
+            0.0357,
+            0.5357
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.099,
+            0.8159
+          ],
+          "bg_non_div3_share": 0.2071,
+          "bg_shuowen_non_div3_share": 0.2055,
+          "lift_edge": 1.27,
+          "lift_fam": 1.21,
+          "lift_fam_shuowen_bg": 1.22,
+          "p_edge_vs_bg": 0.570494,
+          "p_edge_vs_shuowen_bg": 0.56875
+        },
+        "滂": {
+          "all_div3_src_edges": 15,
+          "same_div3_edges": 7,
+          "cross_div3_edges": 8,
+          "cross_div3_families": 4,
+          "fam_fractional_votes": 2.083,
+          "edge_share": 0.4211,
+          "edge_share_ci95": [
+            0.2222,
+            0.55
+          ],
+          "edge_exact_cp_ci95": [
+            0.2025,
+            0.665
+          ],
+          "fam_vote_share": 0.2976,
+          "fam_vote_share_ci95": [
+            0.0952,
+            0.5119
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.1841,
+            0.901
+          ],
+          "bg_non_div3_share": 0.1469,
+          "bg_shuowen_non_div3_share": 0.1053,
+          "lift_edge": 2.87,
+          "lift_fam": 2.03,
+          "lift_fam_shuowen_bg": 2.83,
+          "p_edge_vs_bg": 0.003569,
+          "p_edge_vs_shuowen_bg": 0.00039
+        },
+        "明": {
+          "all_div3_src_edges": 0,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 0,
+          "cross_div3_families": 0,
+          "fam_fractional_votes": 0,
+          "edge_share": 0.0,
+          "edge_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "edge_exact_cp_ci95": [
+            0.0,
+            0.1765
+          ],
+          "fam_vote_share": 0.0,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0,
+            0.4096
+          ],
+          "bg_non_div3_share": 0.3905,
+          "bg_shuowen_non_div3_share": 0.4085,
+          "lift_edge": 0.0,
+          "lift_fam": 0.0,
+          "lift_fam_shuowen_bg": 0.0,
+          "p_edge_vs_bg": 0.000154,
+          "p_edge_vs_shuowen_bg": 6.2e-05
+        }
+      },
+      "family_ledger": [
+        {
+          "component_id": "㝿",
+          "family_rep": "皮",
+          "counts": {
+            "幫": 3,
+            "滂": 3
+          },
+          "votes": {
+            "幫": 0.5,
+            "滂": 0.5
+          },
+          "examples": [
+            "簸(幫,d124)<-皮(並,d3)",
+            "頗(滂,d124)<-皮(並,d3)",
+            "破(滂,d124)<-皮(並,d3)",
+            "㝿(幫,d124)<-皮(並,d3)",
+            "波(幫,d124)<-皮(並,d3)",
+            "坡(滂,d124)<-皮(並,d3)"
+          ]
+        },
+        {
+          "component_id": "㮰",
+          "family_rep": "比",
+          "counts": {
+            "並": 2,
+            "滂": 1,
+            "幫": 1
+          },
+          "votes": {
+            "並": 0.5,
+            "幫": 0.25,
+            "滂": 0.25
+          },
+          "examples": [
+            "𢱧(並,d124)<-𣬈(並,d3)",
+            "媲(滂,d124)<-𣬈(並,d3)",
+            "螕(幫,d124)<-𣬈(並,d3)",
+            "陛(並,d124)<-坒(並,d3)"
+          ]
+        },
+        {
+          "component_id": "䶄",
+          "family_rep": "平",
+          "counts": {
+            "滂": 2,
+            "並": 1
+          },
+          "votes": {
+            "並": 0.3333,
+            "滂": 0.6667
+          },
+          "examples": [
+            "𤘾(滂,d124)<-平(並,d3)",
+            "䶄(並,d124)<-平(並,d3)",
+            "抨(滂,d124)<-平(並,d3)"
+          ]
+        },
+        {
+          "component_id": "嫳",
+          "family_rep": "敝",
+          "counts": {
+            "並": 1,
+            "滂": 2
+          },
+          "votes": {
+            "並": 0.3333,
+            "滂": 0.6667
+          },
+          "examples": [
+            "蹩(並,d124)<-敝(並,d3)",
+            "嫳(滂,d124)<-敝(並,d3)",
+            "鐅(滂,d124)<-敝(並,d3)"
+          ]
+        },
+        {
+          "component_id": "弁",
+          "family_rep": "弁",
+          "counts": {
+            "幫": 1
+          },
+          "votes": {
+            "幫": 1.0
+          },
+          "examples": [
+            "𤲙(幫,d124)<-弁(並,d3)"
+          ]
+        },
+        {
+          "component_id": "䣙",
+          "family_rep": "朋",
+          "counts": {
+            "並": 1
+          },
+          "votes": {
+            "並": 1.0
+          },
+          "examples": [
+            "淜(並,d3)<-朋(並,d124)"
+          ]
+        },
+        {
+          "component_id": "備",
+          "family_rep": "𤰈",
+          "counts": {
+            "並": 1
+          },
+          "votes": {
+            "並": 1.0
+          },
+          "examples": [
+            "𢞎(並,d124)<-𤰈(並,d3)"
+          ]
+        }
+      ]
+    },
+    "baseline_cheng": {
+      "source": "澄",
+      "n_active_cross_families": 8,
+      "total_div3_src_edges": 23,
+      "total_same_div3_edges": 0,
+      "total_cross_div3_edges": 23,
+      "by_target": {
+        "定": {
+          "all_div3_src_edges": 12,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 12,
+          "cross_div3_families": 3,
+          "fam_fractional_votes": 2.125,
+          "edge_share": 0.5217,
+          "edge_share_ci95": [
+            0.0667,
+            0.7742
+          ],
+          "edge_exact_cp_ci95": [
+            0.3059,
+            0.7318
+          ],
+          "fam_vote_share": 0.2656,
+          "fam_vote_share_ci95": [
+            0.0625,
+            0.5312
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0852,
+            0.7551
+          ],
+          "bg_non_div3_share": 0.4135,
+          "bg_shuowen_non_div3_share": 0.4565,
+          "lift_edge": 1.26,
+          "lift_fam": 0.64,
+          "lift_fam_shuowen_bg": 0.58,
+          "p_edge_vs_bg": 0.298304,
+          "p_edge_vs_shuowen_bg": 0.538412
+        },
+        "端": {
+          "all_div3_src_edges": 3,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 3,
+          "cross_div3_families": 3,
+          "fam_fractional_votes": 2.5,
+          "edge_share": 0.1304,
+          "edge_share_ci95": [
+            0.0213,
+            0.4375
+          ],
+          "edge_exact_cp_ci95": [
+            0.0278,
+            0.3359
+          ],
+          "fam_vote_share": 0.3125,
+          "fam_vote_share_ci95": [
+            0.0625,
+            0.625
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0852,
+            0.7551
+          ],
+          "bg_non_div3_share": 0.2523,
+          "bg_shuowen_non_div3_share": 0.2573,
+          "lift_edge": 0.52,
+          "lift_fam": 1.24,
+          "lift_fam_shuowen_bg": 1.21,
+          "p_edge_vs_bg": 0.232648,
+          "p_edge_vs_shuowen_bg": 0.23232
+        },
+        "透": {
+          "all_div3_src_edges": 8,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 8,
+          "cross_div3_families": 4,
+          "fam_fractional_votes": 3.375,
+          "edge_share": 0.3478,
+          "edge_share_ci95": [
+            0.1,
+            0.7002
+          ],
+          "edge_exact_cp_ci95": [
+            0.1638,
+            0.5727
+          ],
+          "fam_vote_share": 0.4219,
+          "fam_vote_share_ci95": [
+            0.125,
+            0.75
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.157,
+            0.843
+          ],
+          "bg_non_div3_share": 0.2148,
+          "bg_shuowen_non_div3_share": 0.1876,
+          "lift_edge": 1.62,
+          "lift_fam": 1.96,
+          "lift_fam_shuowen_bg": 2.25,
+          "p_edge_vs_bg": 0.128812,
+          "p_edge_vs_shuowen_bg": 0.060198
+        },
+        "泥": {
+          "all_div3_src_edges": 0,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 0,
+          "cross_div3_families": 0,
+          "fam_fractional_votes": 0,
+          "edge_share": 0.0,
+          "edge_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "edge_exact_cp_ci95": [
+            0.0,
+            0.1482
+          ],
+          "fam_vote_share": 0.0,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0,
+            0.3694
+          ],
+          "bg_non_div3_share": 0.1194,
+          "bg_shuowen_non_div3_share": 0.0986,
+          "lift_edge": 0.0,
+          "lift_fam": 0.0,
+          "lift_fam_shuowen_bg": 0.0,
+          "p_edge_vs_bg": 0.102296,
+          "p_edge_vs_shuowen_bg": 0.161488
+        }
+      },
+      "family_ledger": [
+        {
+          "component_id": "䍮",
+          "family_rep": "兆",
+          "counts": {
+            "定": 5,
+            "透": 3
+          },
+          "votes": {
+            "定": 0.625,
+            "透": 0.375
+          },
+          "examples": [
+            "逃(定,d124)<-兆(澄,d3)",
+            "跳(定,d124)<-兆(澄,d3)",
+            "誂(定,d124)<-兆(澄,d3)",
+            "眺(透,d124)<-兆(澄,d3)",
+            "桃(定,d124)<-兆(澄,d3)",
+            "窕(定,d124)<-兆(澄,d3)",
+            "覜(透,d124)<-兆(澄,d3)",
+            "絩(透,d124)<-兆(澄,d3)"
+          ]
+        },
+        {
+          "component_id": "勝",
+          "family_rep": "朕",
+          "counts": {
+            "定": 6
+          },
+          "votes": {
+            "定": 1.0
+          },
+          "examples": [
+            "謄(定,d124)<-朕(澄,d3)",
+            "幐(定,d124)<-朕(澄,d3)",
+            "騰(定,d124)<-朕(澄,d3)",
+            "黱(定,d124)<-朕(澄,d3)",
+            "滕(定,d124)<-朕(澄,d3)",
+            "縢(定,d124)<-朕(澄,d3)"
+          ]
+        },
+        {
+          "component_id": "㥟",
+          "family_rep": "彖",
+          "counts": {
+            "透": 3
+          },
+          "votes": {
+            "透": 1.0
+          },
+          "examples": [
+            "篆(澄,d3)<-彖(透,d124)",
+            "椽(澄,d3)<-彖(透,d124)",
+            "䧘(澄,d3)<-彖(透,d124)"
+          ]
+        },
+        {
+          "component_id": "㣫",
+          "family_rep": "重",
+          "counts": {
+            "端": 1,
+            "定": 1
+          },
+          "votes": {
+            "定": 0.5,
+            "端": 0.5
+          },
+          "examples": [
+            "重(澄,d3)<-東(端,d124)",
+            "動(定,d124)<-重(澄,d3)"
+          ]
+        },
+        {
+          "component_id": "㐁",
+          "family_rep": "㐁",
+          "counts": {
+            "透": 1
+          },
+          "votes": {
+            "透": 1.0
+          },
+          "examples": [
+            "𦭮(澄,d3)<-㐁(透,d124)"
+          ]
+        },
+        {
+          "component_id": "對",
+          "family_rep": "對",
+          "counts": {
+            "端": 1
+          },
+          "votes": {
+            "端": 1.0
+          },
+          "examples": [
+            "懟(澄,d3)<-對(端,d124)"
+          ]
+        },
+        {
+          "component_id": "帶",
+          "family_rep": "帶",
+          "counts": {
+            "端": 1
+          },
+          "votes": {
+            "端": 1.0
+          },
+          "examples": [
+            "滯(澄,d3)<-帶(端,d124)"
+          ]
+        },
+        {
+          "component_id": "䟈",
+          "family_rep": "廷",
+          "counts": {
+            "透": 1
+          },
+          "votes": {
+            "透": 1.0
+          },
+          "examples": [
+            "呈(澄,d3)<-𡈼(透,d124)"
+          ]
+        }
+      ]
+    },
+    "hypothesis_tests": {
+      "qun_mean_delta_jian_minus_xia": 0.38,
+      "qun_delta_boot_ci95": [
+        -0.12,
+        0.8
+      ],
+      "yun_mean_delta_jian_minus_xia": -0.1364,
+      "yun_delta_boot_ci95": [
+        -0.5455,
+        0.2727
+      ],
+      "diff_in_diff_qun_minus_yun": 0.5164,
+      "diff_in_diff_boot_ci95": [
+        -0.1491,
+        1.1527
+      ],
+      "diff_in_diff_perm_p_two_sided": 0.16158,
+      "diff_in_diff_perm_p_one_sided": 0.08399,
+      "qun_within_signflip_p_one_sided": 0.14239,
+      "qun_within_signflip_p_two_sided": 0.29537,
+      "fam_exclusive_2x2_table_xia_vs_jian": [
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "fam_exclusive_ties_qun_yun": [
+        0,
+        0
+      ],
+      "fam_mixed_xia_and_jian": {
+        "qun": [
+          "瞏(匣:3,見:2)"
+        ],
+        "yun": []
+      },
+      "fam_exclusive_fisher_p": 0.61451,
+      "fam_exclusive_fisher_or": 0.375,
+      "qun_exclusive_fam_jian_gt_xia_binom_p": 0.26469,
+      "edge_clustered_2x2_table": [
+        [
+          6,
+          13
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "edge_clustered_fisher_p": 0.408696,
+      "edge_clustered_fisher_or": 0.3692,
+      "qun_xi_below_bg_edge_p": 0.061149,
+      "yun_xia_above_bg_edge_p": 0.482222
+    }
+  },
+  "direct_only__primary": {
+    "qun": {
+      "source": "羣",
+      "n_active_cross_families": 16,
+      "total_div3_src_edges": 200,
+      "total_same_div3_edges": 157,
+      "total_cross_div3_edges": 43,
+      "by_target": {
+        "匣": {
+          "all_div3_src_edges": 9,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 9,
+          "cross_div3_families": 3,
+          "fam_fractional_votes": 2.625,
+          "edge_share": 0.2093,
+          "edge_share_ci95": [
+            0.0,
+            0.4231
+          ],
+          "edge_exact_cp_ci95": [
+            0.1004,
+            0.3604
+          ],
+          "fam_vote_share": 0.1641,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.3516
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0405,
+            0.4565
+          ],
+          "bg_non_div3_share": 0.2627,
+          "bg_shuowen_non_div3_share": 0.2716,
+          "lift_edge": 0.8,
+          "lift_fam": 0.62,
+          "lift_fam_shuowen_bg": 0.6,
+          "p_edge_vs_bg": 0.49198,
+          "p_edge_vs_shuowen_bg": 0.397371
+        },
+        "見": {
+          "all_div3_src_edges": 149,
+          "same_div3_edges": 121,
+          "cross_div3_edges": 28,
+          "cross_div3_families": 10,
+          "fam_fractional_votes": 9.25,
+          "edge_share": 0.6512,
+          "edge_share_ci95": [
+            0.4333,
+            0.8462
+          ],
+          "edge_exact_cp_ci95": [
+            0.4907,
+            0.7899
+          ],
+          "fam_vote_share": 0.5781,
+          "fam_vote_share_ci95": [
+            0.3516,
+            0.8047
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.3543,
+            0.848
+          ],
+          "bg_non_div3_share": 0.274,
+          "bg_shuowen_non_div3_share": 0.3112,
+          "lift_edge": 2.38,
+          "lift_fam": 2.11,
+          "lift_fam_shuowen_bg": 1.86,
+          "p_edge_vs_bg": 0.0,
+          "p_edge_vs_shuowen_bg": 7e-06
+        },
+        "溪": {
+          "all_div3_src_edges": 18,
+          "same_div3_edges": 17,
+          "cross_div3_edges": 1,
+          "cross_div3_families": 1,
+          "fam_fractional_votes": 1.0,
+          "edge_share": 0.0233,
+          "edge_share_ci95": [
+            0.0,
+            0.0909
+          ],
+          "edge_exact_cp_ci95": [
+            0.0006,
+            0.1229
+          ],
+          "fam_vote_share": 0.0625,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.1875
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0016,
+            0.3023
+          ],
+          "bg_non_div3_share": 0.1301,
+          "bg_shuowen_non_div3_share": 0.1241,
+          "lift_edge": 0.18,
+          "lift_fam": 0.48,
+          "lift_fam_shuowen_bg": 0.5,
+          "p_edge_vs_bg": 0.037826,
+          "p_edge_vs_shuowen_bg": 0.037668
+        },
+        "疑": {
+          "all_div3_src_edges": 4,
+          "same_div3_edges": 3,
+          "cross_div3_edges": 1,
+          "cross_div3_families": 1,
+          "fam_fractional_votes": 1.0,
+          "edge_share": 0.0233,
+          "edge_share_ci95": [
+            0.0,
+            0.093
+          ],
+          "edge_exact_cp_ci95": [
+            0.0006,
+            0.1229
+          ],
+          "fam_vote_share": 0.0625,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.1875
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0016,
+            0.3023
+          ],
+          "bg_non_div3_share": 0.0917,
+          "bg_shuowen_non_div3_share": 0.0903,
+          "lift_edge": 0.25,
+          "lift_fam": 0.68,
+          "lift_fam_shuowen_bg": 0.69,
+          "p_edge_vs_bg": 0.180072,
+          "p_edge_vs_shuowen_bg": 0.17893
+        },
+        "曉": {
+          "all_div3_src_edges": 14,
+          "same_div3_edges": 10,
+          "cross_div3_edges": 4,
+          "cross_div3_families": 3,
+          "fam_fractional_votes": 2.125,
+          "edge_share": 0.093,
+          "edge_share_ci95": [
+            0.0,
+            0.2308
+          ],
+          "edge_exact_cp_ci95": [
+            0.0259,
+            0.2214
+          ],
+          "fam_vote_share": 0.1328,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.3203
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0405,
+            0.4565
+          ],
+          "bg_non_div3_share": 0.1101,
+          "bg_shuowen_non_div3_share": 0.0812,
+          "lift_edge": 0.84,
+          "lift_fam": 1.21,
+          "lift_fam_shuowen_bg": 1.64,
+          "p_edge_vs_bg": 1.0,
+          "p_edge_vs_shuowen_bg": 0.776748
+        },
+        "影": {
+          "all_div3_src_edges": 6,
+          "same_div3_edges": 6,
+          "cross_div3_edges": 0,
+          "cross_div3_families": 0,
+          "fam_fractional_votes": 0,
+          "edge_share": 0.0,
+          "edge_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "edge_exact_cp_ci95": [
+            0.0,
+            0.0822
+          ],
+          "fam_vote_share": 0.0,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0,
+            0.2059
+          ],
+          "bg_non_div3_share": 0.1314,
+          "bg_shuowen_non_div3_share": 0.1215,
+          "lift_edge": 0.0,
+          "lift_fam": 0.0,
+          "lift_fam_shuowen_bg": 0.0,
+          "p_edge_vs_bg": 0.005039,
+          "p_edge_vs_shuowen_bg": 0.007994
+        }
+      },
+      "family_ledger": [
+        {
+          "component_id": "㽱",
+          "family_rep": "句",
+          "counts": {
+            "見": 7,
+            "曉": 1
+          },
+          "votes": {
+            "見": 0.875,
+            "曉": 0.125
+          },
+          "examples": [
+            "玽(見,d124)<-句(羣,d3)",
+            "苟(見,d124)<-句(羣,d3)",
+            "敂(見,d124)<-句(羣,d3)",
+            "𠛎(見,d124)<-句(羣,d3)",
+            "枸(見,d124)<-句(羣,d3)",
+            "佝(曉,d124)<-句(羣,d3)",
+            "耇(見,d124)<-句(羣,d3)",
+            "狗(見,d124)<-句(羣,d3)"
+          ]
+        },
+        {
+          "component_id": "䁵",
+          "family_rep": "瞏",
+          "counts": {
+            "匣": 5,
+            "見": 3
+          },
+          "votes": {
+            "匣": 0.625,
+            "見": 0.375
+          },
+          "examples": [
+            "環(匣,d124)<-瞏(羣,d3)",
+            "還(匣,d124)<-瞏(羣,d3)",
+            "圜(匣,d124)<-瞏(羣,d3)",
+            "獧(見,d124)<-瞏(羣,d3)",
+            "懁(見,d124)<-瞏(羣,d3)",
+            "擐(見,d124)<-瞏(羣,d3)",
+            "繯(匣,d124)<-瞏(羣,d3)",
+            "轘(匣,d124)<-瞏(羣,d3)"
+          ]
+        },
+        {
+          "component_id": "䚭",
+          "family_rep": "雚",
+          "counts": {
+            "見": 4
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "䟒(羣,d3)<-雚(見,d124)",
+            "權(羣,d3)<-雚(見,d124)",
+            "𢑆(羣,d3)<-雚(見,d124)",
+            "蠸(羣,d3)<-雚(見,d124)"
+          ]
+        },
+        {
+          "component_id": "加",
+          "family_rep": "加",
+          "counts": {
+            "見": 3
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "茄(羣,d3)<-加(見,d124)",
+            "𨔣(見,d124)<-枷(羣,d3)",
+            "枷(羣,d3)<-加(見,d124)"
+          ]
+        },
+        {
+          "component_id": "䞓",
+          "family_rep": "巠",
+          "counts": {
+            "見": 3
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "痙(羣,d3)<-巠(見,d124)",
+            "頸(羣,d3)<-巠(見,d124)",
+            "𩷏(羣,d3)<-巠(見,d124)"
+          ]
+        },
+        {
+          "component_id": "㵣",
+          "family_rep": "曷",
+          "counts": {
+            "匣": 3
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "楬(羣,d3)<-曷(匣,d124)",
+            "碣(羣,d3)<-曷(匣,d124)",
+            "竭(羣,d3)<-曷(匣,d124)"
+          ]
+        },
+        {
+          "component_id": "拑",
+          "family_rep": "甘",
+          "counts": {
+            "見": 3
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "黚(羣,d3)<-甘(見,d124)",
+            "拑(羣,d3)<-甘(見,d124)",
+            "鉗(羣,d3)<-甘(見,d124)"
+          ]
+        },
+        {
+          "component_id": "㰶",
+          "family_rep": "咎",
+          "counts": {
+            "見": 2
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "麔(羣,d3)<-咎(見,d124)",
+            "𢛃(羣,d3)<-咎(見,d124)"
+          ]
+        },
+        {
+          "component_id": "敻",
+          "family_rep": "敻",
+          "counts": {
+            "曉": 2
+          },
+          "votes": {
+            "曉": 1.0
+          },
+          "examples": [
+            "瓊(羣,d3)<-敻(曉,d124)",
+            "藑(羣,d3)<-敻(曉,d124)"
+          ]
+        },
+        {
+          "component_id": "㠷",
+          "family_rep": "及",
+          "counts": {
+            "見": 1
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "㠷(見,d124)<-及(羣,d3)"
+          ]
+        },
+        {
+          "component_id": "㨷",
+          "family_rep": "堇",
+          "counts": {
+            "曉": 1
+          },
+          "votes": {
+            "曉": 1.0
+          },
+          "examples": [
+            "暵(曉,d124)<-堇(羣,d3)"
+          ]
+        },
+        {
+          "component_id": "䥵",
+          "family_rep": "堯",
+          "counts": {
+            "疑": 1
+          },
+          "votes": {
+            "疑": 1.0
+          },
+          "examples": [
+            "翹(羣,d3)<-堯(疑,d124)"
+          ]
+        },
+        {
+          "component_id": "䉺",
+          "family_rep": "工",
+          "counts": {
+            "見": 1
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "邛(羣,d3)<-工(見,d124)"
+          ]
+        },
+        {
+          "component_id": "䍐",
+          "family_rep": "干",
+          "counts": {
+            "見": 1
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "赶(羣,d3)<-干(見,d124)"
+          ]
+        },
+        {
+          "component_id": "䁂",
+          "family_rep": "臤",
+          "counts": {
+            "溪": 1
+          },
+          "votes": {
+            "溪": 1.0
+          },
+          "examples": [
+            "𧼒(羣,d3)<-臤(溪,d124)"
+          ]
+        },
+        {
+          "component_id": "斆",
+          "family_rep": "臼",
+          "counts": {
+            "匣": 1
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "斆(匣,d124)<-臼(羣,d3)"
+          ]
+        }
+      ]
+    },
+    "yun": {
+      "source": "云",
+      "n_active_cross_families": 12,
+      "total_div3_src_edges": 65,
+      "total_same_div3_edges": 38,
+      "total_cross_div3_edges": 27,
+      "by_target": {
+        "匣": {
+          "all_div3_src_edges": 11,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 11,
+          "cross_div3_families": 7,
+          "fam_fractional_votes": 5.533,
+          "edge_share": 0.4074,
+          "edge_share_ci95": [
+            0.1713,
+            0.6957
+          ],
+          "edge_exact_cp_ci95": [
+            0.2239,
+            0.612
+          ],
+          "fam_vote_share": 0.4611,
+          "fam_vote_share_ci95": [
+            0.2108,
+            0.7222
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.2767,
+            0.8483
+          ],
+          "bg_non_div3_share": 0.2627,
+          "bg_shuowen_non_div3_share": 0.2716,
+          "lift_edge": 1.55,
+          "lift_fam": 1.76,
+          "lift_fam_shuowen_bg": 1.7,
+          "p_edge_vs_bg": 0.122388,
+          "p_edge_vs_shuowen_bg": 0.129363
+        },
+        "見": {
+          "all_div3_src_edges": 13,
+          "same_div3_edges": 7,
+          "cross_div3_edges": 6,
+          "cross_div3_families": 4,
+          "fam_fractional_votes": 2.533,
+          "edge_share": 0.2222,
+          "edge_share_ci95": [
+            0.0417,
+            0.4583
+          ],
+          "edge_exact_cp_ci95": [
+            0.0862,
+            0.4226
+          ],
+          "fam_vote_share": 0.2111,
+          "fam_vote_share_ci95": [
+            0.0278,
+            0.4444
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0992,
+            0.6511
+          ],
+          "bg_non_div3_share": 0.274,
+          "bg_shuowen_non_div3_share": 0.3112,
+          "lift_edge": 0.81,
+          "lift_fam": 0.77,
+          "lift_fam_shuowen_bg": 0.68,
+          "p_edge_vs_bg": 0.668864,
+          "p_edge_vs_shuowen_bg": 0.407697
+        },
+        "溪": {
+          "all_div3_src_edges": 4,
+          "same_div3_edges": 2,
+          "cross_div3_edges": 2,
+          "cross_div3_families": 2,
+          "fam_fractional_votes": 0.7,
+          "edge_share": 0.0741,
+          "edge_share_ci95": [
+            0.0,
+            0.1667
+          ],
+          "edge_exact_cp_ci95": [
+            0.0091,
+            0.2429
+          ],
+          "fam_vote_share": 0.0583,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.1417
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0209,
+            0.4841
+          ],
+          "bg_non_div3_share": 0.1301,
+          "bg_shuowen_non_div3_share": 0.1241,
+          "lift_edge": 0.57,
+          "lift_fam": 0.45,
+          "lift_fam_shuowen_bg": 0.47,
+          "p_edge_vs_bg": 0.569107,
+          "p_edge_vs_shuowen_bg": 0.569922
+        },
+        "疑": {
+          "all_div3_src_edges": 3,
+          "same_div3_edges": 2,
+          "cross_div3_edges": 1,
+          "cross_div3_families": 1,
+          "fam_fractional_votes": 0.5,
+          "edge_share": 0.037,
+          "edge_share_ci95": [
+            0.0,
+            0.1304
+          ],
+          "edge_exact_cp_ci95": [
+            0.0009,
+            0.1897
+          ],
+          "fam_vote_share": 0.0417,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.125
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0021,
+            0.3848
+          ],
+          "bg_non_div3_share": 0.0917,
+          "bg_shuowen_non_div3_share": 0.0903,
+          "lift_edge": 0.4,
+          "lift_fam": 0.45,
+          "lift_fam_shuowen_bg": 0.46,
+          "p_edge_vs_bg": 0.509195,
+          "p_edge_vs_shuowen_bg": 0.509178
+        },
+        "曉": {
+          "all_div3_src_edges": 22,
+          "same_div3_edges": 20,
+          "cross_div3_edges": 2,
+          "cross_div3_families": 2,
+          "fam_fractional_votes": 1.333,
+          "edge_share": 0.0741,
+          "edge_share_ci95": [
+            0.0,
+            0.2
+          ],
+          "edge_exact_cp_ci95": [
+            0.0091,
+            0.2429
+          ],
+          "fam_vote_share": 0.1111,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.3056
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0209,
+            0.4841
+          ],
+          "bg_non_div3_share": 0.1101,
+          "bg_shuowen_non_div3_share": 0.0812,
+          "lift_edge": 0.67,
+          "lift_fam": 1.01,
+          "lift_fam_shuowen_bg": 1.37,
+          "p_edge_vs_bg": 0.762492,
+          "p_edge_vs_shuowen_bg": 1.0
+        },
+        "影": {
+          "all_div3_src_edges": 12,
+          "same_div3_edges": 7,
+          "cross_div3_edges": 5,
+          "cross_div3_families": 2,
+          "fam_fractional_votes": 1.4,
+          "edge_share": 0.1852,
+          "edge_share_ci95": [
+            0.0,
+            0.4091
+          ],
+          "edge_exact_cp_ci95": [
+            0.063,
+            0.3808
+          ],
+          "fam_vote_share": 0.1167,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.3
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0209,
+            0.4841
+          ],
+          "bg_non_div3_share": 0.1314,
+          "bg_shuowen_non_div3_share": 0.1215,
+          "lift_edge": 1.41,
+          "lift_fam": 0.89,
+          "lift_fam_shuowen_bg": 0.96,
+          "p_edge_vs_bg": 0.390245,
+          "p_edge_vs_shuowen_bg": 0.368162
+        }
+      },
+      "family_ledger": [
+        {
+          "component_id": "㝼",
+          "family_rep": "于",
+          "counts": {
+            "影": 2,
+            "匣": 1,
+            "溪": 1,
+            "見": 1
+          },
+          "votes": {
+            "匣": 0.2,
+            "見": 0.2,
+            "溪": 0.2,
+            "影": 0.4
+          },
+          "examples": [
+            "杇(影,d124)<-于(云,d3)",
+            "鄠(匣,d124)<-雩(云,d3)",
+            "夸(溪,d124)<-于(云,d3)",
+            "忓(見,d124)<-于(云,d3)",
+            "污(影,d124)<-于(云,d3)"
+          ]
+        },
+        {
+          "component_id": "㦽",
+          "family_rep": "或",
+          "counts": {
+            "匣": 4
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "𦈸(云,d3)<-或(匣,d124)",
+            "棫(云,d3)<-或(匣,d124)",
+            "淢(云,d3)<-或(匣,d124)",
+            "蜮(云,d3)<-或(匣,d124)"
+          ]
+        },
+        {
+          "component_id": "䚙",
+          "family_rep": "亘",
+          "counts": {
+            "見": 3
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "𧻚(云,d3)<-亘(見,d124)",
+            "洹(云,d3)<-亘(見,d124)",
+            "垣(云,d3)<-亘(見,d124)"
+          ]
+        },
+        {
+          "component_id": "㠯",
+          "family_rep": "台",
+          "counts": {
+            "影": 3
+          },
+          "votes": {
+            "影": 1.0
+          },
+          "examples": [
+            "欸(影,d124)<-矣(云,d3)",
+            "挨(影,d124)<-矣(云,d3)",
+            "埃(影,d124)<-矣(云,d3)"
+          ]
+        },
+        {
+          "component_id": "䀁",
+          "family_rep": "有",
+          "counts": {
+            "曉": 1,
+            "見": 1,
+            "匣": 1
+          },
+          "votes": {
+            "匣": 0.3333,
+            "見": 0.3333,
+            "曉": 0.3333
+          },
+          "examples": [
+            "賄(曉,d124)<-有(云,d3)",
+            "絠(見,d124)<-有(云,d3)",
+            "蛕(匣,d124)<-有(云,d3)"
+          ]
+        },
+        {
+          "component_id": "号",
+          "family_rep": "号",
+          "counts": {
+            "匣": 2
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "鴞(云,d3)<-号(匣,d124)",
+            "𨚙(云,d3)<-号(匣,d124)"
+          ]
+        },
+        {
+          "component_id": "䞈",
+          "family_rep": "爲",
+          "counts": {
+            "疑": 1,
+            "溪": 1
+          },
+          "votes": {
+            "溪": 0.5,
+            "疑": 0.5
+          },
+          "examples": [
+            "譌(疑,d124)<-爲(云,d3)",
+            "䦱(溪,d124)<-爲(云,d3)"
+          ]
+        },
+        {
+          "component_id": "㜇",
+          "family_rep": "圭",
+          "counts": {
+            "見": 1
+          },
+          "votes": {
+            "見": 1.0
+          },
+          "examples": [
+            "帷(云,d3)<-佳(見,d124)"
+          ]
+        },
+        {
+          "component_id": "䋐",
+          "family_rep": "戉",
+          "counts": {
+            "曉": 1
+          },
+          "votes": {
+            "曉": 1.0
+          },
+          "examples": [
+            "眓(曉,d124)<-戉(云,d3)"
+          ]
+        },
+        {
+          "component_id": "汙",
+          "family_rep": "汙",
+          "counts": {
+            "匣": 1
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "𡜂(匣,d124)<-汙(云,d3)"
+          ]
+        },
+        {
+          "component_id": "䁔",
+          "family_rep": "爰",
+          "counts": {
+            "匣": 1
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "鍰(匣,d124)<-爰(云,d3)"
+          ]
+        },
+        {
+          "component_id": "䍿",
+          "family_rep": "王",
+          "counts": {
+            "匣": 1
+          },
+          "votes": {
+            "匣": 1.0
+          },
+          "examples": [
+            "䍿(匣,d124)<-王(云,d3)"
+          ]
+        }
+      ]
+    },
+    "baseline_bing": {
+      "source": "並",
+      "n_active_cross_families": 11,
+      "total_div3_src_edges": 127,
+      "total_same_div3_edges": 88,
+      "total_cross_div3_edges": 39,
+      "by_target": {
+        "並": {
+          "all_div3_src_edges": 41,
+          "same_div3_edges": 28,
+          "cross_div3_edges": 13,
+          "cross_div3_families": 8,
+          "fam_fractional_votes": 5.133,
+          "edge_share": 0.3333,
+          "edge_share_ci95": [
+            0.1667,
+            0.5769
+          ],
+          "edge_exact_cp_ci95": [
+            0.1909,
+            0.5022
+          ],
+          "fam_vote_share": 0.4667,
+          "fam_vote_share_ci95": [
+            0.2394,
+            0.7045
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.3903,
+            0.9398
+          ],
+          "bg_non_div3_share": 0.2671,
+          "bg_shuowen_non_div3_share": 0.2948,
+          "lift_edge": 1.25,
+          "lift_fam": 1.75,
+          "lift_fam_shuowen_bg": 1.58,
+          "p_edge_vs_bg": 0.366306,
+          "p_edge_vs_shuowen_bg": 0.600422
+        },
+        "幫": {
+          "all_div3_src_edges": 57,
+          "same_div3_edges": 42,
+          "cross_div3_edges": 15,
+          "cross_div3_families": 6,
+          "fam_fractional_votes": 3.667,
+          "edge_share": 0.3846,
+          "edge_share_ci95": [
+            0.15,
+            0.5429
+          ],
+          "edge_exact_cp_ci95": [
+            0.2336,
+            0.5538
+          ],
+          "fam_vote_share": 0.3333,
+          "fam_vote_share_ci95": [
+            0.1288,
+            0.5758
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.2338,
+            0.8325
+          ],
+          "bg_non_div3_share": 0.2144,
+          "bg_shuowen_non_div3_share": 0.2165,
+          "lift_edge": 1.79,
+          "lift_fam": 1.55,
+          "lift_fam_shuowen_bg": 1.54,
+          "p_edge_vs_bg": 0.017113,
+          "p_edge_vs_shuowen_bg": 0.017771
+        },
+        "滂": {
+          "all_div3_src_edges": 28,
+          "same_div3_edges": 18,
+          "cross_div3_edges": 10,
+          "cross_div3_families": 5,
+          "fam_fractional_votes": 2.1,
+          "edge_share": 0.2564,
+          "edge_share_ci95": [
+            0.0938,
+            0.4324
+          ],
+          "edge_exact_cp_ci95": [
+            0.1304,
+            0.4213
+          ],
+          "fam_vote_share": 0.1909,
+          "fam_vote_share_ci95": [
+            0.0409,
+            0.3561
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.1675,
+            0.7662
+          ],
+          "bg_non_div3_share": 0.1528,
+          "bg_shuowen_non_div3_share": 0.1196,
+          "lift_edge": 1.68,
+          "lift_fam": 1.25,
+          "lift_fam_shuowen_bg": 1.6,
+          "p_edge_vs_bg": 0.076784,
+          "p_edge_vs_shuowen_bg": 0.02129
+        },
+        "明": {
+          "all_div3_src_edges": 1,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 1,
+          "cross_div3_families": 1,
+          "fam_fractional_votes": 0.1,
+          "edge_share": 0.0256,
+          "edge_share_ci95": [
+            0.0,
+            0.0625
+          ],
+          "edge_exact_cp_ci95": [
+            0.0006,
+            0.1348
+          ],
+          "fam_vote_share": 0.0091,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.0273
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0023,
+            0.4128
+          ],
+          "bg_non_div3_share": 0.3657,
+          "bg_shuowen_non_div3_share": 0.3691,
+          "lift_edge": 0.07,
+          "lift_fam": 0.02,
+          "lift_fam_shuowen_bg": 0.02,
+          "p_edge_vs_bg": 1e-06,
+          "p_edge_vs_shuowen_bg": 1e-06
+        }
+      },
+      "family_ledger": [
+        {
+          "component_id": "僻",
+          "family_rep": "辟",
+          "counts": {
+            "並": 3,
+            "滂": 1,
+            "幫": 5,
+            "明": 1
+          },
+          "votes": {
+            "並": 0.3,
+            "幫": 0.5,
+            "滂": 0.1,
+            "明": 0.1
+          },
+          "examples": [
+            "薜(並,d124)<-辟(並,d3)",
+            "劈(滂,d124)<-辟(並,d3)",
+            "檗(幫,d124)<-辟(並,d3)",
+            "糪(幫,d124)<-辟(並,d3)",
+            "幦(明,d124)<-辟(並,d3)",
+            "擘(幫,d124)<-辟(並,d3)",
+            "嬖(幫,d124)<-辟(並,d3)",
+            "甓(並,d124)<-辟(並,d3)",
+            "繴(並,d124)<-辟(並,d3)",
+            "壁(幫,d124)<-辟(並,d3)"
+          ]
+        },
+        {
+          "component_id": "㝿",
+          "family_rep": "皮",
+          "counts": {
+            "幫": 6,
+            "滂": 3
+          },
+          "votes": {
+            "幫": 0.6667,
+            "滂": 0.3333
+          },
+          "examples": [
+            "跛(幫,d124)<-皮(並,d3)",
+            "簸(幫,d124)<-皮(並,d3)",
+            "頗(滂,d124)<-皮(並,d3)",
+            "破(滂,d124)<-皮(並,d3)",
+            "駊(幫,d124)<-皮(並,d3)",
+            "㝿(幫,d124)<-皮(並,d3)",
+            "波(幫,d124)<-皮(並,d3)",
+            "紴(幫,d124)<-皮(並,d3)",
+            "坡(滂,d124)<-皮(並,d3)"
+          ]
+        },
+        {
+          "component_id": "嫳",
+          "family_rep": "敝",
+          "counts": {
+            "並": 1,
+            "滂": 3
+          },
+          "votes": {
+            "並": 0.25,
+            "滂": 0.75
+          },
+          "examples": [
+            "蹩(並,d124)<-敝(並,d3)",
+            "瞥(滂,d124)<-敝(並,d3)",
+            "嫳(滂,d124)<-敝(並,d3)",
+            "鐅(滂,d124)<-敝(並,d3)"
+          ]
+        },
+        {
+          "component_id": "㮰",
+          "family_rep": "比",
+          "counts": {
+            "並": 2,
+            "滂": 1,
+            "幫": 1
+          },
+          "votes": {
+            "並": 0.5,
+            "幫": 0.25,
+            "滂": 0.25
+          },
+          "examples": [
+            "𢱧(並,d124)<-𣬈(並,d3)",
+            "媲(滂,d124)<-𣬈(並,d3)",
+            "螕(幫,d124)<-𣬈(並,d3)",
+            "陛(並,d124)<-坒(並,d3)"
+          ]
+        },
+        {
+          "component_id": "㦚",
+          "family_rep": "辡",
+          "counts": {
+            "並": 3,
+            "幫": 1
+          },
+          "votes": {
+            "並": 0.75,
+            "幫": 0.25
+          },
+          "examples": [
+            "𥌊(並,d124)<-辡(並,d3)",
+            "瓣(並,d124)<-辡(並,d3)",
+            "辬(幫,d124)<-辡(並,d3)",
+            "辮(並,d124)<-辡(並,d3)"
+          ]
+        },
+        {
+          "component_id": "䶄",
+          "family_rep": "平",
+          "counts": {
+            "滂": 2,
+            "並": 1
+          },
+          "votes": {
+            "並": 0.3333,
+            "滂": 0.6667
+          },
+          "examples": [
+            "𤘾(滂,d124)<-平(並,d3)",
+            "䶄(並,d124)<-平(並,d3)",
+            "抨(滂,d124)<-平(並,d3)"
+          ]
+        },
+        {
+          "component_id": "䫠",
+          "family_rep": "否",
+          "counts": {
+            "幫": 1
+          },
+          "votes": {
+            "幫": 1.0
+          },
+          "examples": [
+            "桮(幫,d124)<-否(並,d3)"
+          ]
+        },
+        {
+          "component_id": "弁",
+          "family_rep": "弁",
+          "counts": {
+            "幫": 1
+          },
+          "votes": {
+            "幫": 1.0
+          },
+          "examples": [
+            "𤲙(幫,d124)<-弁(並,d3)"
+          ]
+        },
+        {
+          "component_id": "䣙",
+          "family_rep": "朋",
+          "counts": {
+            "並": 1
+          },
+          "votes": {
+            "並": 1.0
+          },
+          "examples": [
+            "淜(並,d3)<-朋(並,d124)"
+          ]
+        },
+        {
+          "component_id": "䥯",
+          "family_rep": "罷",
+          "counts": {
+            "並": 1
+          },
+          "votes": {
+            "並": 1.0
+          },
+          "examples": [
+            "䥯(並,d124)<-罷(並,d3)"
+          ]
+        },
+        {
+          "component_id": "備",
+          "family_rep": "𤰈",
+          "counts": {
+            "並": 1
+          },
+          "votes": {
+            "並": 1.0
+          },
+          "examples": [
+            "𢞎(並,d124)<-𤰈(並,d3)"
+          ]
+        }
+      ]
+    },
+    "baseline_cheng": {
+      "source": "澄",
+      "n_active_cross_families": 13,
+      "total_div3_src_edges": 44,
+      "total_same_div3_edges": 0,
+      "total_cross_div3_edges": 44,
+      "by_target": {
+        "定": {
+          "all_div3_src_edges": 20,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 20,
+          "cross_div3_families": 7,
+          "fam_fractional_votes": 5.2,
+          "edge_share": 0.4545,
+          "edge_share_ci95": [
+            0.2,
+            0.6731
+          ],
+          "edge_exact_cp_ci95": [
+            0.3039,
+            0.6115
+          ],
+          "fam_vote_share": 0.4,
+          "fam_vote_share_ci95": [
+            0.1692,
+            0.641
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.2513,
+            0.8078
+          ],
+          "bg_non_div3_share": 0.4155,
+          "bg_shuowen_non_div3_share": 0.4517,
+          "lift_edge": 1.09,
+          "lift_fam": 0.96,
+          "lift_fam_shuowen_bg": 0.89,
+          "p_edge_vs_bg": 0.647379,
+          "p_edge_vs_shuowen_bg": 1.0
+        },
+        "端": {
+          "all_div3_src_edges": 11,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 11,
+          "cross_div3_families": 5,
+          "fam_fractional_votes": 4.267,
+          "edge_share": 0.25,
+          "edge_share_ci95": [
+            0.0682,
+            0.5854
+          ],
+          "edge_exact_cp_ci95": [
+            0.1319,
+            0.4034
+          ],
+          "fam_vote_share": 0.3282,
+          "fam_vote_share_ci95": [
+            0.1231,
+            0.5642
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.1386,
+            0.6842
+          ],
+          "bg_non_div3_share": 0.2507,
+          "bg_shuowen_non_div3_share": 0.2553,
+          "lift_edge": 1.0,
+          "lift_fam": 1.31,
+          "lift_fam_shuowen_bg": 1.29,
+          "p_edge_vs_bg": 1.0,
+          "p_edge_vs_shuowen_bg": 1.0
+        },
+        "透": {
+          "all_div3_src_edges": 13,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 13,
+          "cross_div3_families": 4,
+          "fam_fractional_votes": 3.533,
+          "edge_share": 0.2955,
+          "edge_share_ci95": [
+            0.037,
+            0.4909
+          ],
+          "edge_exact_cp_ci95": [
+            0.1676,
+            0.452
+          ],
+          "fam_vote_share": 0.2718,
+          "fam_vote_share_ci95": [
+            0.0769,
+            0.5077
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0909,
+            0.6143
+          ],
+          "bg_non_div3_share": 0.2173,
+          "bg_shuowen_non_div3_share": 0.2024,
+          "lift_edge": 1.36,
+          "lift_fam": 1.25,
+          "lift_fam_shuowen_bg": 1.34,
+          "p_edge_vs_bg": 0.203665,
+          "p_edge_vs_shuowen_bg": 0.133193
+        },
+        "泥": {
+          "all_div3_src_edges": 0,
+          "same_div3_edges": 0,
+          "cross_div3_edges": 0,
+          "cross_div3_families": 0,
+          "fam_fractional_votes": 0,
+          "edge_share": 0.0,
+          "edge_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "edge_exact_cp_ci95": [
+            0.0,
+            0.0804
+          ],
+          "fam_vote_share": 0.0,
+          "fam_vote_share_ci95": [
+            0.0,
+            0.0
+          ],
+          "fam_presence_exact_cp_ci95": [
+            0.0,
+            0.2471
+          ],
+          "bg_non_div3_share": 0.1166,
+          "bg_shuowen_non_div3_share": 0.0906,
+          "lift_edge": 0.0,
+          "lift_fam": 0.0,
+          "lift_fam_shuowen_bg": 0.0,
+          "p_edge_vs_bg": 0.007936,
+          "p_edge_vs_shuowen_bg": 0.031023
+        }
+      },
+      "family_ledger": [
+        {
+          "component_id": "䍮",
+          "family_rep": "兆",
+          "counts": {
+            "定": 7,
+            "透": 8
+          },
+          "votes": {
+            "定": 0.4667,
+            "透": 0.5333
+          },
+          "examples": [
+            "咷(定,d124)<-兆(澄,d3)",
+            "趒(透,d124)<-兆(澄,d3)",
+            "逃(定,d124)<-兆(澄,d3)",
+            "跳(定,d124)<-兆(澄,d3)",
+            "誂(定,d124)<-兆(澄,d3)",
+            "眺(透,d124)<-兆(澄,d3)",
+            "桃(定,d124)<-兆(澄,d3)",
+            "朓(透,d124)<-兆(澄,d3)",
+            "窕(定,d124)<-兆(澄,d3)",
+            "佻(透,d124)<-兆(澄,d3)",
+            "覜(透,d124)<-兆(澄,d3)",
+            "鮡(定,d124)<-兆(澄,d3)",
+            "挑(透,d124)<-兆(澄,d3)",
+            "絩(透,d124)<-兆(澄,d3)",
+            "銚(透,d124)<-兆(澄,d3)"
+          ]
+        },
+        {
+          "component_id": "勝",
+          "family_rep": "朕",
+          "counts": {
+            "定": 7
+          },
+          "votes": {
+            "定": 1.0
+          },
+          "examples": [
+            "謄(定,d124)<-朕(澄,d3)",
+            "幐(定,d124)<-朕(澄,d3)",
+            "騰(定,d124)<-朕(澄,d3)",
+            "黱(定,d124)<-朕(澄,d3)",
+            "滕(定,d124)<-朕(澄,d3)",
+            "縢(定,d124)<-朕(澄,d3)",
+            "螣(定,d124)<-朕(澄,d3)"
+          ]
+        },
+        {
+          "component_id": "佋",
+          "family_rep": "召",
+          "counts": {
+            "定": 2,
+            "端": 3
+          },
+          "votes": {
+            "定": 0.4,
+            "端": 0.6
+          },
+          "examples": [
+            "苕(定,d124)<-召(澄,d3)",
+            "召(澄,d3)<-刀(端,d124)",
+            "鞀(定,d124)<-召(澄,d3)",
+            "貂(端,d124)<-召(澄,d3)",
+            "蛁(端,d124)<-召(澄,d3)"
+          ]
+        },
+        {
+          "component_id": "㢋",
+          "family_rep": "多",
+          "counts": {
+            "端": 3
+          },
+          "votes": {
+            "端": 1.0
+          },
+          "examples": [
+            "趍(澄,d3)<-多(端,d124)",
+            "誃(澄,d3)<-多(端,d124)",
+            "陊(澄,d3)<-多(端,d124)"
+          ]
+        },
+        {
+          "component_id": "㥟",
+          "family_rep": "彖",
+          "counts": {
+            "透": 3
+          },
+          "votes": {
+            "透": 1.0
+          },
+          "examples": [
+            "篆(澄,d3)<-彖(透,d124)",
+            "椽(澄,d3)<-彖(透,d124)",
+            "䧘(澄,d3)<-彖(透,d124)"
+          ]
+        },
+        {
+          "component_id": "㣫",
+          "family_rep": "重",
+          "counts": {
+            "端": 2,
+            "定": 1
+          },
+          "votes": {
+            "定": 0.3333,
+            "端": 0.6667
+          },
+          "examples": [
+            "重(澄,d3)<-東(端,d124)",
+            "湩(端,d124)<-重(澄,d3)",
+            "動(定,d124)<-重(澄,d3)"
+          ]
+        },
+        {
+          "component_id": "帶",
+          "family_rep": "帶",
+          "counts": {
+            "端": 2
+          },
+          "votes": {
+            "端": 1.0
+          },
+          "examples": [
+            "蹛(澄,d3)<-帶(端,d124)",
+            "滯(澄,d3)<-帶(端,d124)"
+          ]
+        },
+        {
+          "component_id": "㐁",
+          "family_rep": "㐁",
+          "counts": {
+            "透": 1
+          },
+          "votes": {
+            "透": 1.0
+          },
+          "examples": [
+            "𦭮(澄,d3)<-㐁(透,d124)"
+          ]
+        },
+        {
+          "component_id": "㞟",
+          "family_rep": "奠",
+          "counts": {
+            "定": 1
+          },
+          "votes": {
+            "定": 1.0
+          },
+          "examples": [
+            "鄭(澄,d3)<-奠(定,d124)"
+          ]
+        },
+        {
+          "component_id": "對",
+          "family_rep": "對",
+          "counts": {
+            "端": 1
+          },
+          "votes": {
+            "端": 1.0
+          },
+          "examples": [
+            "懟(澄,d3)<-對(端,d124)"
+          ]
+        },
+        {
+          "component_id": "䟈",
+          "family_rep": "廷",
+          "counts": {
+            "透": 1
+          },
+          "votes": {
+            "透": 1.0
+          },
+          "examples": [
+            "呈(澄,d3)<-𡈼(透,d124)"
+          ]
+        },
+        {
+          "component_id": "䠧",
+          "family_rep": "者",
+          "counts": {
+            "定": 1
+          },
+          "votes": {
+            "定": 1.0
+          },
+          "examples": [
+            "䣝(定,d124)<-屠(澄,d3)"
+          ]
+        },
+        {
+          "component_id": "䱏",
+          "family_rep": "豆",
+          "counts": {
+            "定": 1
+          },
+          "votes": {
+            "定": 1.0
+          },
+          "examples": [
+            "逗(澄,d3)<-豆(定,d124)"
+          ]
+        }
+      ]
+    },
+    "hypothesis_tests": {
+      "qun_mean_delta_jian_minus_xia": 0.4141,
+      "qun_delta_boot_ci95": [
+        0.0469,
+        0.7422
+      ],
+      "yun_mean_delta_jian_minus_xia": -0.25,
+      "yun_delta_boot_ci95": [
+        -0.6667,
+        0.1667
+      ],
+      "diff_in_diff_qun_minus_yun": 0.6641,
+      "diff_in_diff_boot_ci95": [
+        0.1171,
+        1.1797
+      ],
+      "diff_in_diff_perm_p_two_sided": 0.0295,
+      "diff_in_diff_perm_p_one_sided": 0.0215,
+      "qun_within_signflip_p_one_sided": 0.0311,
+      "qun_within_signflip_p_two_sided": 0.06549,
+      "fam_exclusive_2x2_table_xia_vs_jian": [
+        [
+          3,
+          9
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "fam_exclusive_ties_qun_yun": [
+        0,
+        2
+      ],
+      "fam_mixed_xia_and_jian": {
+        "qun": [
+          "瞏(匣:5,見:3)"
+        ],
+        "yun": [
+          "于(匣:1,見:1)",
+          "有(匣:1,見:1)"
+        ]
+      },
+      "fam_exclusive_fisher_p": 0.07395,
+      "fam_exclusive_fisher_or": 0.1333,
+      "qun_exclusive_fam_jian_gt_xia_binom_p": 0.08372,
+      "edge_clustered_2x2_table": [
+        [
+          9,
+          28
+        ],
+        [
+          11,
+          6
+        ]
+      ],
+      "edge_clustered_fisher_p": 0.0066,
+      "edge_clustered_fisher_or": 0.1753,
+      "qun_xi_below_bg_edge_p": 0.018545,
+      "yun_xia_above_bg_edge_p": 0.072321
+    }
+  }
+}

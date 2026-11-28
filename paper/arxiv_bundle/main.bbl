@@ -1,0 +1,186 @@
+\begin{thebibliography}{28}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[{Academia Sinica}(2024)]{sinica_ccr_phonology}
+{Academia Sinica}.
+\newblock Chinese character phonology datasets: \texttt{020
+  韻書\_廣韻.xlsx} (\emph{Gu{\v{a}}ngy{\`u}n}, 25,528 rows) and \texttt{002
+  先秦\_王力系統.xlsx} ({Wang Li Old Chinese} table).
+\newblock Institute of History and Philology / Xiaoxuetang Chinese Character
+  Research Archive (\url{https://xiaoxue.iis.sinica.edu.tw/}, snapshot
+  2026-10-18), 2024.
+
+\bibitem[Baxter(1992)]{baxter1992handbook}
+William~H. Baxter.
+\newblock \emph{A Handbook of Old Chinese Phonology}.
+\newblock Mouton de Gruyter, Berlin, 1992.
+
+\bibitem[Baxter and Sagart(2014)]{baxter2014old}
+William~H. Baxter and Laurent Sagart.
+\newblock \emph{Old Chinese: A New Reconstruction}.
+\newblock Oxford University Press, Oxford, 2014.
+
+\bibitem[Chen(1994)]{chenxinxiong1994xunguxue}
+Xinxiong Chen.
+\newblock \emph{X{\`u}ng{\v{u}}xu{\'{e}} (訓詁學)}.
+\newblock Taiwan Xuesheng Shuju, Taipei, 1994.
+
+\bibitem[Chen(1999)]{chenxinxiong1999guyinyanjiu}
+Xinxiong Chen.
+\newblock \emph{G{\v{u}}y{\={\i}}n Y{\'{a}}nji{\={u}} (古音研究)}.
+\newblock Wunan Tushu Chuban Gongsi, Taipei, 1999.
+
+\bibitem[Chen(2005)]{chenxinxiong2005shengyunxue}
+Xinxiong Chen.
+\newblock \emph{Sh{\={e}}ngy{\`u}nxu{\'{e}} (聲韻學)}.
+\newblock Wenshizhe Chubanshe, Taipei, 2005.
+
+\bibitem[Dong(1948)]{dongtonghe1948shanggu}
+Tonghe Dong.
+\newblock Sh{\`a}ngg{\v{u}} y{\={\i}}ny{\`u}n bi{\v{a}}og{\v{a}}o
+  (上古音韻表稿) [lithograph 1944; journal edition 1948].
+\newblock \emph{Bulletin of the Institute of History and Philology, Academia
+  Sinica}, 18:\penalty0 1--249, 1948.
+
+\bibitem[Dong(1954)]{dongtonghe1954zhongguoyuyinshi}
+Tonghe Dong.
+\newblock \emph{Zh{\={o}}nggu{\'{o}} Y{\v{u}}y{\={\i}}nsh{\v{i}}
+  (中國語音史)}.
+\newblock Zhonghua Wenhua Chuban Shiye Weiyuanhui, Taipei, 1954.
+
+\bibitem[He and Chen(1984)]{hejiuying1984guyun}
+Jiuying He and Fuhua Chen.
+\newblock G{\v{u}}y{\`u}n s{\={a}}nsh{\'{i}}b{\`u} gu{\={\i}}z{\`i}
+  z{\v{o}}ngl{\`u}n (古韻三十部歸字總論).
+\newblock In \emph{Y{\={\i}}ny{\`u}nxu{\'{e}} Y{\'{a}}nji{\={u}}
+  (音韻學研究), Vol.~1}, pages 207--252. Zhonghua Shuju, Beijing, 1984.
+
+\bibitem[Huang(1964{\natexlab{a}})]{huangkan1964tantiantiehe}
+Kan Huang.
+\newblock T{\'{a}}n ti{\={a}}n h{\'{e}} ti{\`e} f{\={e}}n s{\`i}b{\`u}
+  shu{\={o}} (談添盍怗分四部說).
+\newblock In \emph{Hu{\'{a}}ng K{\v{a}}n L{\`u}nxu{\'{e}} Z{\'{a}}zh{\`u}
+  (黃侃論學雜著)}, pages 290--298. Zhonghua Shuju, Shanghai,
+  1964{\natexlab{a}}.
+
+\bibitem[Huang(1964{\natexlab{b}})]{huangkan1964yinlue}
+Kan Huang.
+\newblock Y{\={\i}}nl{\"u}{\`e} (音略).
+\newblock In \emph{Hu{\'{a}}ng K{\v{a}}n L{\`u}nxu{\'{e}} Z{\'{a}}zh{\`u}
+  (黃侃論學雜著)}, pages 62--92. Zhonghua Shuju, Shanghai,
+  1964{\natexlab{b}}.
+
+\bibitem[Hubert and Arabie(1985)]{hubert1985comparing}
+Lawrence Hubert and Phipps Arabie.
+\newblock Comparing partitions.
+\newblock \emph{Journal of Classification}, 2\penalty0 (1):\penalty0 193--218,
+  1985.
+
+\bibitem[Karlgren(1923)]{karlgren1923analytic}
+Bernhard Karlgren.
+\newblock \emph{Analytic Dictionary of Chinese and Sino-Japanese}.
+\newblock Paul Geuthner, Paris, 1923.
+
+\bibitem[Karlgren(1957)]{karlgren1957grammata}
+Bernhard Karlgren.
+\newblock \emph{Grammata Serica Recensa}.
+\newblock Museum of Far Eastern Antiquities, Stockholm, 1957.
+
+\bibitem[Lin(1971)]{linyin1971wenzixue}
+Yin Lin.
+\newblock \emph{W{\'{e}}nz{\`i}xu{\'{e}} G{\`a}ishu{\={o}} (文字學概說)}.
+\newblock Zhengzhong Shuju, Taipei, 1971.
+
+\bibitem[Lin(1978)]{linyin1978tonglun}
+Yin Lin.
+\newblock \emph{Zh{\={o}}nggu{\'{o}} Sh{\={e}}ngy{\`u}nxu{\'{e}}
+  T{\={o}}ngl{\`u}n (中國聲韻學通論)}.
+\newblock Shijie Shuju, Taipei, 8th edition, 1978.
+
+\bibitem[List and Baxter(2017)]{digling2017shijing}
+Johann-Mattis List and William~H. Baxter.
+\newblock {digling/shijing}: Annotated rhymes of the {Sh{\={\i}}j{\={\i}}ng}
+  (\texttt{O\_shijing.tsv}, \texttt{S\_shijing\_rhymes.txt}).
+\newblock \url{https://github.com/digling/shijing}, 2017.
+
+\bibitem[List et~al.(2017)List, Pathmanathan, Hill, Bapteste, and
+  Lopez]{list2017vowel}
+Johann-Mattis List, Jananan~Sylvestre Pathmanathan, Nathan~W. Hill, Eric
+  Bapteste, and Philippe Lopez.
+\newblock Vowel purity and rhyme evidence in {Old Chinese} reconstruction.
+\newblock \emph{Lingua Sinica}, 3\penalty0 (1):\penalty0 5, 2017.
+\newblock \doi{10.1186/s40655-017-0021-8}.
+
+\bibitem[Liu and Pierce(1994)]{liu1994note}
+Qing Liu and Donald~A. Pierce.
+\newblock A note on {Gauss--Hermite} quadrature.
+\newblock \emph{Biometrika}, 81\penalty0 (3):\penalty0 624--629, 1994.
+
+\bibitem[Long(1960)]{longyuchun1960yunjing}
+Yuchun Long.
+\newblock \emph{Y{\`u}nj{\`i}ng Ji{\`a}ozh{\`u} (韻鏡校注)}.
+\newblock Yiwen Yinshuguan, Taipei, 1960.
+
+\bibitem[McLachlan(1987)]{mclachlan1987bootstrapping}
+Geoffrey~J. McLachlan.
+\newblock On bootstrapping the likelihood ratio test statistic for the number
+  of components in a normal mixture.
+\newblock \emph{Journal of the Royal Statistical Society: Series C (Applied
+  Statistics)}, 36\penalty0 (3):\penalty0 318--324, 1987.
+
+\bibitem[Wang(1957)]{wangli1957hanyushigao}
+Li~Wang.
+\newblock \emph{H{\`a}ny{\v{u}} Sh{\v{i}}g{\v{a}}o (漢語史稿) [29-group
+  revision]}.
+\newblock Kexue Chubanshe, Beijing, 1957.
+
+\bibitem[Wang(1963)]{wangli1963hanyuyinyun}
+Li~Wang.
+\newblock \emph{H{\`a}ny{\v{u}} Y{\={\i}}ny{\`u}n (漢語音韻)}.
+\newblock Zhonghua Shuju, Beijing, 1963.
+\newblock 2003 Beijing new 1st ed.\ reprint (ISBN 7-101-03357-1; digitized PDF
+  pagination = printed page $+ 10$): presents 29 \emph{Sh{\={\i}}j{\={\i}}ng}
+  rhyme groups (conditionally noting 30 groups if splitting \emph{D{\=o}ng}
+  from \emph{Q{\={\i}}n}, p.\ 159 / PDF p.\ 169) and 32 Old Chinese initials
+  (pp.\ 189--190 / PDF pp.\ 199--200).
+
+\bibitem[Wang(1980)]{wangli1980shijingyundu}
+Li~Wang.
+\newblock \emph{Sh{\={\i}}j{\={\i}}ng Y{\`u}nd{\`u} (詩經韻讀)}.
+\newblock Shanghai Guji Chubanshe, Shanghai, 1980.
+\newblock Cited from \emph{W{\'{a}}ng L{\`i} Qu{\'{a}}nj{\'{i}}}
+  (王力全集), Vol.~12, Zhonghua Shuju, Beijing, 2014 (ISBN
+  978-7-101-09427-5; digitized PDF pagination = printed page $+ 8$), including
+  the 1985 \emph{Zh{\=o}nggu{\'{o}} Y{\v{u}}w{\'{e}}n} appendix
+  ``D{\'{a}}y{\'{i}}'' (答疑, pp.\ 389--393 / PDF pp.\ 397--401).
+
+\bibitem[Wang(2015)]{wangning2015hanzi}
+Ning Wang.
+\newblock \emph{H{\`a}nz{\`i} G{\`o}ux{\'{i}}ngxu{\'{e}} D{\v{a}}ol{\`u}n
+  (漢字構形學導論)}.
+\newblock Shangwu Yinshuguan, Beijing, 2015.
+
+\bibitem[{Xu, Shen (100 CE)}(2026)]{shuowen_corpus_v02}
+{Xu, Shen (100 CE)}.
+\newblock Structured \emph{Shu{\={o}}w{\'{e}}n Ji{\v{e}}z{\`i}} (說文解字,
+  {D{\`a}x{\'{u}}} recension) research corpus v0.2 (\texttt{entries.jsonl},
+  9,803 headwords including 402 song \emph{X{\={\i}}nf{\`u}} entries).
+\newblock Structured digital recension derived from the {D{\`a}x{\'{u}}} /
+  {Du{\`a}n} \emph{Shu{\={o}}w{\'{e}}n} text; schema and SHA-256 manifest
+  archived in \texttt{outputs/input\_checksums.json}, 2026.
+
+\bibitem[Zeng(1927)]{zengyunqian1927yumu}
+Yunqian Zeng.
+\newblock Y{\`u}m{\v{u}} g{\v{u}}d{\'{u}} k{\v{a}}o (喻母古讀考).
+\newblock \emph{Dongbei Daxue Jikan}, 2, 1927.
+
+\bibitem[Zhengzhang(2003)]{zhengzhang2003shanggu}
+Shangfang Zhengzhang.
+\newblock \emph{Sh{\`a}ngg{\v{u}} Y{\={\i}}nx{\`i} (上古音系)}.
+\newblock Shanghai Educational Publishing House, Shanghai, 2003.
+
+\end{thebibliography}

@@ -1,0 +1,37 @@
+{
+  "shuowen_entries_jsonl": {
+    "filename": "entries.jsonl",
+    "bytes": 46205960,
+    "sha256": "151b0277822e16384dafb60748f1734fbd7d93ed4e08e3d308634940856b0820"
+  },
+  "sinica_yunshu_zip": {
+    "filename": "ccr03_yunshu_data_xlsx.zip",
+    "bytes": 6367712,
+    "sha256": "055dfcf3fb55c83257372bc900f42722c32cc7c24ce397c17ce10a5e51f19b01"
+  },
+  "sinica_shanggu_zip": {
+    "filename": "ccr01_shangguyin_data_xlsx.zip",
+    "bytes": 1815814,
+    "sha256": "4d23f2961704e7219deee67d66bcc45e40cb177e3488a7ca1281d271cc408f4f"
+  },
+  "shijing_O_tsv": {
+    "filename": "O_shijing.tsv",
+    "bytes": 1496761,
+    "sha256": "92df9b3520a6a60381d5c2978fc3ae7b90190b86e8276de5e39ebf4826bdfabb"
+  },
+  "shijing_S_raw_txt": {
+    "filename": "S_shijing_rhymes.txt",
+    "bytes": 133180,
+    "sha256": "05c6922dd2653a42ad9a549fcdac0b8367f3f637382d89ec0bdad646b293da18"
+  },
+  "shijing_S_corrected_txt": {
+    "filename": "S_shijing_rhymes.corrected.txt",
+    "bytes": 133034,
+    "sha256": "b36eafb631e807f3b7780c1d5fab6e20d3f0303071a13036f7f7464c56459570"
+  },
+  "shijing_wangli1980_tsv": {
+    "filename": "wangli1980_shijing_rhymes.tsv",
+    "bytes": 43675,
+    "sha256": "1ce58a7649c87525af25d6cd6a71591e5d1f73999a65f8595919165c5c56aca7"
+  }
+}
